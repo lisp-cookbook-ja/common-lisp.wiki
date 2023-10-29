@@ -1,7 +1,7 @@
 <!-- (ctime 1227424335 cuser nil mtime 1431159651 muser nil) -->
 [[インターネットサービス]] [[drakma]] [[ライブラリ]]
 # 特定のURLからドキュメントを抽出する
-[[CLiki:drakma]]を利用
+[CLiki:drakma](www.cliki.net/drakma)を利用
 
 ```cl
 (drakma:http-request "http://tips.lisp-users.org/common-lisp")

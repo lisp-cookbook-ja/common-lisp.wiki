@@ -20,7 +20,7 @@
 (search "hoge" "foo bar hoge hage huge hege")
 ;=>8
 ```
-[[CLiki:CL-PPCRE]]を利用した例
+[CLiki:CL-PPCRE](www.cliki.net/CL-PPCRE)を利用した例
 
 ```cl
 scan書式

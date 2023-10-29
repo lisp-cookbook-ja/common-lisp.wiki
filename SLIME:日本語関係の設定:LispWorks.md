@@ -4,7 +4,7 @@
 # SLIME:日本語関係の設定:LispWorks
 
 最新のCVS版SLIMEでは、UTF-8に設定することによりSLIMEでも日本語を扱うことが可能です。
-- [[CLiki:flexi-streams]]
+- [CLiki:flexi-streams](www.cliki.net/flexi-streams)
 が必要です。
 
 ### 処理系側(SWANK側)の設定

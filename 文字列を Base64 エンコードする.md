@@ -4,7 +4,7 @@
 # 文字列を Base64 エンコードする
 
 ライブラリを利用するか自作します。
-下記の例では、[[CLiki:cl-base64]] と JPパッケージを利用しています。
+下記の例では、[CLiki:cl-base64](www.cliki.net/cl-base64) と JPパッケージを利用しています。
 
 ```cl
 (cl-base64:usb8-array-to-base64-string

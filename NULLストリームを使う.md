@@ -59,7 +59,7 @@ UNIX限定となりますが、下記のようなものを利用する場合も�
 ```
 
 ### ライブラリを利用する
-[[CLiki:KMRCL]]にはnull-output-streamがありますが、UNIXの/dev/nullを利用する実装になっています。
+[CLiki:KMRCL](www.cliki.net/KMRCL)にはnull-output-streamがありますが、UNIXの/dev/nullを利用する実装になっています。
 
 ## 議論
 
