@@ -3,6 +3,7 @@
 
 現役のものから古いものまでの一覧です。
 |キーワード|処理系名||
+|-----|----|
 |sbcl|Steel Bank Common Lisp|ANSI|
 |clisp|CLISP|ANSI|
 |ecl|Embeddable Common Lisp|ANSI|

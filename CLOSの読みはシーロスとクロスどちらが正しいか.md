@@ -5,6 +5,3 @@
 
 CLOSを策定の中心人物の一人、Daniel G. Bobrow氏によれば、どちらでも良いとのことで、また、CL FAQにも"See-Loss" or "Closs"とあり実際にどちらも良く耳にします。
 
-
-
-

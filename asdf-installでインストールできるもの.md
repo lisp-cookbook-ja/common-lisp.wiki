@@ -22,12 +22,3 @@ URLや、パス名で指定する場合は、tar.gzファイルを指定しま�
 (asdf-install:install "/tmp/foo.tar.gz")
 ```
 
-
-
-
-
-
-
-
-
-

@@ -12,4 +12,3 @@ Common Lispの規格にはXMLの処理に関することは書かれていませ
 
 [XMLS](http://www.common-lisp.net/project/xmls/)はS式指向のシンプルなXMLパーサです。スキーマを検証したり親切にエラーを報告してくれる機能はありませんが、小さくて高速です。 
 
-

@@ -27,5 +27,3 @@ LispWorksの試用版では、Emacs内から起動できないので、SWANKを�
 ## 参考
 - [slime-devel:UTF-8 support for slime in Lispworks back end](http://common-lisp.net/pipermail/slime-devel/2008-September/015580.html)
 
-
-
