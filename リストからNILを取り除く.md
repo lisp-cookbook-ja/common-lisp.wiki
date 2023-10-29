@@ -1,20 +1,20 @@
 <!-- (ctime 1337645974 cuser nil mtime 1337646000 muser nil) -->
-|[|r|e|m|o|v|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|m|_|r|m|.|h|t|m|)|を|使|う|の|が|直|感|的|か|と|思|い|ま|す|が|、|[|m|a|p|c|a|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|a|p|c|_|.|h|t|m|)| |を|使|う|と|い|う|方|法|も|あ|り|ま|す|。|
-|
-|
-|`|`|`|c|l|
-|(|r|e|m|o|v|e| |n|i|l| |(|l|i|s|t| |1| |2| |3| |n|i|l| |4| |5| |6| |n|i|l| |7| |8| |9| |n|i|l|)|)|
-|;|=|>| | |(|1| |2| |3| |4| |5| |6| |7| |8| |9|)|
-|`|`|`|
-|
-|
-|`|`|`|c|l|
-|(|m|a|p|c|a|n| |(|l|a|m|b|d|a| |(|e|)|
-| | | | | | | | | | |(|a|n|d| |e| |(|l|i|s|t| |e|)|)|)|
-| | | | | | | | |(|l|i|s|t| |1| |2| |3| |n|i|l| |4| |5| |6| |n|i|l| |7| |8| |9| |n|i|l|)|)|
-|;|=|>| | |(|1| |2| |3| |4| |5| |6| |7| |8| |9|)|
-|`|`|`|
-|
-|#|#| |関|連|
-|[|[|一|致|す|る|要|素|を|全|て|取|り|除|く|]|]|
-|
+[remove](http://www.lispworks.com/reference/HyperSpec/Body/f_rm_rm.htm)を使うのが直感的かと思いますが、[mapcan](http://www.lispworks.com/reference/HyperSpec/Body/f_mapc_.htm) を使うという方法もあります。
+
+
+```cl
+(remove nil (list 1 2 3 nil 4 5 6 nil 7 8 9 nil))
+;=>  (1 2 3 4 5 6 7 8 9)
+```
+
+
+```cl
+(mapcan (lambda (e)
+          (and e (list e)))
+        (list 1 2 3 nil 4 5 6 nil 7 8 9 nil))
+;=>  (1 2 3 4 5 6 7 8 9)
+```
+
+## 関連
+[[一致する要素を全て取り除く]]
+

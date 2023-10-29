@@ -1,115 +1,115 @@
 <!-- (ctime 1619741719 cuser nil mtime 1619744395 muser nil) -->
-|*| |キ|ー|バ|イ|ン|ド|を|設|定|す|る|
-|
-|
-|`|`|`|c|l|
-|;|;|;| |L|T|K|の|b|i|n|d|
-|
-|(|q|l|:|q|u|i|c|k|l|o|a|d| |:|l|t|k|)|
-|
-|(|d|e|f|p|a|c|k|a|g|e| |:|e|x|4|-|2|4|
-| | |(|:|u|s|e| |:|c|o|m|m|o|n|-|l|i|s|p| |:|l|t|k|)|)|
-|
-|(|i|n|-|p|a|c|k|a|g|e| |:|e|x|4|-|2|4|)|
-|
-|(|d|e|f|u|n| |k|e|y|b|i|n|d|-|1| |(|)|
-| | |(|w|i|t|h|-|l|t|k| |(|)|
-| | | | |(|w|m|-|t|i|t|l|e| |*|t|k|*| |"|キ|ー|バ|イ|ン|ド|"|)|
-| | | | |(|m|i|n|s|i|z|e| |*|t|k|*| |6|0|0| |5|0|0|)|
-| | | | |(|l|e|t|*| |(|(|m|s|g| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|m|e|s|s|a|g|e|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|t|e|x|t| |"|キ|ー|バ|イ|ン|ド|の|テ|ス|ト|:| |A|l|t|-|q|で|終|了|"|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|w|i|d|t|h| |1|0|0|0|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|b|a|c|k|g|r|o|u|n|d| |"|#|F|F|F|F|F|F|"|)|)|
-| | | | | | | | | | | |(|q|u|i|t|-|b|u|t|t|o|n| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|b|u|t|t|o|n|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|t|e|x|t| |"|Q|u|i|t|"|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d| |(|l|a|m|b|d|a| |(|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|s|e|t|f| |*|e|x|i|t|-|m|a|i|n|l|o|o|p|*| |t|)|)|)|)|)|
-| | | | | | |(|b|i|n|d| |*|t|k|*| |"|<|A|l|t|-|q|>|"|
-| | | | | | | | | | | | |(|l|a|m|b|d|a| |(|e|v|e|n|t|)|
-| | | | | | | | | | | | | | |(|d|e|c|l|a|r|e| |(|i|g|n|o|r|e| |e|v|e|n|t|)|)|
-| | | | | | | | | | | | | | |(|f|u|n|c|a|l|l| |(|c|o|m|m|a|n|d| |q|u|i|t|-|b|u|t|t|o|n|)|)|)|)|
-| | | | | | |(|p|a|c|k| |m|s|g| |:|s|i|d|e| |:|t|o|p| |:|f|i|l|l| |:|x|)|
-| | | | | | |(|p|a|c|k| |q|u|i|t|-|b|u|t|t|o|n| |:|s|i|d|e| |:|b|o|t|t|o|m| |:|f|i|l|l| |:|x|)|)|)|)|
-|
-|(|k|e|y|b|i|n|d|-|1|)|
-|`|`|`|
-|
-|
-|#| |キ|ー|バ|イ|ン|ド|を|設|定|す|る|②|
-|
-|
-|`|`|`|c|l|
-|(|q|l|:|q|u|i|c|k|l|o|a|d| |:|l|t|k|)|
-|
-|(|d|e|f|p|a|c|k|a|g|e| |:|l|t|k|d|o|c|-|b|i|n|d|
-| | |(|:|u|s|e| |:|c|o|m|m|o|n|-|l|i|s|p| |:|l|t|k|)|)|
-|
-|(|i|n|-|p|a|c|k|a|g|e| |:|l|t|k|d|o|c|-|b|i|n|d|)|
-|
-|(|d|e|f|u|n| |s|c|r|i|b|b|l|e| |(|)|
-| | |(|w|i|t|h|-|l|t|k| |(|)|
-| | | | |(|w|m|-|t|i|t|l|e| |*|t|k|*| |"|B|i|n|d|の|テ|ス|ト|"|)|
-|
-| | | | |;|;|オ|ブ|ジ|ェ|ク|ト|定|義|
-| | | | |(|l|e|t|*| |(|(|m|s|g| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|m|e|s|s|a|g|e|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|t|e|x|t| |"|C|t|r|l|-|r| |赤|色|、|C|t|r|l|-|b| |青|色|、| |C|t|r|l|-|g| |緑|色|、|A|l|t|-|q|で|終|了|"|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|w|i|d|t|h| |1|0|0|0|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|b|a|c|k|g|r|o|u|n|d| |"|#|F|F|F|F|F|F|"|)|)|
-| | | | | | | | | | | |(|s|t|a|t| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|m|e|s|s|a|g|e|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|t|e|x|t| |"|"|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|w|i|d|t|h| |1|0|0|0|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|b|a|c|k|g|r|o|u|n|d| |"|#|F|F|F|F|F|F|"|)|)|
-| | | | | | | | | | | |(|c|a|n|v|a|s| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|c|a|n|v|a|s| |:|b|a|c|k|g|r|o|u|n|d| |:|b|l|a|c|k|)|)|
-| | | | | | | | | | | |(|d|o|w|n| |n|i|l|)|
-| | | | | | | | | | | |(|c|o|l|o|r| |:|w|h|i|t|e|)|)|
-| | | | | | |(|p|a|c|k| |m|s|g| |:|s|i|d|e| |:|t|o|p| |:|f|i|l|l| |:|x|)|
-| | | | | | |(|p|a|c|k| |s|t|a|t| |:|s|i|d|e| |:|t|o|p| |:|f|i|l|l| |:|x|)|
-| | | | | | |(|p|a|c|k| |c|a|n|v|a|s|)|
-| | | | | | |;|;|マ|ウ|ス|ボ|タ|ン|定|義|
-| | | | | | |(|b|i|n|d| |c|a|n|v|a|s|
-| | | | | | | | | | | | |"|<|B|u|t|t|o|n|P|r|e|s|s|-|1|>|"|
-| | | | | | | | | | | | |(|l|a|m|b|d|a| |(|e|v|t|)|
-| | | | | | | | | | | | | | |(|s|e|t|f| |d|o|w|n| |t|)|
-| | | | | | | | | | | | | | |(|s|e|t|f| |(|t|e|x|t| |s|t|a|t|)| |"|<|B|u|t|t|o|n|P|r|e|s|s|-|1|>|"|)|
-| | | | | | | | | | | | | | |(|i|t|e|m|C|o|n|f|i|g|u|r|e| |c|a|n|v|a|s|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|c|r|e|a|t|e|-|o|v|a|l| |c|a|n|v|a|s|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|-| |(|e|v|e|n|t|-|x| |e|v|t|)| |1|0|)| |(|-| |(|e|v|e|n|t|-|y| |e|v|t|)| |1|0|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|+| |(|e|v|e|n|t|-|x| |e|v|t|)| |1|0|)| |(|+| |(|e|v|e|n|t|-|y| |e|v|t|)| |1|0|)|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | |"|f|i|l|l|"| |c|o|l|o|r|)|)|)|
-| | | | | | |(|b|i|n|d| |c|a|n|v|a|s|
-| | | | | | | | | | | | |"|<|B|u|t|t|o|n|R|e|l|e|a|s|e|-|1|>|"|
-| | | | | | | | | | | | |(|l|a|m|b|d|a| |(|e|v|t|)|
-| | | | | | | | | | | | | | |(|d|e|c|l|a|r|e| |(|i|g|n|o|r|e| |e|v|t|)|)|
-| | | | | | | | | | | | | | |(|s|e|t|f| |(|t|e|x|t| |s|t|a|t|)| |"|<|B|u|t|t|o|n|R|e|l|e|a|s|e|-|1|>|"|)|
-| | | | | | | | | | | | | | |(|s|e|t|f| |d|o|w|n| |n|i|l|)|)|)|
-| | | | | | |(|b|i|n|d| |c|a|n|v|a|s| |
-| | | | | | | | | | | | |"|<|M|o|t|i|o|n|>|"|
-| | | | | | | | | | | | |(|l|a|m|b|d|a| |(|e|v|t|)|
-| | | | | | | | | | | | | | |(|w|h|e|n| |d|o|w|n|
-| | | | | | | | | | | | | | | | |(|s|e|t|f| |(|t|e|x|t| |s|t|a|t|)| |"|<|B|u|t|t|o|n|P|r|e|s|s|-|1|>| |+| |<|M|o|t|i|o|n|>|"|)|
-| | | | | | | | | | | | | | | | |(|i|t|e|m|C|o|n|f|i|g|u|r|e| |c|a|n|v|a|s|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|c|r|e|a|t|e|-|o|v|a|l| |c|a|n|v|a|s|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|-| |(|e|v|e|n|t|-|x| |e|v|t|)| |1|0|)| |(|-| |(|e|v|e|n|t|-|y| |e|v|t|)| |1|0|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|+| |(|e|v|e|n|t|-|x| |e|v|t|)| |1|0|)| |(|+| |(|e|v|e|n|t|-|y| |e|v|t|)| |1|0|)|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |"|o|u|t|l|i|n|e|"| |c|o|l|o|r|)|)|)|)|
-| | | | | | |;|;|キ|ー|バ|イ|ン|ド|定|義|
-| | | | | | |(|b|i|n|d| |*|t|k|*| |"|<|A|l|t|-|q|>|"| | | | | | | | | | | | | | |;| |終|了|
-| | | | | | | | | | | | |(|l|a|m|b|d|a| |(|e|v|e|n|t|)|
-| | | | | | | | | | | | | | |(|d|e|c|l|a|r|e| |(|i|g|n|o|r|e| |e|v|e|n|t|)|)|
-| | | | | | | | | | | | | | |(|s|e|t|f| |*|e|x|i|t|-|m|a|i|n|l|o|o|p|*| |t|)|)|)|
-| | | | | | |(|b|i|n|d| |*|t|k|*| |"|<|C|o|n|t|r|o|l|-|b|>|"| | | | | | | | | | |;| |青|色|に|す|る|
-| | | | | | | | | | | | |(|l|a|m|b|d|a| |(|e|v|e|n|t|)|
-| | | | | | | | | | | | | | |(|d|e|c|l|a|r|e| |(|i|g|n|o|r|e| |e|v|e|n|t|)|)|
-| | | | | | | | | | | | | | |(|c|o|n|f|i|g|u|r|e| |c|a|n|v|a|s| |:|b|a|c|k|g|r|o|u|n|d| |:|b|l|u|e|)|)|)|
-| | | | | | |(|b|i|n|d| |*|t|k|*| |"|<|C|o|n|t|r|o|l|-|r|>|"| | | | | | | | | | |;| |赤|色|に|す|る|
-| | | | | | | | | | | | |(|l|a|m|b|d|a| |(|e|v|e|n|t|)|
-| | | | | | | | | | | | | | |(|d|e|c|l|a|r|e| |(|i|g|n|o|r|e| |e|v|e|n|t|)|)|
-| | | | | | | | | | | | | | |(|c|o|n|f|i|g|u|r|e| |c|a|n|v|a|s| |:|b|a|c|k|g|r|o|u|n|d| |:|r|e|d|)|)|)|
-| | | | | | |(|b|i|n|d| |*|t|k|*| |"|<|C|o|n|t|r|o|l|-|g|>|"| | | | | | | | | | |;| |緑|色|に|す|る|
-| | | | | | | | | | | | |(|l|a|m|b|d|a| |(|e|v|e|n|t|)|
-| | | | | | | | | | | | | | |(|d|e|c|l|a|r|e| |(|i|g|n|o|r|e| |e|v|e|n|t|)|)|
-| | | | | | | | | | | | | | |(|c|o|n|f|i|g|u|r|e| |c|a|n|v|a|s| |:|b|a|c|k|g|r|o|u|n|d| |:|g|r|e|e|n|)|)|)|)|)|)|
-|
-|(|s|c|r|i|b|b|l|e|)|
-|`|`|`|
-|
+* キーバインドを設定する
+
+
+```cl
+;;; LTKのbind
+
+(ql:quickload :ltk)
+
+(defpackage :ex4-24
+  (:use :common-lisp :ltk))
+
+(in-package :ex4-24)
+
+(defun keybind-1 ()
+  (with-ltk ()
+    (wm-title *tk* "キーバインド")
+    (minsize *tk* 600 500)
+    (let* ((msg (make-instance 'message
+                               :text "キーバインドのテスト: Alt-qで終了"
+                               :width 1000
+                               :background "#FFFFFF"))
+           (quit-button (make-instance 'button
+                                       :text "Quit"
+                                       :command (lambda ()
+                                                  (setf *exit-mainloop* t)))))
+      (bind *tk* "<Alt-q>"
+            (lambda (event)
+              (declare (ignore event))
+              (funcall (command quit-button))))
+      (pack msg :side :top :fill :x)
+      (pack quit-button :side :bottom :fill :x))))
+
+(keybind-1)
+```
+
+
+# キーバインドを設定する②
+
+
+```cl
+(ql:quickload :ltk)
+
+(defpackage :ltkdoc-bind
+  (:use :common-lisp :ltk))
+
+(in-package :ltkdoc-bind)
+
+(defun scribble ()
+  (with-ltk ()
+    (wm-title *tk* "Bindのテスト")
+
+    ;;オブジェクト定義
+    (let* ((msg (make-instance 'message
+                               :text "Ctrl-r 赤色、Ctrl-b 青色、 Ctrl-g 緑色、Alt-qで終了"
+                               :width 1000
+                               :background "#FFFFFF"))
+           (stat (make-instance 'message
+                                :text ""
+                                :width 1000
+                                :background "#FFFFFF"))
+           (canvas (make-instance 'canvas :background :black))
+           (down nil)
+           (color :white))
+      (pack msg :side :top :fill :x)
+      (pack stat :side :top :fill :x)
+      (pack canvas)
+      ;;マウスボタン定義
+      (bind canvas
+            "<ButtonPress-1>"
+            (lambda (evt)
+              (setf down t)
+              (setf (text stat) "<ButtonPress-1>")
+              (itemConfigure canvas
+                             (create-oval canvas
+                                          (- (event-x evt) 10) (- (event-y evt) 10)
+                                          (+ (event-x evt) 10) (+ (event-y evt) 10))
+                             "fill" color)))
+      (bind canvas
+            "<ButtonRelease-1>"
+            (lambda (evt)
+              (declare (ignore evt))
+              (setf (text stat) "<ButtonRelease-1>")
+              (setf down nil)))
+      (bind canvas 
+            "<Motion>"
+            (lambda (evt)
+              (when down
+                (setf (text stat) "<ButtonPress-1> + <Motion>")
+                (itemConfigure canvas
+                               (create-oval canvas
+                                            (- (event-x evt) 10) (- (event-y evt) 10)
+                                            (+ (event-x evt) 10) (+ (event-y evt) 10))
+                               "outline" color))))
+      ;;キーバインド定義
+      (bind *tk* "<Alt-q>"              ; 終了
+            (lambda (event)
+              (declare (ignore event))
+              (setf *exit-mainloop* t)))
+      (bind *tk* "<Control-b>"          ; 青色にする
+            (lambda (event)
+              (declare (ignore event))
+              (configure canvas :background :blue)))
+      (bind *tk* "<Control-r>"          ; 赤色にする
+            (lambda (event)
+              (declare (ignore event))
+              (configure canvas :background :red)))
+      (bind *tk* "<Control-g>"          ; 緑色にする
+            (lambda (event)
+              (declare (ignore event))
+              (configure canvas :background :green))))))
+
+(scribble)
+```
+

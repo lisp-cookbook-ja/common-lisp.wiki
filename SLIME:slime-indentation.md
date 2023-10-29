@@ -1,136 +1,136 @@
 <!-- (ctime 1529825505 cuser nil mtime 1573371720 muser nil) -->
-|[|[|S|L|I|M|E|]|]|
-|
-|E|m|a|c|s|に|付|属|す|る|c|l|-|i|n|d|e|n|t|.|e|l|の|機|能|を|拡|張|し|た|[|[|S|L|I|M|E|]|]|の|c|o|n|t|r|i|b|モ|ジ|ュ|ー|ル|で|す|。|イ|ン|デ|ン|ト|の|ス|タ|イ|ル|を|定|義|で|き|、|c|o|m|m|o|n|-|l|i|s|p|-|s|e|t|-|s|t|y|l|e|コ|マ|ン|ド|で|切|り|替|え|ら|れ|る|よ|う|に|な|っ|て|い|ま|す|。|
-|
-|-|-|-|-|
-|
-|[|[|$|$|t|o|c|]|]|
-|
-|-|-|-|-|
-|
-|#| |設|定|
-|
-|s|l|i|m|e|-|i|n|d|e|n|t|a|t|i|o|n|を|有|効|に|す|る|に|は|、|s|l|i|m|e|-|s|e|t|u|p|に|s|l|i|m|e|-|i|n|d|e|n|t|a|t|i|o|n|を|指|定|し|ま|す|。|
-|
-|
-|`|`|`|c|l|
-|(|s|l|i|m|e|-|s|e|t|u|p| |'|(|s|l|i|m|e|-|f|a|n|c|y| |s|l|i|m|e|-|i|n|d|e|n|t|a|t|i|o|n|)|)|
-|`|`|`|
-|
-|の|よ|う|な|E|m|a|c|s| |L|i|s|p|コ|ー|ド|を|評|価|す|る|と|ロ|ー|ド|さ|れ|ま|す|。|.|e|m|a|c|s|に|書|い|て|お|け|ば|良|い|で|し|ょ|う|。|
-|
-|-|-|-|-|
-|
-|#| |ス|タ|イ|ル|の|切|り|替|え|
-|
-|c|o|m|m|o|n|-|l|i|s|p|-|s|e|t|-|s|t|y|l|e|コ|マ|ン|ド|を|利|用|し|ま|す|。|M|-|x| |c|o|m|m|o|n|-|l|i|s|p|-|s|e|t|-|s|t|y|l|e|す|る|と|
-|
-|
-|`|`|`|c|l|
-|S|p|e|c|i|f|y| |C|o|m|m|o|n| |L|i|s|p| |i|n|d|e|n|t|a|t|i|o|n| |s|t|y|l|e|:| |
-|`|`|`|
-|
-|と|い|う|プ|ロ|ン|プ|ト|が|E|m|a|c|s|の|ミ|ニ|バ|ッ|フ|ァ|に|表|示|さ|れ|る|の|で|、|ス|タ|イ|ル|の|名|前|を|指|定|し|ま|す|。|
-|
-|-|-|-|-|
-|
-|#| |定|義|済|み|の|ス|タ|イ|ル|
-|
-|:|b|a|s|i|c|:|
-|す|べ|て|の|オ|プ|シ|ョ|ン|を|デ|フ|ォ|ル|ト|に|設|定|す|る|ス|タ|イ|ル|。|
-|:|c|l|a|s|s|i|c|:|
-|1|9|9|5|年|当|時|の|c|l|-|i|n|d|e|n|t|.|e|l|を|エ|ミ|ュ|レ|ー|ト|す|る|ス|タ|イ|ル|。|[|i|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|i|f|.|h|t|m|)|の|t|h|e|n|部|と|e|l|s|e|部|の|イ|ン|デ|ン|ト|が|ス|ペ|ー|ス|2|個|分|に|な|り|、|[|c|a|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|c|a|s|e|_|.|h|t|m|)|の|各|c|l|a|u|s|e|の|b|o|d|y|部|が|k|e|y|部|よ|り|ス|ペ|ー|ス|2|個|分|深|く|イ|ン|デ|ン|ト|さ|れ|る|。|
-|:|m|o|d|e|r|n|:|
-|汎|用|的|な|ス|タ|イ|ル|。|[|g|l|o|s|s|a|r|y|/|l|a|m|b|d|a|_|l|i|s|t| |ラ|ム|ダ|リ|ス|ト|]|(|n|i|l|)|の|キ|ー|ワ|ー|ド|と|キ|ー|ワ|ー|ド|パ|ラ|メ|ー|タ|を|揃|え|、|[|l|o|o|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|l|o|o|p|.|h|t|m|)|の|s|u|b|c|l|a|u|s|e|の|イ|ン|デ|ン|ト|を|し|な|い|。|
-|:|s|b|c|l|:|
-|[|[|S|t|e|e|l| |B|a|n|k| |C|o|m|m|o|n| |L|i|s|p|]|]|の|ソ|ー|ス|コ|ー|ド|で|使|わ|れ|て|い|る|ス|タ|イ|ル|。|m|o|d|e|r|n|ス|タ|イ|ル|を|ベ|ー|ス|に|、|S|B|C|L|固|有|の|構|文|へ|の|対|応|、|タ|ブ|に|よ|る|イ|ン|デ|ン|ト|の|禁|止|、|7|8|桁|で|の|折|り|返|し|、|w|h|i|t|e|s|p|a|c|e|-|m|o|d|e|に|よ|る|タ|ブ|と|連|続|す|る|ス|ペ|ー|ス|の|可|視|化|を|す|る|。|
-|
-|-|-|-|-|
-|
-|#| |イ|ン|デ|ン|ト|例|
-|
-|#|#| |ラ|ム|ダ|リ|ス|ト|
-|
-|
-|`|`|`|c|l|
-|;|;| |b|a|s|i|c|
-|(|l|a|m|b|d|a| |(|x| |y| |&|o|p|t|i|o|n|a|l| |z|
-| | | | | | | | | |&|k|e|y| |a| |b|
-| | | | | | | | | | | |c|
-| | | | | | | | | |&|r|e|s|t| |r|e|s|t|)|
-| | |t|)|
-|
-|;|;| |m|o|d|e|r|n|,| |s|b|c|l|
-|(|l|a|m|b|d|a| |(|x| |y| |&|o|p|t|i|o|n|a|l| |z|
-| | | | | | | | | | | | | |&|k|e|y| |a| |b|
-| | | | | | | | | | | | | | | | | | |c|
-| | | | | | | | | | | | | |&|r|e|s|t| |r|e|s|t|)|
-| | |t|)|
-|
-|;|;| |c|l|a|s|s|i|c|
-|(|l|a|m|b|d|a| |(|x| |y| |&|o|p|t|i|o|n|a|l| |z|
-| | | | | | | | | |&|k|e|y| |a| |b|
-| | | | | | | | | |c|
-| | | | | | | | | |&|r|e|s|t| |r|e|s|t|)|
-| | |t|)|
-|`|`|`|
-|
-|#|#| |i|f|
-|
-|
-|`|`|`|c|l|
-|;|;| |b|a|s|i|c|,| |m|o|d|e|r|n|,| |s|b|c|l|
-|(|i|f| |(|a|t|o|m| |t|)|
-| | | | |t|
-| | | | |n|i|l|)|
-|
-|;|;| |c|l|a|s|s|i|c|
-|(|i|f| |(|a|t|o|m| |t|)|
-| | |t|
-| | |n|i|l|)|
-|`|`|`|
-|
-|#|#| |c|a|s|e|
-|
-|
-|`|`|`|c|l|
-|;|;| |b|a|s|i|c|,| |m|o|d|e|r|n|,| |s|b|c|l|
-|(|c|a|s|e| |x|
-| | |(|(|1| |3| |5| |7| |9|)|
-| | | |:|o|d|d|)|
-| | |(|(|0| |2| |4| |6| |8|)|
-| | | |:|e|v|e|n|)|)|
-|
-|;|;| |c|l|a|s|s|i|c|
-|(|c|a|s|e| |x|
-| | |(|(|1| |3| |5| |7| |9|)|
-| | | | | |:|o|d|d|)|
-| | |(|(|0| |2| |4| |6| |8|)|
-| | | | | |:|e|v|e|n|)|)|
-|`|`|`|
-|
-|#|#| |l|o|o|p|
-|
-|
-|`|`|`|c|l|
-|;|;| |b|a|s|i|c|,| |c|l|a|s|s|i|c|
-|(|l|o|o|p| |f|o|r| |i|
-| | | | | | | | |f|r|o|m| |0|
-| | | | | | | | | | |b|e|l|o|w| |1|0|
-| | | | | | |c|o|l|l|e|c|t| |i|)|
-|
-|;|;| |m|o|d|e|r|n|,| |s|b|c|l|
-|(|l|o|o|p| |f|o|r| |i|
-| | | | | | |f|r|o|m| |0|
-| | | | | | |b|e|l|o|w| |1|0|
-| | | | | | |c|o|l|l|e|c|t| |i|)|
-|`|`|`|
-|
-|-|-|-|-|
-|
-|#| |参|考|資|料|
-|
-|-| |[|h|t|t|p|s|:|/|/|g|i|t|h|u|b|.|c|o|m|/|s|l|i|m|e|/|s|l|i|m|e|/|b|l|o|b|/|m|a|s|t|e|r|/|c|o|n|t|r|i|b|/|s|l|i|m|e|-|c|l|-|i|n|d|e|n|t|.|e|l| |s|l|i|m|e|-|c|l|-|i|n|d|e|n|t|.|e|l|]|
-|-| |"|[|h|t|t|p|:|/|/|c|o|m|m|o|n|-|l|i|s|p|.|n|e|t|/|p|r|o|j|e|c|t|/|s|l|i|m|e|/|d|o|c|/|h|t|m|l|/|L|o|a|d|i|n|g|-|C|o|n|t|r|i|b|s|.|h|t|m|l|#|L|o|a|d|i|n|g|-|C|o|n|t|r|i|b|s| |8|.|1| |L|o|a|d|i|n|g| |C|o|n|t|r|i|b| |P|a|c|k|a|g|e|s|]|"| |-| |[|h|t|t|p|:|/|/|c|o|m|m|o|n|-|l|i|s|p|.|n|e|t|/|p|r|o|j|e|c|t|/|s|l|i|m|e|/|d|o|c|/|h|t|m|l|/| |S|L|I|M|E| |U|s|e|r| |M|a|n|u|a|l|]|
-|
+[[SLIME]]
+
+Emacsに付属するcl-indent.elの機能を拡張した[[SLIME]]のcontribモジュールです。インデントのスタイルを定義でき、common-lisp-set-styleコマンドで切り替えられるようになっています。
+
+----
+
+[[$$toc]]
+
+----
+
+# 設定
+
+slime-indentationを有効にするには、slime-setupにslime-indentationを指定します。
+
+
+```cl
+(slime-setup '(slime-fancy slime-indentation))
+```
+
+のようなEmacs Lispコードを評価するとロードされます。.emacsに書いておけば良いでしょう。
+
+----
+
+# スタイルの切り替え
+
+common-lisp-set-styleコマンドを利用します。M-x common-lisp-set-styleすると
+
+
+```cl
+Specify Common Lisp indentation style: 
+```
+
+というプロンプトがEmacsのミニバッファに表示されるので、スタイルの名前を指定します。
+
+----
+
+# 定義済みのスタイル
+
+:basic:
+すべてのオプションをデフォルトに設定するスタイル。
+:classic:
+1995年当時のcl-indent.elをエミュレートするスタイル。[if](http://www.lispworks.com/reference/HyperSpec/Body/s_if.htm)のthen部とelse部のインデントがスペース2個分になり、[case](http://www.lispworks.com/reference/HyperSpec/Body/m_case_.htm)の各clauseのbody部がkey部よりスペース2個分深くインデントされる。
+:modern:
+汎用的なスタイル。[glossary/lambda_list ラムダリスト](nil)のキーワードとキーワードパラメータを揃え、[loop](http://www.lispworks.com/reference/HyperSpec/Body/m_loop.htm)のsubclauseのインデントをしない。
+:sbcl:
+[[Steel Bank Common Lisp]]のソースコードで使われているスタイル。modernスタイルをベースに、SBCL固有の構文への対応、タブによるインデントの禁止、78桁での折り返し、whitespace-modeによるタブと連続するスペースの可視化をする。
+
+----
+
+# インデント例
+
+## ラムダリスト
+
+
+```cl
+;; basic
+(lambda (x y &optional z
+         &key a b
+           c
+         &rest rest)
+  t)
+
+;; modern, sbcl
+(lambda (x y &optional z
+             &key a b
+                  c
+             &rest rest)
+  t)
+
+;; classic
+(lambda (x y &optional z
+         &key a b
+         c
+         &rest rest)
+  t)
+```
+
+## if
+
+
+```cl
+;; basic, modern, sbcl
+(if (atom t)
+    t
+    nil)
+
+;; classic
+(if (atom t)
+  t
+  nil)
+```
+
+## case
+
+
+```cl
+;; basic, modern, sbcl
+(case x
+  ((1 3 5 7 9)
+   :odd)
+  ((0 2 4 6 8)
+   :even))
+
+;; classic
+(case x
+  ((1 3 5 7 9)
+     :odd)
+  ((0 2 4 6 8)
+     :even))
+```
+
+## loop
+
+
+```cl
+;; basic, classic
+(loop for i
+        from 0
+          below 10
+      collect i)
+
+;; modern, sbcl
+(loop for i
+      from 0
+      below 10
+      collect i)
+```
+
+----
+
+# 参考資料
+
+- [https://github.com/slime/slime/blob/master/contrib/slime-cl-indent.el slime-cl-indent.el]
+- "[http://common-lisp.net/project/slime/doc/html/Loading-Contribs.html#Loading-Contribs 8.1 Loading Contrib Packages]" - [http://common-lisp.net/project/slime/doc/html/ SLIME User Manual]
+

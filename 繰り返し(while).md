@@ -1,25 +1,26 @@
 <!-- (ctime 1329736276 cuser nil mtime 1329736295 muser nil) -->
-|C|o|m|m|o|n| |L|i|s|p|に|は|E|m|a|c|s| |L|i|s|p|の|様|な|w|h|i|l|e|は|存|在|し|ま|せ|ん|が|、|[|l|o|o|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|l|o|o|p|.|h|t|m|)|を|使|う|か|、|必|要|な|ら|ば|、|簡|単|な|マ|ク|ロ|を|書|く|こ|と|で|実|現|で|き|ま|す|。|~|%|
-|ま|た|、|ユ|ー|テ|ィ|リ|テ|ィ|系|の|ラ|イ|ブ|ラ|リ|に|も|良|く|含|ま|れ|て|い|ま|す|。|
-|#|#|#| |[|l|o|o|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|l|o|o|p|.|h|t|m|)|マ|ク|ロ|で|
-|
-|`|`|`|c|l|
-|(|l|o|o|p| |:|w|h|i|l|e| |(|n|o|t| |(|z|e|r|o|p| |(|r|a|n|d|o|m| |1|0|)|)|)|
-| | | | | | |:|d|o| |(|p|r|i|n|c| |"|.|"|)|)|
-|;|-|>| |.|.|.|.|.|
-|;|=|>| |N|I|L|
-|`|`|`|
-|#|#|#| |自|作|
-|
-|`|`|`|c|l|
-|(|d|e|f|m|a|c|r|o| |w|h|i|l|e| |(|t|e|s|t| |&|b|o|d|y| |b|o|d|y|)|
-| | |`|(|d|o| |(|)|
-| | | | | | | |(|(|n|o|t| |,|t|e|s|t|)|)|
-| | | | | |,|@|b|o|d|y|)|)|
-|
-|(|w|h|i|l|e| |(|n|o|t| |(|z|e|r|o|p| |(|r|a|n|d|o|m| |1|0|)|)|)|
-| | |(|p|r|i|n|c| |"|.|"|)|)|
-|;|-|>| |.|.|.|.|.|.|.|.|.|.|.|.|
-|;|=|>| |N|I|L|
-|`|`|`|
-|
+Common LispにはEmacs Lispの様なwhileは存在しませんが、[loop](http://www.lispworks.com/reference/HyperSpec/Body/m_loop.htm)を使うか、必要ならば、簡単なマクロを書くことで実現できます。
+
+また、ユーティリティ系のライブラリにも良く含まれています。
+### [loop](http://www.lispworks.com/reference/HyperSpec/Body/m_loop.htm)マクロで
+
+```cl
+(loop :while (not (zerop (random 10)))
+      :do (princ "."))
+;-> .....
+;=> NIL
+```
+### 自作
+
+```cl
+(defmacro while (test &body body)
+  `(do ()
+       ((not ,test))
+     ,@body))
+
+(while (not (zerop (random 10)))
+  (princ "."))
+;-> ............
+;=> NIL
+```
+

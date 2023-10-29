@@ -1,58 +1,58 @@
 <!-- (ctime 1336641072 cuser nil mtime 1336642601 muser nil) -->
-|X|M|L|文|章|構|築|
-|
-|`|`|`|c|l|
-|(|d|e|f|p|a|r|a|m|e|t|e|r| |*|d|o|c|*|
-| | |(|c|x|m|l|:|p|a|r|s|e|
-| | | |"|<|a| |x|m|l|n|s|=|'|h|t|t|p|:|/|/|t|i|p|s|.|l|i|s|p|-|u|s|e|r|s|.|o|r|g|/|c|o|m|m|o|n|-|l|i|s|p|'|>|<|b|>|1|<|/|b|>|<|b|>|1|<|/|b|>|<|b|>|9|<|/|b|>|<|c|>|2|<|/|c|>|<|/|a|>|"|
-| | | |(|s|t|p|:|m|a|k|e|-|b|u|i|l|d|e|r|)|)|)|
-|`|`|`|
-|
-|s|t|p|:|f|i|l|t|e|r|-|r|e|c|u|r|s|i|v|e|l|y|で|該|当|す|る|要|素|を|リ|ス|ト|に|抜|き|出|し|て|か|ら|リ|ス|ト|処|理|
-|
-|`|`|`|c|l|
-|(|l|e|t| |(|(|e|l|t|s| |(|s|t|p|:|f|i|l|t|e|r|-|r|e|c|u|r|s|i|v|e|l|y| |(|l|a|m|b|d|a| |(|c|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|a|n|d| |(|t|y|p|e|p| |c| |'|s|t|p|:|e|l|e|m|e|n|t|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|s|t|r|i|n|g|=| |"|b|"| |(|s|t|p|:|l|o|c|a|l|-|n|a|m|e| |c|)|)|)|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |*|d|o|c|*| |)|)|)|
-| | |(|d|o|l|i|s|t| |(|e| |e|l|t|s|)|
-| | | | |(|f|o|r|m|a|t| |t|
-| | | | | | | | | | | | |"|~|A| |=|>| |~|A|~|%|"|
-| | | | | | | | | | | | |(|s|t|p|:|l|o|c|a|l|-|n|a|m|e| |e|)| |(|s|t|p|:|s|t|r|i|n|g|-|v|a|l|u|e| |e|)|)|)|)|
-|;|-|>| | |b| |=|>| |1|
-|;| | | | |b| |=|>| |1|
-|;| | | | |b| |=|>| |9|
-|;|
-|;|=|>| | |N|I|L|
-|`|`|`|
-|s|t|p|:|o|f|-|n|a|m|e|を|利|用|し|た|場|合|(|(|t|y|p|e|p| |c| |'|s|t|p|:|e|l|e|m|e|n|t|)|(|s|t|r|i|n|g|=| |"|b|"| |(|s|t|p|:|l|o|c|a|l|-|n|a|m|e| |c|)|)|を|一|つ|に|ま|と|め|た|も|の|)|
-|
-|`|`|`|c|l|
-|(|l|e|t|*| |(|(|n|s| |(|s|t|p|:|n|a|m|e|s|p|a|c|e|-|u|r|i| |(|s|t|p|:|d|o|c|u|m|e|n|t|-|e|l|e|m|e|n|t| |*|d|o|c|*|)|)|)|
-| | | | | | | |(|e|l|t|s| |(|s|t|p|:|f|i|l|t|e|r|-|r|e|c|u|r|s|i|v|e|l|y| |(|s|t|p|:|o|f|-|n|a|m|e| |"|b|"| |n|s|)| |*|d|o|c|*| |)|)|)|
-| | |(|d|o|l|i|s|t| |(|e| |e|l|t|s|)|
-| | | | |(|f|o|r|m|a|t| |t|
-| | | | | | | | | | | | |"|~|A| |=|>| |~|A|~|%|"|
-| | | | | | | | | | | | |(|s|t|p|:|l|o|c|a|l|-|n|a|m|e| |e|)| |(|s|t|p|:|s|t|r|i|n|g|-|v|a|l|u|e| |e|)|)|)|)|
-|;|-|>| | |b| |=|>| |1|
-|;| | | | |b| |=|>| |1|
-|;| | | | |b| |=|>| |9|
-|;|
-|;|=|>| | |N|I|L|
-|`|`|`|
-|s|t|p|:|d|o|-|r|e|c|u|r|s|i|v|e|l|y|で|、|リ|ス|ト|に|は|ま|と|め|ず|、|再|帰|的|に|処|理|
-|
-|`|`|`|c|l|
-|(|s|t|p|:|d|o|-|r|e|c|u|r|s|i|v|e|l|y| |(|e| |*|d|o|c|*|)|
-| | |(|w|h|e|n| |(|a|n|d| |(|t|y|p|e|p| |e| |'|s|t|p|:|e|l|e|m|e|n|t|)|
-| | | | | | | | | | | | | |(|s|t|r|i|n|g|=| |"|b|"| |(|s|t|p|:|l|o|c|a|l|-|n|a|m|e| |e|)|)|)|
-| | | | |(|f|o|r|m|a|t| |t|
-| | | | | | | | | | | | |"|~|A| |=|>| |~|A|~|%|"|
-| | | | | | | | | | | | |(|s|t|p|:|l|o|c|a|l|-|n|a|m|e| |e|)| |(|s|t|p|:|s|t|r|i|n|g|-|v|a|l|u|e| |e|)|)|)|)|
-|;|-|>| | |b| |=|>| |1|
-|;| | | | |b| |=|>| |1|
-|;| | | | |b| |=|>| |9|
-|;|
-|;|=|>| | |N|I|L|
-|`|`|`|
-|
+XML文章構築
+
+```cl
+(defparameter *doc*
+  (cxml:parse
+   "<a xmlns='http://tips.lisp-users.org/common-lisp'><b>1</b><b>1</b><b>9</b><c>2</c></a>"
+   (stp:make-builder)))
+```
+
+stp:filter-recursivelyで該当する要素をリストに抜き出してからリスト処理
+
+```cl
+(let ((elts (stp:filter-recursively (lambda (c)
+                                      (and (typep c 'stp:element)
+                                           (string= "b" (stp:local-name c))))
+                                    *doc* )))
+  (dolist (e elts)
+    (format t
+            "~A => ~A~%"
+            (stp:local-name e) (stp:string-value e))))
+;->  b => 1
+;    b => 1
+;    b => 9
+;
+;=>  NIL
+```
+stp:of-nameを利用した場合((typep c 'stp:element)(string= "b" (stp:local-name c))を一つにまとめたもの)
+
+```cl
+(let* ((ns (stp:namespace-uri (stp:document-element *doc*)))
+       (elts (stp:filter-recursively (stp:of-name "b" ns) *doc* )))
+  (dolist (e elts)
+    (format t
+            "~A => ~A~%"
+            (stp:local-name e) (stp:string-value e))))
+;->  b => 1
+;    b => 1
+;    b => 9
+;
+;=>  NIL
+```
+stp:do-recursivelyで、リストにはまとめず、再帰的に処理
+
+```cl
+(stp:do-recursively (e *doc*)
+  (when (and (typep e 'stp:element)
+             (string= "b" (stp:local-name e)))
+    (format t
+            "~A => ~A~%"
+            (stp:local-name e) (stp:string-value e))))
+;->  b => 1
+;    b => 1
+;    b => 9
+;
+;=>  NIL
+```
+

@@ -1,49 +1,49 @@
 <!-- (ctime 1586446374 cuser nil mtime 1586447198 muser nil) -->
-|[|[|o|s|]|]|
-|
-|L|i|n|u|x|の|デ|ィ|ス|ト|リ|ビ|ュ|ー|シ|ョ|ン|ご|と|に|リ|リ|ー|ス|バ|ー|ジ|ョ|ン|を|格|納|し|た|フ|ァ|イ|ル|が|そ|れ|ぞ|れ|固|有|の|フ|ァ|イ|ル|名|で|存|在|す|る|よ|う|で|す|の|で|、|こ|れ|ら|の|フ|ァ|イ|ル|を|検|出|す|る|こ|と|で|判|定|が|可|能|で|し|ょ|う|。|
-|
-|#| |定|義|例|
-|
-|
-|`|`|`|c|l|
-|(|d|e|f|v|a|r| |*|d|i|s|t|r|o|-|a|l|i|s|t|*|
-| | |'|(|(|:|S|u|S|E|
-| | | | | |"|/|e|t|c|/|S|u|S|E|-|r|e|l|e|a|s|e|"|)|
-| | | | |(|:|r|e|d|h|a|t|
-| | | | | |"|/|e|t|c|/|r|e|d|h|a|t|-|r|e|l|e|a|s|e|"|
-| | | | | |"|/|e|t|c|/|r|e|d|h|a|t|_|v|e|r|s|i|o|n|"|)|
-| | | | |(|:|f|e|d|o|r|a|
-| | | | | |"|/|e|t|c|/|f|e|d|o|r|a|-|r|e|l|e|a|s|e|"|)|
-| | | | |(|:|s|l|a|c|k|w|a|r|e|
-| | | | | |"|/|e|t|c|/|s|l|a|c|k|w|a|r|e|-|r|e|l|e|a|s|e|"|
-| | | | | |"|/|e|t|c|/|s|l|a|c|k|w|a|r|e|-|v|e|r|s|i|o|n|"|)|
-| | | | |(|:|d|e|b|i|a|n|
-| | | | | |"|/|e|t|c|/|d|e|b|i|a|n|_|r|e|l|e|a|s|e|"|
-| | | | | |"|/|e|t|c|/|d|e|b|i|a|n|_|v|e|r|s|i|o|n|"|
-| | | | | |"|/|e|t|c|/|o|s|-|r|e|l|e|a|s|e|"|)|
-| | | | |(|:|m|a|n|d|r|a|k|e|
-| | | | | |"|/|e|t|c|/|m|a|n|d|r|a|k|e|-|r|e|l|e|a|s|e|"|)|
-| | | | |(|:|y|e|l|l|o|w|d|o|g|
-| | | | | |"|/|e|t|c|/|y|e|l|l|o|w|d|o|g|-|r|e|l|e|a|s|e|"|)|
-| | | | |(|:|g|e|n|t|o|o|
-| | | | | |"|/|e|t|c|/|g|e|n|t|o|o|-|r|e|l|e|a|s|e|"|)|)|)|
-|
-|(|d|e|f|u|n| |d|e|t|e|c|t|-|d|i|s|t|r|o| |(|)|
-| | |(|c|a|r| |(|o|r| |(|f|i|n|d|-|i|f| |(|l|a|m|b|d|a| |(|x|)|
-| | | | | | | | | | | | | | | | | | | | | | |(|f|i|n|d|-|i|f| |#|'|p|r|o|b|e|-|f|i|l|e| |(|c|d|r| |x|)|)|)|
-| | | | | | | | | | | | | | | | | | | | |*|d|i|s|t|r|o|-|a|l|i|s|t|*|)|
-| | | | | | | | | | | |'|(|:|u|n|k|n|o|w|n|)|)|)|)|
-|`|`|`|
-|
-|#| |動|作|
-|
-|
-|`|`|`|c|l|
-|(|d|e|t|e|c|t|-|d|i|s|t|r|o|)|
-|;|=|>| |:|d|e|b|i|a|n|
-|`|`|`|
-|
-|#| |参|考|
-|-| |[|h|t|t|p|s|:|/|/|u|n|i|x|.|s|t|a|c|k|e|x|c|h|a|n|g|e|.|c|o|m|/|q|u|e|s|t|i|o|n|s|/|3|5|1|8|3|/|h|o|w|-|d|o|-|i|-|i|d|e|n|t|i|f|y|-|w|h|i|c|h|-|l|i|n|u|x|-|d|i|s|t|r|o|-|i|s|-|r|u|n|n|i|n|g| |H|o|w| |d|o| |I| |i|d|e|n|t|i|f|y| |w|h|i|c|h| |L|i|n|u|x| |d|i|s|t|r|o| |i|s| |r|u|n|n|i|n|g|?|]|
-|
+[[os]]
+
+Linuxのディストリビューションごとにリリースバージョンを格納したファイルがそれぞれ固有のファイル名で存在するようですので、これらのファイルを検出することで判定が可能でしょう。
+
+# 定義例
+
+
+```cl
+(defvar *distro-alist*
+  '((:SuSE
+     "/etc/SuSE-release")
+    (:redhat
+     "/etc/redhat-release"
+     "/etc/redhat_version")
+    (:fedora
+     "/etc/fedora-release")
+    (:slackware
+     "/etc/slackware-release"
+     "/etc/slackware-version")
+    (:debian
+     "/etc/debian_release"
+     "/etc/debian_version"
+     "/etc/os-release")
+    (:mandrake
+     "/etc/mandrake-release")
+    (:yellowdog
+     "/etc/yellowdog-release")
+    (:gentoo
+     "/etc/gentoo-release")))
+
+(defun detect-distro ()
+  (car (or (find-if (lambda (x)
+                      (find-if #'probe-file (cdr x)))
+                    *distro-alist*)
+           '(:unknown))))
+```
+
+# 動作
+
+
+```cl
+(detect-distro)
+;=> :debian
+```
+
+# 参考
+- [https://unix.stackexchange.com/questions/35183/how-do-i-identify-which-linux-distro-is-running How do I identify which Linux distro is running?]
+

@@ -1,104 +1,104 @@
 <!-- (ctime 1294028420 cuser nil mtime 1460644076 muser nil) -->
-|[|[|C|L|-|T|E|S|T|-|M|O|R|E|]|]| |[|[|テ|ス|ト|フ|レ|ー|ム|ワ|ー|ク|]|]|
-|
-|h|t|t|p|s|:|/|/|g|i|t|h|u|b|.|c|o|m|/|f|u|k|a|m|a|c|h|i|/|c|l|-|t|e|s|t|-|m|o|r|e|
-|
-|#| |特|徴|
-|
-|-| |T|A|P|で|の|結|果|出|力|
-|-| |テ|ス|ト|の|ス|ク|リ|プ|ト|と|し|て|の|実|行|を|サ|ポ|ー|ト|
-|
-|#| |概|要|
-|
-|
-|`|`|`|c|l|
-|(|r|e|q|u|i|r|e| |'|c|l|-|t|e|s|t|-|m|o|r|e|)|
-|;|;| |o|r|
-|(|l|o|a|d| |"|c|l|-|t|e|s|t|-|m|o|r|e|.|l|i|s|p|"|)|
-|
-|(|i|n|-|p|a|c|k|a|g|e| |:|c|l|-|t|e|s|t|-|m|o|r|e|)|
-|
-|(|p|l|a|n| |9|)|
-|
-|;|;| |c|h|e|c|k| |i|f| |f|i|r|s|t| |a|r|g|u|m|e|n|t| |i|s| |t|r|u|e|
-|(|o|k| |(|e|q| |g|o|t| |e|x|p|e|c|t|e|d|)| |"|D|e|s|c|r|i|p|t|i|o|n|"|)|
-|
-|;|;| |c|h|e|c|k| |i|f| |"|g|o|t|"| |e|q|u|a|l|s| |"|e|x|p|e|c|t|e|d|"|
-|(|i|s| |g|o|t| |e|x|p|e|c|t|e|d| |"|D|e|s|c|r|i|p|t|i|o|n|"|)|
-|(|i|s|n|t| |g|o|t| |e|x|p|e|c|t|e|d| |"|D|e|s|c|r|i|p|t|i|o|n|"|)|
-|;|;| |w|i|t|h| |:|t|e|s|t| |f|u|n|c|t|i|o|n|
-|(|i|s| |g|o|t| |e|x|p|e|c|t|e|d| |"|D|e|s|c|r|i|p|t|i|o|n|"| |:|t|e|s|t| |#|'|s|t|r|i|n|g|=|)|
-|
-|;|;| |r|a|t|h|e|r| |t|h|a|n| |p|r|i|n|t| |*|s|t|a|n|d|a|r|d|-|o|u|t|p|u|t|*| |"|#| |T|h|i|s| |i|s| |j|u|s|t| |a| |c|o|m|m|e|n|t|\|n|"|
-|(|d|i|a|g| |"|T|h|i|s| |i|s| |j|u|s|t| |a| |c|o|m|m|e|n|t|"|)|
-|
-|;|;| |m|a|c|r|o| |e|x|p|a|n|s|i|o|n|
-|(|i|s|-|e|x|p|a|n|d| |(|g|o|t| |m|a|c|r|o|)| |(|e|x|p|e|c|t|e|d| |:|l|i|k|e| |"|t|h|i|s|"|)| |"|D|e|s|c|r|i|p|t|i|o|n|"|)|
-|
-|;|;| |o|u|t|p|u|t|
-|(|i|s|-|p|r|i|n|t| |(|w|r|i|t|e|-|l|i|n|e| |"|a|i|u|e|o|"|)| |"|a|i|u|e|o|\|n|"| |"|D|e|s|c|r|i|p|t|i|o|n|"|)|
-|
-|;|;| |e|r|r|o|r|
-|(|i|s|-|e|r|r|o|r| |(|e|r|r|o|r| |"|h|o|g|e|"|)| |'|s|i|m|p|l|e|-|e|r|r|o|r| |"|D|e|s|c|r|i|p|t|i|o|n|"|)|
-|
-|;|;| |t|y|p|e|
-|(|i|s|-|t|y|p|e| |1|0| |'|n|u|m|b|e|r| |"|D|e|s|c|r|i|p|t|i|o|n|"|)|
-|
-|;|;| |r|e|g|u|l|a|r| |e|x|p|r|e|s|s|i|o|n|
-|(|l|i|k|e| |"|a|i|u|e|o|"| |"|[|i|u|]|e|"| |"|D|e|s|c|r|i|p|t|i|o|n|"|)|
-|
-|;|;| |f|u|n|c|t|i|o|n|s| |a|l|w|a|y|s| |p|a|s|s| |o|r| |f|a|i|l|
-|(|p|a|s|s| |"|D|e|s|c|r|i|p|t|i|o|n|"|)|
-|(|f|a|i|l| |"|D|e|s|c|r|i|p|t|i|o|n|"|)|
-|
-|;|;| |g|r|o|u|p|i|n|g| |t|e|s|t|s|
-|(|d|e|f|t|e|s|t| |t|e|s|t|-|a|
-| | |(|i|s| |"|A|"| |(|s|y|m|b|o|l|-|n|a|m|e| |:|a|)|)|
-| | |(|i|s|n|t| |"|b|"| |(|s|y|m|b|o|l|-|n|a|m|e| |:|b|)|)|)|
-|
-|(|r|u|n|-|t|e|s|t| |:|t|e|s|t|-|a|)|
-|(|r|u|n|-|t|e|s|t|-|a|l|l|)|
-|`|`|`|
-|
-|#| |イ|ン|ス|ト|ー|ル|
-|
-|Q|u|i|c|k|l|i|s|p|(|[|[|Q|u|i|c|k|l|i|s|p|を|使|う|]|]|)|で|イ|ン|ス|ト|ー|ル|で|き|ま|す|。|
-|
-|
-|`|`|`|c|l|
-|(|q|l|:|q|u|i|c|k|l|o|a|d| |:|c|l|-|t|e|s|t|-|m|o|r|e|)|
-|`|`|`|
-|
-|#| |テ|ス|ト|の|書|き|方|
-|
-|-| |o|k|
-|-| |i|s|
-|-| |i|s|n|t|
-|-| |i|s|-|e|x|p|a|n|d|
-|-| |i|s|-|p|r|i|n|t|
-|-| |i|s|-|e|r|r|o|r|
-|-| |i|s|-|t|y|p|e|
-|-| |l|i|k|e|
-|-| |d|i|a|g|
-|-| |p|a|s|s|
-|-| |f|a|i|l|
-|-| |p|l|a|n|
-|-| |r|u|n|-|t|e|s|t|
-|-| |r|u|n|-|t|e|s|t|-|a|l|l|
-|
-|#| |ス|ク|リ|プ|ト|と|し|て|の|実|行|
-|
-|[|h|t|t|p|:|/|/|t|i|p|s|.|l|i|s|p|-|u|s|e|r|s|.|o|r|g|/|c|o|m|m|o|n|-|l|i|s|p|/|i|n|d|e|x|.|c|g|i|?|%|e|3|%|8|2|%|b|9|%|e|3|%|8|2|%|a|f|%|e|3|%|8|3|%|a|a|%|e|3|%|8|3|%|9|7|%|e|3|%|8|3|%|8|8|%|e|3|%|8|1|%|a|e|%|e|5|%|a|e|%|9|f|%|e|8|%|a|1|%|8|c| |ス|ク|リ|プ|ト|と|し|て|実|行|]|す|る|場|合|、|通|常|の|実|行|と|以|下|の|点|で|異|な|り|ま|す|。|
-|
-|-| |終|了|時|に|自|動|で|結|果|を|集|計|、|表|示|
-|-| |途|中|で|エ|ラ|ー|が|出|た|と|き|に|デ|バ|ッ|ガ|を|表|示|せ|ず|終|了|
-|-| |p|l|a|n|で|テ|ス|ト|の|数|を|指|定|し|て|お|け|ば|、|テ|ス|ト|が|正|常|通|り|に|す|べ|て|実|行|さ|れ|た|か|を|確|認|で|き|る|
-|
-|こ|の|実|行|形|式|の|場|合|、|r|u|n|-|t|e|s|t|-|a|l|l|は|必|要|あ|り|ま|せ|ん|。|A|l|l|e|g|r|o| |C|L|,| |S|B|C|L|,| |C|M|U|C|L|,| |C|l|o|z|u|r|e| |C|L|,| |E|C|L|,| |C|L|I|S|P|で|サ|ポ|ー|ト|さ|れ|て|い|ま|す|(|他|の|処|理|系|の|場|合|は|r|u|n|-|t|e|s|t|-|a|l|l|が|必|要|で|す|)|。|
-|
-|#| |そ|の|他|
-|
-|#|#| |デ|フ|ォ|ル|ト|の|テ|ス|ト|関|数|を|指|定|す|る|
-|
-|テ|ス|ト|関|数|は|デ|フ|ォ|ル|ト|で|"|e|q|u|a|l|"|を|使|っ|て|テ|ス|ト|し|ま|す|。|こ|の|デ|フ|ォ|ル|ト|の|比|較|関|数|は|*|d|e|f|a|u|l|t|-|t|e|s|t|-|f|u|n|c|t|i|o|n|*|で|定|義|さ|れ|て|お|り|、|自|由|に|設|定|す|る|こ|と|が|で|き|ま|す|。|
-|
+[[CL-TEST-MORE]] [[テストフレームワーク]]
+
+https://github.com/fukamachi/cl-test-more
+
+# 特徴
+
+- TAPでの結果出力
+- テストのスクリプトとしての実行をサポート
+
+# 概要
+
+
+```cl
+(require 'cl-test-more)
+;; or
+(load "cl-test-more.lisp")
+
+(in-package :cl-test-more)
+
+(plan 9)
+
+;; check if first argument is true
+(ok (eq got expected) "Description")
+
+;; check if "got" equals "expected"
+(is got expected "Description")
+(isnt got expected "Description")
+;; with :test function
+(is got expected "Description" :test #'string=)
+
+;; rather than print *standard-output* "# This is just a comment\n"
+(diag "This is just a comment")
+
+;; macro expansion
+(is-expand (got macro) (expected :like "this") "Description")
+
+;; output
+(is-print (write-line "aiueo") "aiueo\n" "Description")
+
+;; error
+(is-error (error "hoge") 'simple-error "Description")
+
+;; type
+(is-type 10 'number "Description")
+
+;; regular expression
+(like "aiueo" "[iu]e" "Description")
+
+;; functions always pass or fail
+(pass "Description")
+(fail "Description")
+
+;; grouping tests
+(deftest test-a
+  (is "A" (symbol-name :a))
+  (isnt "b" (symbol-name :b)))
+
+(run-test :test-a)
+(run-test-all)
+```
+
+# インストール
+
+Quicklisp([[Quicklispを使う]])でインストールできます。
+
+
+```cl
+(ql:quickload :cl-test-more)
+```
+
+# テストの書き方
+
+- ok
+- is
+- isnt
+- is-expand
+- is-print
+- is-error
+- is-type
+- like
+- diag
+- pass
+- fail
+- plan
+- run-test
+- run-test-all
+
+# スクリプトとしての実行
+
+[http://tips.lisp-users.org/common-lisp/index.cgi?%e3%82%b9%e3%82%af%e3%83%aa%e3%83%97%e3%83%88%e3%81%ae%e5%ae%9f%e8%a1%8c スクリプトとして実行]する場合、通常の実行と以下の点で異なります。
+
+- 終了時に自動で結果を集計、表示
+- 途中でエラーが出たときにデバッガを表示せず終了
+- planでテストの数を指定しておけば、テストが正常通りにすべて実行されたかを確認できる
+
+この実行形式の場合、run-test-allは必要ありません。Allegro CL, SBCL, CMUCL, Clozure CL, ECL, CLISPでサポートされています(他の処理系の場合はrun-test-allが必要です)。
+
+# その他
+
+## デフォルトのテスト関数を指定する
+
+テスト関数はデフォルトで"equal"を使ってテストします。このデフォルトの比較関数は*default-test-function*で定義されており、自由に設定することができます。
+

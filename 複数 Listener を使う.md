@@ -1,75 +1,75 @@
 <!-- (ctime 1252504504 cuser nil mtime 1252507229 muser nil) -->
-|[|[|e|l|i|]|]| |[|[|l|i|s|t|e|n|e|r|]|]| |[|[|ス|レ|ッ|ド|]|]|
-|#| |複|数| |L|i|s|t|e|n|e|r| |を|使|う|
-|-| |簡|単|に|い|う|と|、|ひ|と|つ|の| |L|i|s|p| |上|に|マ|ル|チ|プ|ロ|セ|ス|で|R|E|P|L|を|た|く|さ|ん|持|て|る|と|い|う|機|能|で|す|。|
-|
-|-| |e|l|i| |で|は|ひ|と|つ|の| |L|i|s|p| |に|複|数|の| |L|i|s|t|e|n|e|r| |を|持|た|せ|る|こ|と|が|で|き|ま|す|。|
-|-| |そ|れ|ぞ|れ|の| |L|i|s|t|e|n|e|r| |は|、|L|i|s|p| |内|の|別|プ|ロ|セ|ス|と|し|て|動|作|し|ま|す|。|O|S|の|プ|ロ|セ|ス|と|し|て|は| |L|i|s|p| |単|体|で|す|。|
-|-| |そ|れ|ぞ|れ|の| |L|i|s|t|e|n|e|r| |は|、|E|m|a|c|s| |上|の|別|々|の|バ|ッ|フ|ァ|に|紐|付|け|ら|れ|ま|す|。|
-|-| |こ|の|エ|ン|ト|リ|で|は|、|複|数| |L|i|s|t|e|n|e|r| |の|起|動|と|終|了|手|順|を|紹|介|し|ま|す|。|
-|-| |前|提|と|し|て|、|M|-|x| |f|i|:|c|o|m|m|o|n|-|l|i|s|p| |に|て| |E|m|a|c|s| |の|サ|ブ|プ|ロ|セ|ス|と|し|て|L|i|s|p| |を|起|動|し|た|も|の|と|し|ま|す|。|
-|
-|`|`|`|c|l|
-|C|L|-|U|S|E|R|(|2|)|:| |:|p|r|o|c|e|s|s|e|s|
-|:|p|r|o|c|e|s|s|e|s|
-|P| |B|i|x| |D|i|s| |S|e|c| | | |d|S|e|c| |P|r|i| |S|t|a|t|e| | | | |P|r|o|c|e|s|s| |N|a|m|e|,| |W|h|o|s|t|a|t|e|,| |A|r|r|e|s|t|
-|#| | | |2| | | |3| | | |3| | | | |2|.|5| | | |0| |r|u|n|n|a|b|l|e| |I|n|i|t|i|a|l| |L|i|s|p| |L|i|s|t|e|n|e|r|
-|#| | | |3| | | |6| | | |0| | | | |0|.|0| | | |0| |w|a|i|t|i|n|g| | |C|o|n|n|e|c|t| |t|o| |E|m|a|c|s| |d|a|e|m|o|n|,| |w|a|i|t|i|n|g| |f|o|r| |i|n|p|u|t|
-|#| | | |4| | | |2| | | |0| | | | |0|.|0| | | |0| |i|n|a|c|t|i|v|e| |R|u|n| |B|a|r| |P|r|o|c|e|s|s|
-|#| | | |5| | | |5| | | |0| | | | |0|.|0| | | |0| |w|a|i|t|i|n|g| | |E|d|i|t|o|r| |S|e|r|v|e|r|,| |w|a|i|t|i|n|g| |f|o|r| |i|n|p|u|t|
-|C|L|-|U|S|E|R|(|3|)|:|
-|`|`|`|
-|こ|れ|は|、|M|-|x| |f|i|:|c|o|m|m|o|n|-|l|i|s|p| |を|実|行|し|た|直|後|の|プ|ロ|セ|ス|状|態|で|す|。|L|i|s|t|e|n|e|r| |が|ひ|と|つ|あ|り|ま|す|。|
-|#|#| |L|i|s|t|e|n|e|r| |起|動|
-|-| |(|f|i|:|o|p|e|n|-|l|i|s|p|-|l|i|s|t|e|n|e|r| |-|1| |"|m|y|-|l|i|s|p|-|l|i|s|t|e|n|e|r|"|)| |を| |E|m|a|c|s| |上|で| |e|l|i|s|p| |と|し|て|評|価|し|ま|す|。|(|M|-|:| |ま|た|は| |s|c|r|a|t|c|h| |バ|ッ|フ|ァ|に|て| |C|-|x| |C|-|e| |を|実|施|す|る|な|ど|)|
-|-| |"|*|m|y|-|l|i|s|p|-|l|i|s|t|e|n|e|r|*|"| |と|い|う|バ|ッ|フ|ァ|名|で| |R|E|P|L| |が|現|れ|ま|す|。|こ|れ|で|完|了|で|す|。|
-|-| |:|p|r|o|c|e|s|s|e|s| |で|プ|ロ|セ|ス|状|態|を|確|認|し|て|み|ま|す|。|
-|
-|`|`|`|c|l|
-|C|L|-|U|S|E|R|(|3|)|:| |:|p|r|o|c|e|s|s|e|s|
-|:|p|r|o|c|e|s|s|e|s|
-|P| |B|i|x| |D|i|s| |S|e|c| | | |d|S|e|c| |P|r|i| |S|t|a|t|e| | | | |P|r|o|c|e|s|s| |N|a|m|e|,| |W|h|o|s|t|a|t|e|,| |A|r|r|e|s|t|
-|#| | | |6| | | |3| | | |0| | | | |0|.|0| | | |0| |w|a|i|t|i|n|g| | |*|m|y|-|l|i|s|p|-|l|i|s|t|e|n|e|r|*|,| |w|a|i|t|i|n|g| |f|o|r| |i|n|p|u|t|
-|#| | | |2| | | |2| | | |3| | | | |0|.|0| | | |0| |r|u|n|n|a|b|l|e| |I|n|i|t|i|a|l| |L|i|s|p| |L|i|s|t|e|n|e|r|
-|#| | | |3| | | |6| | | |0| | | | |0|.|0| | | |0| |w|a|i|t|i|n|g| | |C|o|n|n|e|c|t| |t|o| |E|m|a|c|s| |d|a|e|m|o|n|,| |w|a|i|t|i|n|g| |f|o|r| |i|n|p|u|t|
-|#| | | |4| | | |0| | | |0| | | | |0|.|0| | | |0| |i|n|a|c|t|i|v|e| |R|u|n| |B|a|r| |P|r|o|c|e|s|s|
-|#| | | |5| | | |0| | | |0| | | | |0|.|0| | | |0| |w|a|i|t|i|n|g| | |E|d|i|t|o|r| |S|e|r|v|e|r|,| |w|a|i|t|i|n|g| |f|o|r| |i|n|p|u|t|
-|C|L|-|U|S|E|R|(|4|)|:|
-|`|`|`|
-|*|m|y|-|l|i|s|p|-|l|i|s|t|e|n|e|r|*| |と|い|う|プ|ロ|セ|ス|名|で| |L|i|s|t|e|n|e|r| |プ|ロ|セ|ス|が|で|き|て|い|ま|す|。|
-|-| |な|お|、|f|i|:|o|p|e|n|-|l|i|s|p|-|l|i|s|t|e|n|e|r| |で|起|動|し|た|R|E|P|L|の|メ|ジ|ャ|ー|モ|ー|ド|は|、|f|i|:|i|n|f|e|r|i|o|r|-|c|o|m|m|o|n|-|l|i|s|p|-|m|o|d|e| |で|は|な|く|、|f|i|:|l|i|s|p|-|l|i|s|t|e|n|e|r|-|m|o|d|e| |に|な|り|ま|す|。|
-|
-|#|#| |L|i|s|t|e|n|e|r| |終|了|
-|-| |:|p|r|o|c|e|s|s|e|s| |に|て|終|了|し|た|い| |L|i|s|t|e|n|e|r| |が|紐|付|い|て|い|る|プ|ロ|セ|ス|を|確|認|し|ま|す|。|上|の|例|で|は|、|*|m|y|-|l|i|s|p|-|l|i|s|t|e|n|e|r|*| |で|し|た|。|
-|-| |:|k|i|l|l| |で|そ|の|プ|ロ|セ|ス|を|終|了|し|ま|す|。|
-|
-|`|`|`|c|l|
-|C|L|-|U|S|E|R|(|5|)|:| |:|k|i|l|l| |'|*|m|y|-|l|i|s|p|-|l|i|s|t|e|n|e|r|*|
-|C|L|-|U|S|E|R|(|6|)|:| |:|p|r|o|c|e|s|s|e|s|
-|:|p|r|o|c|e|s|s|e|s|
-|P| |B|i|x| |D|i|s| |S|e|c| | | |d|S|e|c| |P|r|i| |S|t|a|t|e| | | | |P|r|o|c|e|s|s| |N|a|m|e|,| |W|h|o|s|t|a|t|e|,| |A|r|r|e|s|t|
-|#| | | |2| | | |4| | | |3| | | | |0|.|1| | | |0| |r|u|n|n|a|b|l|e| |I|n|i|t|i|a|l| |L|i|s|p| |L|i|s|t|e|n|e|r|
-|#| | | |4| | | |0| | | |0| | | | |0|.|0| | | |0| |i|n|a|c|t|i|v|e| |R|u|n| |B|a|r| |P|r|o|c|e|s|s|
-|#| | | |5| | | |0| | | |0| | | | |0|.|0| | | |0| |w|a|i|t|i|n|g| | |E|d|i|t|o|r| |S|e|r|v|e|r|,| |w|a|i|t|i|n|g| |f|o|r| |i|n|p|u|t|
-|#| | | |3| | | |0| | | |0| | | | |0|.|0| | | |0| |w|a|i|t|i|n|g| | |C|o|n|n|e|c|t| |t|o| |E|m|a|c|s| |d|a|e|m|o|n|,| |w|a|i|t|i|n|g| |f|o|r| |i|n|p|u|t|
-|C|L|-|U|S|E|R|(|7|)|:|
-|`|`|`|
-|ち|ゃ|ん|と|消|え|て|ま|す|ね|。|
-|-| |:|e|x|i|t| |を|実|行|す|る|と|、|ど|の| |L|i|s|t|e|n|e|r| |で|評|価|し|た|か|に|関|わ|ら|ず|、|L|i|s|p| |自|体|が|終|了|し|ま|す|の|で|要|注|意|で|す|。|
-|
-|#|#| |補|足|：|l|i|s|p|-|l|i|s|t|e|n|e|r|-|m|o|d|e|
-|-| |f|i|:|o|p|e|n|-|l|i|s|p|-|l|i|s|t|e|n|e|r| |で|開|い|た|R|E|P|L|の|バ|ッ|フ|ァ|は|、|f|i|:|i|n|f|e|r|i|o|r|-|c|o|m|m|o|n|-|l|i|s|p|-|m|o|d|e|に|は|な|り|ま|せ|ん|。|f|i|:|l|i|s|p|-|l|i|s|t|e|n|e|r|-|m|o|d|e|に|な|り|ま|す|。|
-|-| |そ|の|た|め|、|h|o|o|k|等|の|設|定|は|、|f|i|:|i|n|f|e|r|i|o|r|-|c|o|m|m|o|n|-|l|i|s|p|-|m|o|d|e|の|も|の|は|適|用|さ|れ|ま|せ|ん|。|
-|-| |f|i|:|l|i|s|p|-|l|i|s|t|e|n|e|r|-|m|o|d|e| |の| |h|o|o|k| |に|個|別|に|設|定|し|て|あ|げ|て|も|よ|い|で|す|が|、|次|の|構|成|関|係|に|従|っ|て|、|メ|ジ|ャ|ー|モ|ー|ド|間|で|h|o|o|k|の|設|定|を|共|有|す|る|の|が|便|利|で|す|。|
-|
-|`|`|`|c|l|
-|f|i|:|i|n|f|e|r|i|o|r|-|c|o|m|m|o|n|-|l|i|s|p|-|m|o|d|e| | | | |f|i|:|l|i|s|p|-|m|o|d|e|-|h|o|o|k| |
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |f|i|:|s|u|b|p|r|o|c|e|s|s|-|m|o|d|e|-|h|o|o|k| |
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |f|i|:|i|n|f|e|r|i|o|r|-|c|o|m|m|o|n|-|l|i|s|p|-|m|o|d|e|-|h|o|o|k|
-|f|i|:|l|i|s|p|-|l|i|s|t|e|n|e|r|-|m|o|d|e| | | | | | | | | | | |f|i|:|l|i|s|p|-|m|o|d|e|-|h|o|o|k| |
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |f|i|:|s|u|b|p|r|o|c|e|s|s|-|m|o|d|e|-|h|o|o|k|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |f|i|:|l|i|s|p|-|l|i|s|t|e|n|e|r|-|m|o|d|e|-|h|o|o|k|
-|f|i|:|c|o|m|m|o|n|-|l|i|s|p|-|m|o|d|e| | | | | | | | | | | | | |f|i|:|l|i|s|p|-|m|o|d|e|-|h|o|o|k| |
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |f|i|:|c|o|m|m|o|n|-|l|i|s|p|-|m|o|d|e|-|h|o|o|k|
-|`|`|`|
-|
+[[eli]] [[listener]] [[スレッド]]
+# 複数 Listener を使う
+- 簡単にいうと、ひとつの Lisp 上にマルチプロセスでREPLをたくさん持てるという機能です。
+
+- eli ではひとつの Lisp に複数の Listener を持たせることができます。
+- それぞれの Listener は、Lisp 内の別プロセスとして動作します。OSのプロセスとしては Lisp 単体です。
+- それぞれの Listener は、Emacs 上の別々のバッファに紐付けられます。
+- このエントリでは、複数 Listener の起動と終了手順を紹介します。
+- 前提として、M-x fi:common-lisp にて Emacs のサブプロセスとしてLisp を起動したものとします。
+
+```cl
+CL-USER(2): :processes
+:processes
+P Bix Dis Sec   dSec Pri State    Process Name, Whostate, Arrest
+#   2   3   3    2.5   0 runnable Initial Lisp Listener
+#   3   6   0    0.0   0 waiting  Connect to Emacs daemon, waiting for input
+#   4   2   0    0.0   0 inactive Run Bar Process
+#   5   5   0    0.0   0 waiting  Editor Server, waiting for input
+CL-USER(3):
+```
+これは、M-x fi:common-lisp を実行した直後のプロセス状態です。Listener がひとつあります。
+## Listener 起動
+- (fi:open-lisp-listener -1 "my-lisp-listener") を Emacs 上で elisp として評価します。(M-: または scratch バッファにて C-x C-e を実施するなど)
+- "*my-lisp-listener*" というバッファ名で REPL が現れます。これで完了です。
+- :processes でプロセス状態を確認してみます。
+
+```cl
+CL-USER(3): :processes
+:processes
+P Bix Dis Sec   dSec Pri State    Process Name, Whostate, Arrest
+#   6   3   0    0.0   0 waiting  *my-lisp-listener*, waiting for input
+#   2   2   3    0.0   0 runnable Initial Lisp Listener
+#   3   6   0    0.0   0 waiting  Connect to Emacs daemon, waiting for input
+#   4   0   0    0.0   0 inactive Run Bar Process
+#   5   0   0    0.0   0 waiting  Editor Server, waiting for input
+CL-USER(4):
+```
+*my-lisp-listener* というプロセス名で Listener プロセスができています。
+- なお、fi:open-lisp-listener で起動したREPLのメジャーモードは、fi:inferior-common-lisp-mode ではなく、fi:lisp-listener-mode になります。
+
+## Listener 終了
+- :processes にて終了したい Listener が紐付いているプロセスを確認します。上の例では、*my-lisp-listener* でした。
+- :kill でそのプロセスを終了します。
+
+```cl
+CL-USER(5): :kill '*my-lisp-listener*
+CL-USER(6): :processes
+:processes
+P Bix Dis Sec   dSec Pri State    Process Name, Whostate, Arrest
+#   2   4   3    0.1   0 runnable Initial Lisp Listener
+#   4   0   0    0.0   0 inactive Run Bar Process
+#   5   0   0    0.0   0 waiting  Editor Server, waiting for input
+#   3   0   0    0.0   0 waiting  Connect to Emacs daemon, waiting for input
+CL-USER(7):
+```
+ちゃんと消えてますね。
+- :exit を実行すると、どの Listener で評価したかに関わらず、Lisp 自体が終了しますので要注意です。
+
+## 補足：lisp-listener-mode
+- fi:open-lisp-listener で開いたREPLのバッファは、fi:inferior-common-lisp-modeにはなりません。fi:lisp-listener-modeになります。
+- そのため、hook等の設定は、fi:inferior-common-lisp-modeのものは適用されません。
+- fi:lisp-listener-mode の hook に個別に設定してあげてもよいですが、次の構成関係に従って、メジャーモード間でhookの設定を共有するのが便利です。
+
+```cl
+fi:inferior-common-lisp-mode    fi:lisp-mode-hook 
+                                fi:subprocess-mode-hook 
+                                fi:inferior-common-lisp-mode-hook
+fi:lisp-listener-mode           fi:lisp-mode-hook 
+                                fi:subprocess-mode-hook
+                                fi:lisp-listener-mode-hook
+fi:common-lisp-mode             fi:lisp-mode-hook 
+                                fi:common-lisp-mode-hook
+```
+

@@ -1,30 +1,31 @@
 <!-- (ctime 1336648193 cuser nil mtime 1336648193 muser nil) -->
-|下|記|の|例|で|は|、|属|性|i|d|の|値|が|'|x|'|の|要|素|を|探|し|ま|す|。|~|%|
-|
-|ラ|イ|ブ|ラ|リ|の|導|入|方|法|
-|
-|`|`|`|c|l|
-|(|q|l|:|q|u|i|c|k|l|o|a|d| |:|x|p|a|t|h|)|
-|`|`|`|
-|X|M|L|文|章|構|築|
-|
-|`|`|`|c|l|
-|(|d|e|f|p|a|r|a|m|e|t|e|r| |*|d|o|c|*|
-| | |(|c|x|m|l|:|p|a|r|s|e|
-| | | |"|<|a| |x|m|l|n|s|=|'|h|t|t|p|:|/|/|t|i|p|s|.|l|i|s|p|-|u|s|e|r|s|.|o|r|g|/|c|o|m|m|o|n|-|l|i|s|p|'|>|<|b|>|1|<|/|b|>|<|b| |i|d|=|'|x|'|>|1|<|/|b|>|<|b| |i|d|=|'|y|'|>|9|<|/|b|>|<|c|>|2|<|/|c|>|<|/|a|>|"|
-| | | |(|s|t|p|:|m|a|k|e|-|b|u|i|l|d|e|r|)|)|)|
-|`|`|`|
-|
-|`|`|`|c|l|
-|(|x|p|a|t|h|:|w|i|t|h|-|n|a|m|e|s|p|a|c|e|s| |(|(|"|x|"| |(|s|t|p|:|n|a|m|e|s|p|a|c|e|-|u|r|i| |(|s|t|p|:|d|o|c|u|m|e|n|t|-|e|l|e|m|e|n|t| |*|d|o|c|*|)|)|)|)|
-| | |(|d|o|l|i|s|t| |(|e| |(|x|p|a|t|h|:|a|l|l|-|n|o|d|e|s| |(|x|p|a|t|h|:|e|v|a|l|u|a|t|e| |"|/|/|x|:|b|[|@|i|d|=|'|x|'|]|"| |*|d|o|c|*|)|)|)|
-| | | | |(|f|o|r|m|a|t| |t|
-| | | | | | | | | | | | |"|~|A|[|@|i|d|=|'|~|A|'|]| |=|>| |~|A|~|%|"|
-| | | | | | | | | | | | |(|s|t|p|:|l|o|c|a|l|-|n|a|m|e| |e|)|
-| | | | | | | | | | | | |(|s|t|p|:|a|t|t|r|i|b|u|t|e|-|v|a|l|u|e| |e| |"|i|d|"|)|
-| | | | | | | | | | | | |(|s|t|p|:|s|t|r|i|n|g|-|v|a|l|u|e| |e|)|)|)|)|
-|;|-|>| | |b|[|@|i|d|=|'|x|'|]| |=|>| |1|
-|;|
-|;|=|>| | |N|I|L|
-|`|`|`|
-|
+下記の例では、属性idの値が'x'の要素を探します。
+
+
+ライブラリの導入方法
+
+```cl
+(ql:quickload :xpath)
+```
+XML文章構築
+
+```cl
+(defparameter *doc*
+  (cxml:parse
+   "<a xmlns='http://tips.lisp-users.org/common-lisp'><b>1</b><b id='x'>1</b><b id='y'>9</b><c>2</c></a>"
+   (stp:make-builder)))
+```
+
+```cl
+(xpath:with-namespaces (("x" (stp:namespace-uri (stp:document-element *doc*))))
+  (dolist (e (xpath:all-nodes (xpath:evaluate "//x:b[@id='x']" *doc*)))
+    (format t
+            "~A[@id='~A'] => ~A~%"
+            (stp:local-name e)
+            (stp:attribute-value e "id")
+            (stp:string-value e))))
+;->  b[@id='x'] => 1
+;
+;=>  NIL
+```
+

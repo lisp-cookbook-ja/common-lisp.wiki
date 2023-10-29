@@ -1,65 +1,65 @@
 <!-- (ctime 1619742158 cuser nil mtime 1619744739 muser nil) -->
-|*| |ラ|ベ|ル|
-|
-|
-|`|`|`|c|l|
-|;|;|;| |L|T|K|の|ラ|ベ|ル|を|テ|ス|ト|す|る|
-|
-|(|q|l|:|q|u|i|c|k|l|o|a|d| |:|l|t|k|)|
-|
-|
-|;|;| |パ|ッ|ケ|ー|ジ|の|作|成|
-|(|d|e|f|p|a|c|k|a|g|e| |:|e|x|4|-|1|4|
-| | |(|:|u|s|e| |:|c|o|m|m|o|n|-|l|i|s|p|
-| | | | | | | | |:|l|t|k|)|
-| | |(|:|e|x|p|o|r|t| |:|m|a|i|n|)|)|
-|
-|(|i|n|-|p|a|c|k|a|g|e| |:|e|x|4|-|1|4|)|
-|
-|(|d|e|f|u|n| |m|a|i|n| |(|)|
-| | |(|w|i|t|h|-|l|t|k| |(|)|
-| | | | |(|w|m|-|t|i|t|l|e| |*|t|k|*| |"|ラ|ベ|ル|テ|ス|ト|"|)|
-| | | | |(|m|i|n|s|i|z|e| |*|t|k|*| |3|0|0| |1|0|0|)|
-|
-| | | | |(|l|e|t|*| |(|(|l|b|l| |(|m|a|k|e|-|i|n|s|t|a|n|c|e|
-| | | | | | | | | | | | | | | | | |'|l|a|b|e|l|
-| | | | | | | | | | | | | | | | | |:|t|e|x|t| |"|"|
-| | | | | | | | | | | | | | | | | |:|b|a|c|k|g|r|o|u|n|d| |"|#|F|F|F|F|F|F|"|)|)|
-|
-| | | | | | | | | | | |(|f|r|a|d|i|o| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|f|r|a|m|e|)|)|
-| | | | | | | | | | | |(|r|1| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|r|a|d|i|o|-|b|u|t|t|o|n| |:|m|a|s|t|e|r| |f|r|a|d|i|o| |:|t|e|x|t| |"|い|ち|ば|ん|上|"| |:|v|a|l|u|e| |1| |:|v|a|r|i|a|b|l|e| |"|g|r|o|u|p|1|"|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d| |(|l|a|m|b|d|a| |(|v|a|l|u|e|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|f|o|r|m|a|t| |t| |"|r|a|d|i|o|-|b|u|t|t|o|n|1|_|c|l|i|c|k|!|:|~|A|~|%|"| |v|a|l|u|e|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|s|e|t|f| |(|t|e|x|t| |l|b|l|)| |"|い|ち|ば|ん|上|"|)|)|)|)|
-|
-| | | | | | | | | | | |(|r|2| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|r|a|d|i|o|-|b|u|t|t|o|n| |:|m|a|s|t|e|r| |f|r|a|d|i|o| |:|t|e|x|t| |"|真|ん|中|　|　|"| |:|v|a|l|u|e| |2| |:|v|a|r|i|a|b|l|e| |"|g|r|o|u|p|1|"|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d| |(|l|a|m|b|d|a| |(|v|a|l|u|e|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|f|o|r|m|a|t| |t| |"|r|a|d|i|o|-|b|u|t|t|o|n|2|_|c|l|i|c|k|!|:|~|A|~|%|"| |v|a|l|u|e|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|s|e|t|f| |(|t|e|x|t| |l|b|l|)| |"|真|ん|中|"| |)|)|)|)|
-|
-| | | | | | | | | | | |(|r|3| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|r|a|d|i|o|-|b|u|t|t|o|n| |:|m|a|s|t|e|r| |f|r|a|d|i|o| |:|t|e|x|t| |"|い|ち|ば|ん|下|"| |:|v|a|l|u|e| |3| |:|v|a|r|i|a|b|l|e| |"|g|r|o|u|p|1|"|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d| |(|l|a|m|b|d|a| |(|v|a|l|u|e|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|f|o|r|m|a|t| |t| |"|r|a|d|i|o|-|b|u|t|t|o|n|3|_|c|l|i|c|k|!|:|~|A|~|%|"| |v|a|l|u|e|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|s|e|t|f| |(|t|e|x|t| |l|b|l|)| |"|い|ち|ば|ん|下|"| |)|)|)|)|
-| | | | | | | | | | | |
-| | | | | | | | | | | |
-| | | | | | | | | | | |(|b|1| |(|m|a|k|e|-|i|n|s|t|a|n|c|e|
-| | | | | | | | | | | | | | | | |'|b|u|t|t|o|n|
-| | | | | | | | | | | | | | | | |:|t|e|x|t| |"|C|l|o|s|e|"|
-| | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d| |(|l|a|m|b|d|a| |(|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | |(|f|o|r|m|a|t| |t| |"|終|了|"|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | |(|s|e|t|f| |*|e|x|i|t|-|m|a|i|n|l|o|o|p|*| |t|)|)|)|)|)|
-| | | | | | |;|(|p|a|c|k| |(|l|i|s|t| |b|1| |b|2| |b|3|)| |:|s|i|d|e| |:|t|o|p|)|
-| | | | | | |;|(|p|a|c|k| |(|l|i|s|t| |b|1| |b|2| |b|3|)| |:|s|i|d|e| |:|l|e|f|t|)|
-| | | | | | |;|(|p|a|c|k| |(|l|i|s|t| |b|1| |b|2| |b|3|)| |:|s|i|d|e| |:|r|i|g|h|t|)|
-| | | | | | |;|(|p|a|c|k| |(|l|i|s|t| |b|1| |b|2| |b|3|)| |:|s|i|d|e| |:|b|o|t|t|o|m|)|
-|
-| | | | | | |(|p|a|c|k| |l|b|l| |:|s|i|d|e| |:|t|o|p| |:|f|i|l|l| |:|x|)|
-| | | | | | |(|p|a|c|k| |f|r|a|d|i|o| |:|s|i|d|e| |:|t|o|p|)|
-| | | | | | |(|p|a|c|k| |(|l|i|s|t| |r|1| |r|2| |r|3|)| |:|s|i|d|e| |:|t|o|p|)|
-| | | | | | |(|p|a|c|k| |b|1| |:|s|i|d|e| |:|t|o|p| |:|f|i|l|l| |:|x|)| |;| |f|i|l|l|を|指|定|す|る|と|、|W|i|i|n|d|o|w|の|ハ|シ|を|ド|ラ|ッ|グ|し|て|伸|ば|し|て|も|ボ|タ|ン|が|大|き|く|な|る|。|
-| | | | | | |)|)|)|
-|
-|(|m|a|i|n|)|
-|`|`|`|
-|
+* ラベル
+
+
+```cl
+;;; LTKのラベルをテストする
+
+(ql:quickload :ltk)
+
+
+;; パッケージの作成
+(defpackage :ex4-14
+  (:use :common-lisp
+        :ltk)
+  (:export :main))
+
+(in-package :ex4-14)
+
+(defun main ()
+  (with-ltk ()
+    (wm-title *tk* "ラベルテスト")
+    (minsize *tk* 300 100)
+
+    (let* ((lbl (make-instance
+                 'label
+                 :text ""
+                 :background "#FFFFFF"))
+
+           (fradio (make-instance 'frame))
+           (r1 (make-instance 'radio-button :master fradio :text "いちばん上" :value 1 :variable "group1"
+                              :command (lambda (value)
+                                         (format t "radio-button1_click!:~A~%" value)
+                                         (setf (text lbl) "いちばん上"))))
+
+           (r2 (make-instance 'radio-button :master fradio :text "真ん中　　" :value 2 :variable "group1"
+                              :command (lambda (value)
+                                         (format t "radio-button2_click!:~A~%" value)
+                                         (setf (text lbl) "真ん中" ))))
+
+           (r3 (make-instance 'radio-button :master fradio :text "いちばん下" :value 3 :variable "group1"
+                              :command (lambda (value)
+                                         (format t "radio-button3_click!:~A~%" value)
+                                         (setf (text lbl) "いちばん下" ))))
+           
+           
+           (b1 (make-instance
+                'button
+                :text "Close"
+                :command (lambda ()
+                           (format t "終了")
+                           (setf *exit-mainloop* t)))))
+      ;(pack (list b1 b2 b3) :side :top)
+      ;(pack (list b1 b2 b3) :side :left)
+      ;(pack (list b1 b2 b3) :side :right)
+      ;(pack (list b1 b2 b3) :side :bottom)
+
+      (pack lbl :side :top :fill :x)
+      (pack fradio :side :top)
+      (pack (list r1 r2 r3) :side :top)
+      (pack b1 :side :top :fill :x) ; fillを指定すると、Wiindowのハシをドラッグして伸ばしてもボタンが大きくなる。
+      )))
+
+(main)
+```
+

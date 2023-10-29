@@ -1,36 +1,36 @@
 <!-- (ctime 1431153805 cuser nil mtime 1431269795 muser nil) -->
-|[|[|イ|ン|タ|ー|ネ|ッ|ト|サ|ー|ビ|ス|]|]| |[|[|t|r|i|v|i|a|l|-|h|t|t|p|]|]| |[|[|ラ|イ|ブ|ラ|リ|]|]|
-|#| |特|定|の|U|R|L|か|ら|フ|ァ|イ|ル|を|ダ|ウ|ン|ロ|ー|ド|す|る|	|
-|[|[|C|L|i|k|i|:|t|r|i|v|i|a|l|-|h|t|t|p|]|]|を|利|用|
-|
-|`|`|`|c|l|
-|(|q|l|:|q|u|i|c|k|l|o|a|d| |:|t|r|i|v|i|a|l|-|h|t|t|p|)|
-|
-|(|t|r|i|v|i|a|l|-|h|t|t|p|:|h|t|t|p|-|d|o|w|n|l|o|a|d|
-| |;|;| |フ|ァ|イ|ル|の|U|R|L|
-| |"|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|e|r|a|t|i|.|c|o|m|/|l|i|s|p|l|o|g|o|_|a|l|i|e|n|.|s|v|g|"|
-| |;|;| |保|存|す|る|フ|ァ|イ|ル|名|
-| |"|/|t|m|p|/|l|i|s|p|l|o|g|o|_|a|l|i|e|n|.|s|v|g|"| | | | | | | | | | | | | | | | | | | | |　|
-| |;|;| |エ|ラ|ー|発|生|で|シ|グ|ナ|ル|を|上|げ|な|い|
-| |:|s|i|g|n|a|l|-|e|r|r|o|r|?| |n|i|l|)| |
-|;|=|>| | |4|1|7|8|3| |;|ダ|ウ|ン|ロ|ー|ド|し|た|バ|イ|ト|数|
-|;| | | | |"|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|e|r|a|t|i|.|c|o|m|/|l|i|s|p|l|o|g|o|_|a|l|i|e|n|.|s|v|g|"| |;|ダ|ウ|ン|ロ|ー|ド|し|た|U|R|L|
-|`|`|`|
-|
-|[|[|C|L|i|k|i|:|d|r|a|k|m|a|]|]|を|利|用|し|て|ダ|ウ|ン|ロ|ー|ド|ク|ラ|イ|ア|ン|ト|を|作|成|
-|
-|`|`|`|c|l|
-|(|d|e|f|u|n| |d|o|w|n|l|o|a|d|-|f|i|l|e| |(|f|i|l|e|n|a|m|e| |u|r|i|)|
-| | |(|w|i|t|h|-|o|p|e|n|-|f|i|l|e| |(|o|u|t| |f|i|l|e|n|a|m|e|
-| | | | | | | | | | | | | | | | | | | |:|d|i|r|e|c|t|i|o|n| |:|o|u|t|p|u|t|
-| | | | | | | | | | | | | | | | | | | |:|i|f|-|e|x|i|s|t|s| |:|s|u|p|e|r|s|e|d|e|
-| | | | | | | | | | | | | | | | | | | |:|e|l|e|m|e|n|t|-|t|y|p|e| |'|(|u|n|s|i|g|n|e|d|-|b|y|t|e| |8|)|)|
-| | | | |(|w|i|t|h|-|o|p|e|n|-|s|t|r|e|a|m| |(|i|n|p|u|t| |(|d|r|a|k|m|a|:|h|t|t|p|-|r|e|q|u|e|s|t| |u|r|i| |:|w|a|n|t|-|s|t|r|e|a|m| |t| |:|c|o|n|n|e|c|t|i|o|n|-|t|i|m|e|o|u|t| |n|i|l|)|)|
-| | | | | | |(|l|o|o|p| |:|f|o|r| |b| |:|=| |(|r|e|a|d|-|b|y|t|e| |i|n|p|u|t| |n|i|l| |-|1|)|
-| | | | | | | | | | | | |:|u|n|t|i|l| |(|m|i|n|u|s|p| |b|)|
-| | | | | | | | | | | | |:|d|o| |(|w|r|i|t|e|-|b|y|t|e| |b| |o|u|t|)|)|)|)|)|
-|
-|;|;| |利|用|例|
-|(|d|o|w|n|l|o|a|d|-|f|i|l|e| |"|a|l|i|e|n|.|s|v|g|"| |"|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|e|r|a|t|i|.|c|o|m|/|l|i|s|p|l|o|g|o|_|a|l|i|e|n|.|s|v|g|"|)|
-|`|`|`|
-|
+[[インターネットサービス]] [[trivial-http]] [[ライブラリ]]
+# 特定のURLからファイルをダウンロードする	
+[[CLiki:trivial-http]]を利用
+
+```cl
+(ql:quickload :trivial-http)
+
+(trivial-http:http-download
+ ;; ファイルのURL
+ "http://www.lisperati.com/lisplogo_alien.svg"
+ ;; 保存するファイル名
+ "/tmp/lisplogo_alien.svg"                    　
+ ;; エラー発生でシグナルを上げない
+ :signal-error? nil) 
+;=>  41783 ;ダウンロードしたバイト数
+;    "http://www.lisperati.com/lisplogo_alien.svg" ;ダウンロードしたURL
+```
+
+[[CLiki:drakma]]を利用してダウンロードクライアントを作成
+
+```cl
+(defun download-file (filename uri)
+  (with-open-file (out filename
+                   :direction :output
+                   :if-exists :supersede
+                   :element-type '(unsigned-byte 8))
+    (with-open-stream (input (drakma:http-request uri :want-stream t :connection-timeout nil))
+      (loop :for b := (read-byte input nil -1)
+            :until (minusp b)
+            :do (write-byte b out)))))
+
+;; 利用例
+(download-file "alien.svg" "http://www.lisperati.com/lisplogo_alien.svg")
+```
+

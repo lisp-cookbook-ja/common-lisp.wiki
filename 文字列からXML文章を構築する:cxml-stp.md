@@ -1,25 +1,25 @@
 <!-- (ctime 1336640081 cuser nil mtime 1336640081 muser nil) -->
-|こ|の|例|で|は|、|文|字|列|か|ら|S|T|P|を|構|築|し|て|い|ま|す|。|
-|
-|`|`|`|c|l|
-|(|d|e|f|p|a|r|a|m|e|t|e|r| |*|d|a|t|a|*|
-| | |(|c|x|m|l|:|p|a|r|s|e| |"|<|t|i|p|s|>|こ|ん|に|ち|は|<|/|t|i|p|s|>|"| |(|s|t|p|:|m|a|k|e|-|b|u|i|l|d|e|r|)|)|)|
-|
-|*|d|a|t|a|*|
-|;|=|>| | |#|.|(|C|X|M|L|-|S|T|P|-|I|M|P|L|:|:|D|O|C|U|M|E|N|T|
-|;| | | | | | | |:|C|H|I|L|D|R|E|N| |'|(|#|.|(|C|X|M|L|-|S|T|P|:|E|L|E|M|E|N|T|
-|;| | | | | | | | | | | | | | | | | | | | | | |#||| |:|P|A|R|E|N|T| |o|f| |t|y|p|e| |D|O|C|U|M|E|N|T| |||#|
-|;| | | | | | | | | | | | | | | | | | | | | | |:|C|H|I|L|D|R|E|N| |'|(|#|.|(|C|X|M|L|-|S|T|P|:|T|E|X|T|
-|;| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |#||| |:|P|A|R|E|N|T| |o|f| |t|y|p|e| |E|L|E|M|E|N|T| |||#|
-|;| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|D|A|T|A| |"|こ|ん|に|ち|は|"|)|)|
-|;| | | | | | | | | | | | | | | | | | | | | | |:|L|O|C|A|L|-|N|A|M|E| |"|t|i|p|s|"|)|)|)|
-|`|`|`|
-|
-|文|字|列|と|し|て|出|力|し|て|み|る|
-|
-|`|`|`|c|l|
-|(|s|t|p|:|s|e|r|i|a|l|i|z|e| |*|d|a|t|a|*| |(|c|x|m|l|:|m|a|k|e|-|s|t|r|i|n|g|-|s|i|n|k|)|)|
-|;|=|>| | |"|<|?|x|m|l| |v|e|r|s|i|o|n|=|\|"|1|.|0|\|"| |e|n|c|o|d|i|n|g|=|\|"|U|T|F|-|8|\|"|?|>|
-|;| | | | |<|t|i|p|s|>|こ|ん|に|ち|は|<|/|t|i|p|s|>|"|
-|`|`|`|
-|
+この例では、文字列からSTPを構築しています。
+
+```cl
+(defparameter *data*
+  (cxml:parse "<tips>こんにちは</tips>" (stp:make-builder)))
+
+*data*
+;=>  #.(CXML-STP-IMPL::DOCUMENT
+;       :CHILDREN '(#.(CXML-STP:ELEMENT
+;                      #| :PARENT of type DOCUMENT |#
+;                      :CHILDREN '(#.(CXML-STP:TEXT
+;                                     #| :PARENT of type ELEMENT |#
+;                                     :DATA "こんにちは"))
+;                      :LOCAL-NAME "tips")))
+```
+
+文字列として出力してみる
+
+```cl
+(stp:serialize *data* (cxml:make-string-sink))
+;=>  "<?xml version=\"1.0\" encoding=\"UTF-8\"?>
+;    <tips>こんにちは</tips>"
+```
+

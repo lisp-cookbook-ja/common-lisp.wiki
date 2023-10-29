@@ -1,27 +1,27 @@
 <!-- (ctime 1357998885 cuser nil mtime 1357998885 muser nil) -->
-|下|記|で|は|、|ラ|イ|ブ|ラ|リ|の|i|r|o|n|c|l|a|d|を|利|用|し|て|い|ま|す|。|
-|#| |ラ|イ|ブ|ラ|リ|の|導|入|方|法|
-|
-|`|`|`|c|l|
-|(|q|l|:|q|u|i|c|k|l|o|a|d| |:|i|r|o|n|c|l|a|d|)|
-|`|`|`|
-|#| |文|字|列|の|C|R|C|-|3|2|を|計|算|
-|
-|`|`|`|c|l|
-|;|;|;| |1|6|進|数|で|表|示|す|る|た|め|の|ユ|ー|テ|ィ|リ|テ|ィ|
-|(|d|e|f|u|n| |w|r|i|t|e|-|s|e|q|-|b|a|s|e|-|1|6| |(|s|e|q| |&|k|e|y| |(|(|:|s|t|r|e|a|m| |*|s|t|a|n|d|a|r|d|-|o|u|t|p|u|t|*|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |*|s|t|a|n|d|a|r|d|-|o|u|t|p|u|t|*|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |&|a|u|x| |(|*|p|r|i|n|t|-|b|a|s|e|*| |1|6|)|)|
-| | |(|m|a|p| |n|i|l| |(|l|a|m|b|d|a| |(|e|)| |(|w|r|i|t|e| |e|)|)| |s|e|q|)|)|
-|`|`|`|
-|
-|
-|`|`|`|c|l|
-|(|w|r|i|t|e|-|s|e|q|-|b|a|s|e|-|1|6| |
-| |(|c|r|y|p|t|o|:|d|i|g|e|s|t|-|s|e|q|u|e|n|c|e| |'|i|r|o|n|c|l|a|d|:|c|r|c|3|2| |
-| | | | | | | | | | | | | | | | | | | | | | | | | |(|c|r|y|p|t|o|:|a|s|c|i|i|-|s|t|r|i|n|g|-|t|o|-|b|y|t|e|-|a|r|r|a|y| |
-| | | | | | | | | | | | | | | | | | | | | | | | | | |"|T|h|e| |q|u|i|c|k| |b|r|o|w|n| |f|o|x| |j|u|m|p|s| |o|v|e|r| |t|h|e| |l|a|z|y| |d|o|g|"|)|)|)|
-|;|>|>| | |8|C|7|3|6|5|2|1|
-|;|=|>| | |N|I|L|
-|`|`|`|
-|
+下記では、ライブラリのironcladを利用しています。
+# ライブラリの導入方法
+
+```cl
+(ql:quickload :ironclad)
+```
+# 文字列のCRC-32を計算
+
+```cl
+;;; 16進数で表示するためのユーティリティ
+(defun write-seq-base-16 (seq &key ((:stream *standard-output*)
+                                    *standard-output*)
+                              &aux (*print-base* 16))
+  (map nil (lambda (e) (write e)) seq))
+```
+
+
+```cl
+(write-seq-base-16 
+ (crypto:digest-sequence 'ironclad:crc32 
+                         (crypto:ascii-string-to-byte-array 
+                          "The quick brown fox jumps over the lazy dog")))
+;>>  8C736521
+;=>  NIL
+```
+

@@ -1,161 +1,161 @@
 <!-- (ctime 1619742134 cuser nil mtime 1619744725 muser nil) -->
-|*| |p|a|c|k|後|の|オ|ブ|ジ|ェ|ク|ト|に|対|す|る|パ|ラ|メ|ー|タ|設|定|(|c|o|n|f|i|g|u|r|e|)|
-|
-|
-|`|`|`|c|l|
-|;|;|;| |p|a|c|k|後|の|オ|ブ|ジ|ェ|ク|ト|に|対|す|る|パ|ラ|メ|ー|タ|設|定|(|c|o|n|f|i|g|u|r|e|)|
-|
-|(|q|l|:|q|u|i|c|k|l|o|a|d| |:|l|t|k|)|
-|
-|
-|;|;| |パ|ッ|ケ|ー|ジ|の|作|成|
-|(|d|e|f|p|a|c|k|a|g|e| |:|e|x|4|-|1|0|
-| | |(|:|u|s|e| |:|c|o|m|m|o|n|-|l|i|s|p|
-| | | | | | | | |:|l|t|k|)|
-| | |(|:|e|x|p|o|r|t| |:|m|a|i|n|)|)|
-|
-|(|i|n|-|p|a|c|k|a|g|e| |:|e|x|4|-|1|0|)|
-|
-|(|d|e|f|u|n| |m|a|i|n| |(|)|
-| | |(|w|i|t|h|-|l|t|k| |(|)|
-| | | | |(|w|m|-|t|i|t|l|e| |*|t|k|*| |"|C|o|n|f|i|g|u|r|e|に|よ|る|R|G|B|設|定|テ|ス|ト|"|)|
-| | | | |(|l|e|t|*| |(|
-| | | | | | | | | | | |;|;| |ベ|ー|ス|用|フ|レ|ー|ム|(|赤|色|)|
-| | | | | | | | | | | |(|f|-|r|e|d| |(|m|a|k|e|-|i|n|s|t|a|n|c|e|
-| | | | | | | | | | | | | | | | | | | | | |'|f|r|a|m|e|)|)|
-|
-| | | | | | | | | | | |;|;| |ベ|ー|ス|用|フ|レ|ー|ム|(|青|色|)|
-| | | | | | | | | | | |(|f|-|b|l|u|e| |(|m|a|k|e|-|i|n|s|t|a|n|c|e|
-| | | | | | | | | | | | | | | | | | | | | |'|f|r|a|m|e|)|)|
-|
-| | | | | | | | | | | |;|;| |ベ|ー|ス|用|フ|レ|ー|ム|(|緑|色|)|
-| | | | | | | | | | | |(|f|-|g|r|e|e|n| |(|m|a|k|e|-|i|n|s|t|a|n|c|e|
-| | | | | | | | | | | | | | | | | | | | | |'|f|r|a|m|e|)|)|
-|
-| | | | | | | | | | | |;|;| |ベ|ー|ス|用|フ|レ|ー|ム|(|ボ|タ|ン|)|
-| | | | | | | | | | | |(|f|-|b|t|n| |(|m|a|k|e|-|i|n|s|t|a|n|c|e|
-| | | | | | | | | | | | | | | | | | | | | |'|f|r|a|m|e|)|)|
-| | | | | | | | | | | |
-|
-| | | | | | | | | | | |;|;| |R|G|B|値|目|視|用|ラ|ベ|ル|
-| | | | | | | | | | | |(|l|b|l|-|r|g|b| |(|m|a|k|e|-|i|n|s|t|a|n|c|e|
-| | | | | | | | | | | | | | | | | | | | | |'|l|a|b|e|l|
-| | | | | | | | | | | | | | | | | | | | | |:|m|a|s|t|e|r| |f|-|b|t|n|
-| | | | | | | | | | | | | | | | | | | | | |:|t|e|x|t| |"|R|G|B| |C|o|l|o|r|"|)|)|
-| | | | | | | | | | | |
-| | | | | | | | | | | |;|;| |赤|色|ラ|ベ|ル|
-| | | | | | | | | | | |(|l|b|l|-|r|e|d| |(|m|a|k|e|-|i|n|s|t|a|n|c|e|
-| | | | | | | | | | | | | | | | | | | | | |'|l|a|b|e|l|
-| | | | | | | | | | | | | | | | | | | | | |:|t|e|x|t| |"| | |R|E|D|:|"|
-| | | | | | | | | | | | | | | | | | | | | |:|m|a|s|t|e|r| |f|-|r|e|d|)|)|
-| | | | | | | | | | | |
-| | | | | | | | | | | |;|;| |青|色|ラ|ベ|ル|
-| | | | | | | | | | | |(|l|b|l|-|b|l|u|e| |(|m|a|k|e|-|i|n|s|t|a|n|c|e|
-| | | | | | | | | | | | | | | | | | | | | |'|l|a|b|e|l|
-| | | | | | | | | | | | | | | | | | | | | |:|t|e|x|t| |"| |B|L|U|E|:|"|
-| | | | | | | | | | | | | | | | | | | | | |:|m|a|s|t|e|r| |f|-|b|l|u|e|)|)|
-|
-| | | | | | | | | | | |;|;| |緑|色|ラ|ベ|ル|
-| | | | | | | | | | | |(|l|b|l|-|g|r|e|e|n| |(|m|a|k|e|-|i|n|s|t|a|n|c|e|
-| | | | | | | | | | | | | | | | | | | | | |'|l|a|b|e|l|
-| | | | | | | | | | | | | | | | | | | | | |:|t|e|x|t| |"|G|R|E|E|N|:|"|
-| | | | | | | | | | | | | | | | | | | | | |:|m|a|s|t|e|r| |f|-|g|r|e|e|n|)|)|
-|
-| | | | | | | | | | | |;|;| |赤|色|ス|ケ|ー|ル|値|
-| | | | | | | | | | | |(|l|b|l|-|s|c|a|l|e|-|r|e|d| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|l|a|b|e|l|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|m|a|s|t|e|r| |f|-|r|e|d|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|f|o|r|e|g|r|o|u|n|d| |:|r|e|d|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|t|e|x|t| |"|0|0|"|)|)|
-|
-| | | | | | | | | | | |;|;| |青|色|ス|ケ|ー|ル|値|
-| | | | | | | | | | | |(|l|b|l|-|s|c|a|l|e|-|b|l|u|e| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|l|a|b|e|l|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|m|a|s|t|e|r| |f|-|b|l|u|e|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|f|o|r|e|g|r|o|u|n|d| |:|b|l|u|e|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|t|e|x|t| |"|0|0|"|)|)|
-|
-| | | | | | | | | | | |;|;| |緑|色|ス|ケ|ー|ル|値|
-| | | | | | | | | | | |(|l|b|l|-|s|c|a|l|e|-|g|r|e|e|n| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|l|a|b|e|l|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|m|a|s|t|e|r| |f|-|g|r|e|e|n|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|f|o|r|e|g|r|o|u|n|d| |:|g|r|e|e|n|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|t|e|x|t| |"|0|0|"|)|)|
-|
-| | | | | | | | | | | |;|;| |赤|色|ス|ケ|ー|ル|
-| | | | | | | | | | | |(|s|c|-|r|e|d| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|s|c|a|l|e|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|m|a|s|t|e|r| |f|-|r|e|d|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|f|r|o|m| |0|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|t|o| |2|5|5|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|l|e|n|g|t|h| |3|0|0|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d| |(|l|a|m|b|d|a| |(|v|a|l|u|e|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|s|e|t|f| |(|t|e|x|t| |l|b|l|-|s|c|a|l|e|-|r|e|d|)| |(|f|o|r|m|a|t| |n|i|l| |"|~|2|,|'|0|x|"| |(|f|l|o|o|r| |v|a|l|u|e|)|)|)| |;|１|６|進|数|で|ラ|ベ|ル|に|表|示|(|必|ず|２|桁|表|示|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|c|o|n|f|i|g|u|r|e| |l|b|l|-|r|g|b| |:|b|a|c|k|g|r|o|u|n|d| |(|c|o|n|c|a|t|e|n|a|t|e| |'|s|t|r|i|n|g| |"|#|"| |(|t|e|x|t| |l|b|l|-|s|c|a|l|e|-|r|e|d|)| |(|t|e|x|t| |l|b|l|-|s|c|a|l|e|-|g|r|e|e|n|)| |(|t|e|x|t| |l|b|l|-|s|c|a|l|e|-|b|l|u|e|)|)|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |)|)|)|
-| | | | | | | | | | | |;|;| |青|色|ス|ケ|ー|ル|
-| | | | | | | | | | | |(|s|c|-|b|l|u|e| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|s|c|a|l|e|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|m|a|s|t|e|r| |f|-|b|l|u|e|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|f|r|o|m| |0|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|t|o| |2|5|5|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|l|e|n|g|t|h| |3|0|0|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d| |(|l|a|m|b|d|a| |(|v|a|l|u|e|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|s|e|t|f| |(|t|e|x|t| |l|b|l|-|s|c|a|l|e|-|b|l|u|e|)| |(|f|o|r|m|a|t| |n|i|l| |"|~|2|,|'|0|x|"| |(|f|l|o|o|r| |v|a|l|u|e|)|)|)| |;|１|６|進|数|で|ラ|ベ|ル|に|表|示|(|必|ず|２|桁|表|示|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|c|o|n|f|i|g|u|r|e| |l|b|l|-|r|g|b| |:|b|a|c|k|g|r|o|u|n|d| |(|c|o|n|c|a|t|e|n|a|t|e| |'|s|t|r|i|n|g| |"|#|"| |(|t|e|x|t| |l|b|l|-|s|c|a|l|e|-|r|e|d|)| |(|t|e|x|t| |l|b|l|-|s|c|a|l|e|-|g|r|e|e|n|)| |(|t|e|x|t| |l|b|l|-|s|c|a|l|e|-|b|l|u|e|)|)|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |)|)|)|
-| | | | | | | | | | | |;|;| |緑|色|ス|ケ|ー|ル|
-| | | | | | | | | | | |(|s|c|-|g|r|e|e|n| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|s|c|a|l|e|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|m|a|s|t|e|r| |f|-|g|r|e|e|n|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|f|r|o|m| |0|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|t|o| |2|5|5|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|l|e|n|g|t|h| |3|0|0|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d| |(|l|a|m|b|d|a| |(|v|a|l|u|e|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|s|e|t|f| |(|t|e|x|t| |l|b|l|-|s|c|a|l|e|-|g|r|e|e|n|)| |(|f|o|r|m|a|t| |n|i|l| |"|~|2|,|'|0|x|"| |(|f|l|o|o|r| |v|a|l|u|e|)|)|)| |;|１|６|進|数|で|ラ|ベ|ル|に|表|示|(|必|ず|２|桁|表|示|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|c|o|n|f|i|g|u|r|e| |l|b|l|-|r|g|b| |:|b|a|c|k|g|r|o|u|n|d| |(|c|o|n|c|a|t|e|n|a|t|e| |'|s|t|r|i|n|g| |"|#|"| |(|t|e|x|t| |l|b|l|-|s|c|a|l|e|-|r|e|d|)| |(|t|e|x|t| |l|b|l|-|s|c|a|l|e|-|g|r|e|e|n|)| |(|t|e|x|t| |l|b|l|-|s|c|a|l|e|-|b|l|u|e|)|)|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |)|)|)|
-|
-|
-| | | | | | | | | | | |;|;| |R|G|B|値|取|得|
-| | | | | | | | | | | |(|b|t|n|-|g|e|t|-|s|c|a|l|e| |(|m|a|k|e|-|i|n|s|t|a|n|c|e|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | |'|b|u|t|t|o|n|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | |:|m|a|s|t|e|r| |f|-|b|t|n|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | |:|t|e|x|t| |"|G|e|t| |R|G|B|!|!|"|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d| |(|l|a|m|b|d|a| |(|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|f|o|r|m|a|t| |t| |"|ボ|タ|ン|を|押|し|ま|し|た|~|%|"|)|)|)|)|
-| | | | | | | | | | | |
-| | | | | | | | | | | |;|;| |終|了|
-| | | | | | | | | | | |(|b|t|n|-|c|l|o|s|e| |(|m|a|k|e|-|i|n|s|t|a|n|c|e|
-| | | | | | | | | | | | | | | | | | | | | | | |'|b|u|t|t|o|n|
-| | | | | | | | | | | | | | | | | | | | | | | |:|t|e|x|t| |"|終|了|"|
-| | | | | | | | | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d| |(|l|a|m|b|d|a| |(|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|f|o|r|m|a|t| |t| |"|終|了|"|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|s|e|t|f| |*|e|x|i|t|-|m|a|i|n|l|o|o|p|*| |t|)|)|)|)|
-| | | | | | | | | | | |)|
-|
-| | | | | | |;|;| |ベ|ー|ス|フ|レ|ー|ム|の|配|置|
-| | | | | | |(|p|a|c|k| |(|l|i|s|t| |f|-|r|e|d| |f|-|b|l|u|e| |f|-|g|r|e|e|n| |f|-|b|t|n|)| |:|s|i|d|e| |:|t|o|p| |:|f|i|l|l| |:|b|o|t|h| |:|e|x|p|a|n|d| |:|y|e|s|)|
-|
-| | | | | | |;|;| |赤|色|設|定|フ|レ|ー|ム|内|の|配|置|
-| | | | | | |(|p|a|c|k| |l|b|l|-|r|e|d| |:|s|i|d|e| |:|l|e|f|t| |:|f|i|l|l| |:|b|o|t|h| |:|e|x|p|a|n|d| |:|y|e|s|)|
-| | | | | | |(|p|a|c|k| |(|l|i|s|t| |l|b|l|-|s|c|a|l|e|-|r|e|d| |s|c|-|r|e|d|)| |:|s|i|d|e| |:|t|o|p| |:|f|i|l|l| |:|b|o|t|h| |:|e|x|p|a|n|d| |:|y|e|s|)|
-|
-| | | | | | |;|;| |青|色|設|定|フ|レ|ー|ム|内|の|配|置|
-| | | | | | |(|p|a|c|k| |l|b|l|-|b|l|u|e| |:|s|i|d|e| |:|l|e|f|t| |:|f|i|l|l| |:|b|o|t|h| |:|e|x|p|a|n|d| |:|y|e|s|)|
-| | | | | | |(|p|a|c|k| |(|l|i|s|t| |l|b|l|-|s|c|a|l|e|-|b|l|u|e| |s|c|-|b|l|u|e|)| |:|s|i|d|e| |:|t|o|p| |:|f|i|l|l| |:|b|o|t|h| |:|e|x|p|a|n|d| |:|y|e|s|)|
-|
-| | | | | | |;|;| |緑|色|設|定|フ|レ|ー|ム|内|の|配|置|
-| | | | | | |(|p|a|c|k| |l|b|l|-|g|r|e|e|n| |:|s|i|d|e| |:|l|e|f|t| |:|f|i|l|l| |:|b|o|t|h| |:|e|x|p|a|n|d| |:|y|e|s|)|
-| | | | | | |(|p|a|c|k| |(|l|i|s|t| |l|b|l|-|s|c|a|l|e|-|g|r|e|e|n| |s|c|-|g|r|e|e|n|)| |:|s|i|d|e| |:|t|o|p| |:|f|i|l|l| |:|b|o|t|h| |:|e|x|p|a|n|d| |:|y|e|s|)|
-|
-| | | | | | |;|;| |ボ|タ|ン|フ|レ|ー|ム|内|の|配|置|
-| | | | | | |(|p|a|c|k| |(|l|i|s|t| |l|b|l|-|r|g|b| |b|t|n|-|g|e|t|-|s|c|a|l|e| |b|t|n|-|c|l|o|s|e|)| |:|s|i|d|e| |:|t|o|p| |:|f|i|l|l| |:|b|o|t|h| |:|e|x|p|a|n|d| |:|y|e|s|)|
-|
-|
-| | | | | | |;|;| |ボ|タ|ン|ク|リ|ッ|ク|で|ボ|タ|ン|の|前|景|色|を|変|更|す|る|
-| | | | | | |(|c|o|n|f|i|g|u|r|e| |l|b|l|-|r|e|d| |:|b|a|c|k|g|r|o|u|n|d| |:|r|e|d|)|
-| | | | | | |(|c|o|n|f|i|g|u|r|e| |l|b|l|-|b|l|u|e| |:|b|a|c|k|g|r|o|u|n|d| |:|b|l|u|e|)|
-| | | | | | |(|c|o|n|f|i|g|u|r|e| |l|b|l|-|g|r|e|e|n| |:|b|a|c|k|g|r|o|u|n|d| |:|g|r|e|e|n|)|
-|;| | | | | | |(|c|o|n|f|i|g|u|r|e| |l|b|l|-|r|g|b| |:|b|a|c|k|g|r|o|u|n|d| |"|#|F|F|0|0|F|F|"|)|
-| | | | | | |(|c|o|n|f|i|g|u|r|e| |l|b|l|-|r|g|b| |:|b|a|c|k|g|r|o|u|n|d| |(|c|o|n|c|a|t|e|n|a|t|e| |'|s|t|r|i|n|g| |"|#|"| |(|t|e|x|t| |l|b|l|-|s|c|a|l|e|-|r|e|d|)| |(|t|e|x|t| |l|b|l|-|s|c|a|l|e|-|b|l|u|e|)| |(|t|e|x|t| |l|b|l|-|s|c|a|l|e|-|g|r|e|e|n|)|)|)|
-| | | | | | |)|)|)|
-|
-|(|m|a|i|n|)|
-|
-|`|`|`|
-|
+* pack後のオブジェクトに対するパラメータ設定(configure)
+
+
+```cl
+;;; pack後のオブジェクトに対するパラメータ設定(configure)
+
+(ql:quickload :ltk)
+
+
+;; パッケージの作成
+(defpackage :ex4-10
+  (:use :common-lisp
+        :ltk)
+  (:export :main))
+
+(in-package :ex4-10)
+
+(defun main ()
+  (with-ltk ()
+    (wm-title *tk* "ConfigureによるRGB設定テスト")
+    (let* (
+           ;; ベース用フレーム(赤色)
+           (f-red (make-instance
+                     'frame))
+
+           ;; ベース用フレーム(青色)
+           (f-blue (make-instance
+                     'frame))
+
+           ;; ベース用フレーム(緑色)
+           (f-green (make-instance
+                     'frame))
+
+           ;; ベース用フレーム(ボタン)
+           (f-btn (make-instance
+                     'frame))
+           
+
+           ;; RGB値目視用ラベル
+           (lbl-rgb (make-instance
+                     'label
+                     :master f-btn
+                     :text "RGB Color"))
+           
+           ;; 赤色ラベル
+           (lbl-red (make-instance
+                     'label
+                     :text "  RED:"
+                     :master f-red))
+           
+           ;; 青色ラベル
+           (lbl-blue (make-instance
+                     'label
+                     :text " BLUE:"
+                     :master f-blue))
+
+           ;; 緑色ラベル
+           (lbl-green (make-instance
+                     'label
+                     :text "GREEN:"
+                     :master f-green))
+
+           ;; 赤色スケール値
+           (lbl-scale-red (make-instance 'label
+                                         :master f-red
+                                         :foreground :red
+                                         :text "00"))
+
+           ;; 青色スケール値
+           (lbl-scale-blue (make-instance 'label
+                                          :master f-blue
+                                          :foreground :blue
+                                          :text "00"))
+
+           ;; 緑色スケール値
+           (lbl-scale-green (make-instance 'label
+                                           :master f-green
+                                           :foreground :green
+                                           :text "00"))
+
+           ;; 赤色スケール
+           (sc-red (make-instance 'scale
+                                  :master f-red
+                                  :from 0
+                                  :to 255
+                                  :length 300
+                                  :command (lambda (value)
+                                             (setf (text lbl-scale-red) (format nil "~2,'0x" (floor value))) ;１６進数でラベルに表示(必ず２桁表示)
+                                             (configure lbl-rgb :background (concatenate 'string "#" (text lbl-scale-red) (text lbl-scale-green) (text lbl-scale-blue)))
+                                             )))
+           ;; 青色スケール
+           (sc-blue (make-instance 'scale
+                                   :master f-blue
+                                   :from 0
+                                   :to 255
+                                   :length 300
+                                   :command (lambda (value)
+                                              (setf (text lbl-scale-blue) (format nil "~2,'0x" (floor value))) ;１６進数でラベルに表示(必ず２桁表示)
+                                              (configure lbl-rgb :background (concatenate 'string "#" (text lbl-scale-red) (text lbl-scale-green) (text lbl-scale-blue)))
+                                              )))
+           ;; 緑色スケール
+           (sc-green (make-instance 'scale
+                                    :master f-green
+                                    :from 0
+                                    :to 255
+                                    :length 300
+                                    :command (lambda (value)
+                                               (setf (text lbl-scale-green) (format nil "~2,'0x" (floor value))) ;１６進数でラベルに表示(必ず２桁表示)
+                                               (configure lbl-rgb :background (concatenate 'string "#" (text lbl-scale-red) (text lbl-scale-green) (text lbl-scale-blue)))
+                                               )))
+
+
+           ;; RGB値取得
+           (btn-get-scale (make-instance
+                           'button
+                           :master f-btn
+                           :text "Get RGB!!"
+                           :command (lambda ()
+                                      (format t "ボタンを押しました~%"))))
+           
+           ;; 終了
+           (btn-close (make-instance
+                       'button
+                       :text "終了"
+                       :command (lambda ()
+                                  (format t "終了")
+                                  (setf *exit-mainloop* t))))
+           )
+
+      ;; ベースフレームの配置
+      (pack (list f-red f-blue f-green f-btn) :side :top :fill :both :expand :yes)
+
+      ;; 赤色設定フレーム内の配置
+      (pack lbl-red :side :left :fill :both :expand :yes)
+      (pack (list lbl-scale-red sc-red) :side :top :fill :both :expand :yes)
+
+      ;; 青色設定フレーム内の配置
+      (pack lbl-blue :side :left :fill :both :expand :yes)
+      (pack (list lbl-scale-blue sc-blue) :side :top :fill :both :expand :yes)
+
+      ;; 緑色設定フレーム内の配置
+      (pack lbl-green :side :left :fill :both :expand :yes)
+      (pack (list lbl-scale-green sc-green) :side :top :fill :both :expand :yes)
+
+      ;; ボタンフレーム内の配置
+      (pack (list lbl-rgb btn-get-scale btn-close) :side :top :fill :both :expand :yes)
+
+
+      ;; ボタンクリックでボタンの前景色を変更する
+      (configure lbl-red :background :red)
+      (configure lbl-blue :background :blue)
+      (configure lbl-green :background :green)
+;      (configure lbl-rgb :background "#FF00FF")
+      (configure lbl-rgb :background (concatenate 'string "#" (text lbl-scale-red) (text lbl-scale-blue) (text lbl-scale-green)))
+      )))
+
+(main)
+
+```
+

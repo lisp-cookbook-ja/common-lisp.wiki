@@ -1,65 +1,65 @@
 <!-- (ctime 1232161530 cuser nil mtime 1314943450 muser nil) -->
-|[|[|入|出|力|]|]|
-|
-|U|N|I|X|で|言|う|と|こ|ろ|の|/|d|e|v|/|n|u|l|l|の|よ|う|な|ビ|ッ|ト|バ|ケ|ツ|(|ビ|ッ|ト|シ|ン|ク|)|を|実|現|す|る|に|は|、|様|々|な|方|法|が|あ|り|ま|す|。|
-|
-|#|#|#| |自|作|す|る|
-|
-|自|作|の|場|合|は|、|読|み|込|み|で|E|O|F|を|返|す|の|に|[|m|a|k|e|-|c|o|n|c|a|t|e|n|a|t|e|d|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|c|o|n|.|h|t|m|)|や|、|[|m|a|k|e|-|s|t|r|i|n|g|-|i|n|p|u|t|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|s|_|1|.|h|t|m|)|に|"|"|の|引|数|を|与|え|た|も|の|、|出|力|に|は|[|m|a|k|e|-|b|r|o|a|d|c|a|s|t|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|b|r|o|.|h|t|m|)|を|利|用|し|作|成|す|る|こ|と|が|多|い|よ|う|で|す|。|
-|処|理|系|に|依|存|し|ま|せ|ん|の|で|最|も|可|搬|性|が|高|い|方|法|に|な|り|ま|す|。|
-|
-|`|`|`|c|l|
-|(|d|e|f|v|a|r| |*|n|u|l|l|-|s|t|r|e|a|m|*| |(|m|a|k|e|-|t|w|o|-|w|a|y|-|s|t|r|e|a|m| |
-| | | | | | | | | | | | | | | | | | | | | | | | |(|m|a|k|e|-|c|o|n|c|a|t|e|n|a|t|e|d|-|s|t|r|e|a|m|)| |
-| | | | | | | | | | | | | | | | | | | | | | | | |(|m|a|k|e|-|b|r|o|a|d|c|a|s|t|-|s|t|r|e|a|m|)|)|)|
-|(|t|i|m|e|
-| |(|l|o|o|p| |:|r|e|p|e|a|t| |1|0|0|0|0| |
-| | | | | | | |:|d|o|
-| | | | | | | |(|f|o|r|m|a|t| |*|n|u|l|l|-|s|t|r|e|a|m|*| |"|こ|ん|に|ち|は|!|"|)|
-| | | | | | | |(|r|e|a|d| |*|n|u|l|l|-|s|t|r|e|a|m|*| |n|i|l| |:|e|o|f|)|)|)|
-|;|-|>| |c|p|u| |t|i|m|e| |(|n|o|n|-|g|c|)| |1|8|0| |m|s|e|c| |u|s|e|r|,| |0| |m|s|e|c| |s|y|s|t|e|m|
-|;| | | |c|p|u| |t|i|m|e| |(|g|c|)| | | | | |0| |m|s|e|c| |u|s|e|r|,| |0| |m|s|e|c| |s|y|s|t|e|m|
-|;| | | |c|p|u| |t|i|m|e| |(|t|o|t|a|l|)| | |1|8|0| |m|s|e|c| |u|s|e|r|,| |0| |m|s|e|c| |s|y|s|t|e|m|
-|;| | | |r|e|a|l| |t|i|m|e| | |1|8|7| |m|s|e|c|
-|;| | | |s|p|a|c|e| |a|l|l|o|c|a|t|i|o|n|:|
-|;| | | | |2|3|0|,|3|5|4| |c|o|n|s| |c|e|l|l|s|,| |2|7|1|,|0|2|4| |o|t|h|e|r| |b|y|t|e|s|,| |0| |s|t|a|t|i|c| |b|y|t|e|s|
-|;|=|>| |N|I|L|
-|
-|;|;| |他|に|
-|(|m|a|k|e|-|t|w|o|-|w|a|y|-|s|t|r|e|a|m| |(|m|a|k|e|-|s|t|r|i|n|g|-|i|n|p|u|t|-|s|t|r|e|a|m| |"|"|)|
-| | | | | | | | | | | | | | | | | | | | | |(|m|a|k|e|-|b|r|o|a|d|c|a|s|t|-|s|t|r|e|a|m|)|)|
-|`|`|`|
-|
-|#|#|#| |処|理|系|備|え|付|け|を|利|用|す|る|
-|
-|処|理|系|に|よ|っ|て|は|、|ビ|ッ|ト|バ|ケ|ツ|を|用|意|し|て|い|る|場|合|が|あ|り|ま|す|。|A|l|l|e|g|r|o| |C|L|の|e|x|c|l|:|:|*|n|u|l|l|-|s|t|r|e|a|m|*|等|。|
-|
-|下|記|で|は|、|s|i|m|p|l|e|-|s|t|r|e|a|m|な|ど|で|N|U|L|L|ス|ト|リ|ー|ム|を|作|成|し|て|い|ま|す|。|
-|
-|`|`|`|c|l|
-|(|l|e|t| |(|(|n|u|l|l|-|s|t|r|e|a|m| |
-| | | | | | | |#|+|L|i|s|p|W|o|r|k|s| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|s|t|r|e|a|m|:|:|n|u|l|l|-|s|t|r|e|a|m|)|
-| | | | | | | |#|+|A|l|l|e|g|r|o| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|s|t|r|e|a|m|:|:|n|u|l|l|-|s|t|r|e|a|m|)|
-| | | | | | | |#|+|s|b|c|l| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|s|b|-|s|i|m|p|l|e|-|s|t|r|e|a|m|s|:|n|u|l|l|-|s|i|m|p|l|e|-|s|t|r|e|a|m|)|
-| | | | | | | |)|)|
-| |(|t|i|m|e|
-| | |(|l|o|o|p| |:|r|e|p|e|a|t| |1|0|0|0|0| |
-| | | | | | | | |:|d|o|
-| | | | | | | | |(|f|o|r|m|a|t| |n|u|l|l|-|s|t|r|e|a|m| |"|こ|ん|に|ち|は|!|"|)|
-| | | | | | | | |(|r|e|a|d| |n|u|l|l|-|s|t|r|e|a|m| |n|i|l| |:|e|o|f|)|)|)|)|
-|`|`|`|
-|
-|#|#|#| |U|N|I|X|の|/|d|e|v|/|n|u|l|l|を|利|用|す|る|
-|
-|U|N|I|X|限|定|と|な|り|ま|す|が|、|下|記|の|よ|う|な|も|の|を|利|用|す|る|場|合|も|あ|る|よ|う|で|す|
-|
-|`|`|`|c|l|
-|(|d|e|f|v|a|r| |*|n|u|l|l|-|s|t|r|e|a|m|*| |
-| | | | | | | | |(|o|p|e|n| |#|p|"|/|d|e|v|/|n|u|l|l|"| |:|d|i|r|e|c|t|i|o|n| |:|o|u|t|p|u|t| |:|i|f|-|e|x|i|s|t|s| |:|o|v|e|r|w|r|i|t|e|)|)|
-|`|`|`|
-|
-|#|#|#| |ラ|イ|ブ|ラ|リ|を|利|用|す|る|
-|[|[|C|L|i|k|i|:|K|M|R|C|L|]|]|に|は|n|u|l|l|-|o|u|t|p|u|t|-|s|t|r|e|a|m|が|あ|り|ま|す|が|、|U|N|I|X|の|/|d|e|v|/|n|u|l|l|を|利|用|す|る|実|装|に|な|っ|て|い|ま|す|。|
-|
-|#|#| |議|論|
-|
+[[入出力]]
+
+UNIXで言うところの/dev/nullのようなビットバケツ(ビットシンク)を実現するには、様々な方法があります。
+
+### 自作する
+
+自作の場合は、読み込みでEOFを返すのに[make-concatenated-stream](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_con.htm)や、[make-string-input-stream](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_s_1.htm)に""の引数を与えたもの、出力には[make-broadcast-stream](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_bro.htm)を利用し作成することが多いようです。
+処理系に依存しませんので最も可搬性が高い方法になります。
+
+```cl
+(defvar *null-stream* (make-two-way-stream 
+                        (make-concatenated-stream) 
+                        (make-broadcast-stream)))
+(time
+ (loop :repeat 10000 
+       :do
+       (format *null-stream* "こんにちは!")
+       (read *null-stream* nil :eof)))
+;-> cpu time (non-gc) 180 msec user, 0 msec system
+;   cpu time (gc)     0 msec user, 0 msec system
+;   cpu time (total)  180 msec user, 0 msec system
+;   real time  187 msec
+;   space allocation:
+;    230,354 cons cells, 271,024 other bytes, 0 static bytes
+;=> NIL
+
+;; 他に
+(make-two-way-stream (make-string-input-stream "")
+                     (make-broadcast-stream))
+```
+
+### 処理系備え付けを利用する
+
+処理系によっては、ビットバケツを用意している場合があります。Allegro CLのexcl::*null-stream*等。
+
+下記では、simple-streamなどでNULLストリームを作成しています。
+
+```cl
+(let ((null-stream 
+       #+LispWorks (make-instance 'stream::null-stream)
+       #+Allegro (make-instance 'stream::null-stream)
+       #+sbcl (make-instance 'sb-simple-streams:null-simple-stream)
+       ))
+ (time
+  (loop :repeat 10000 
+        :do
+        (format null-stream "こんにちは!")
+        (read null-stream nil :eof))))
+```
+
+### UNIXの/dev/nullを利用する
+
+UNIX限定となりますが、下記のようなものを利用する場合もあるようです
+
+```cl
+(defvar *null-stream* 
+        (open #p"/dev/null" :direction :output :if-exists :overwrite))
+```
+
+### ライブラリを利用する
+[[CLiki:KMRCL]]にはnull-output-streamがありますが、UNIXの/dev/nullを利用する実装になっています。
+
+## 議論
+

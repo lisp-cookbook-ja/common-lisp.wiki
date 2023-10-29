@@ -1,48 +1,48 @@
 <!-- (ctime 1231232078 cuser nil mtime 1336654189 muser nil) -->
-|[|[|イ|ン|タ|ー|ネ|ッ|ト|サ|ー|ビ|ス|]|]| |[|[|H|T|M|L|]|]|
-|
-|#| |H|T|M|L| |を|処|理|す|る|
-|
-|H|T|M|L| |か|ら|必|要|な|情|報|を|抜|き|出|す|た|め|の|ラ|イ|ブ|ラ|リ|は|様|々|あ|り|ま|す|が|、|下|記|で|は|、|[|[|C|L|i|k|i|:|c|l|o|s|u|r|e|-|h|t|m|l|]|]|を|使|用|し|て|い|ま|す|。|
-|
-|#| |d|r|a|k|m|a|:|h|t|t|p|-|r|e|q|u|e|s|t|で|W|i|l|i|k|i|の|ペ|ー|ジ|一|覧|を|取|得|し|
-|#| |<|l|i|>|の|項|目|の|数|を|数|え|る|
-|
-|
-|`|`|`|c|l|
-|(|d|e|f|u|n| |c|o|u|n|t|-|p|a|g|e|s| |(|u|r|l|)|
-| | |(|l|e|t|*| |(|(|p|a|g|e| |(|d|r|a|k|m|a|:|h|t|t|p|-|r|e|q|u|e|s|t| |u|r|l|)|)|
-| | | | | | | | | |(|d|o|c| |(|c|h|t|m|l|:|p|a|r|s|e| |p|a|g|e| |(|c|x|m|l|-|s|t|p|:|m|a|k|e|-|b|u|i|l|d|e|r|)|)|)|
-| | | | | | | | | |(|a|n|s| |0|)|)|
-| | | | |(|s|t|p|:|d|o|-|r|e|c|u|r|s|i|v|e|l|y| |(|a| |d|o|c|)|
-| | | | | | |(|w|h|e|n| |(|a|n|d| |(|t|y|p|e|p| |a| |'|s|t|p|:|e|l|e|m|e|n|t|)|
-| | | | | | | | | | | | | | | | | |(|e|q|u|a|l| |(|s|t|p|:|l|o|c|a|l|-|n|a|m|e| |a|)| |"|l|i|"|)|)|
-| | | | | | | | |(|i|n|c|f| |a|n|s|)|)|)|
-| | | | |a|n|s|)|)|
-|
-|;|;| |試|し|て|み|る|
-|(|m|a|p|c|a|r| |#|'|c|o|u|n|t|-|p|a|g|e|s|
-| | | | | | | | |'|(|"|h|t|t|p|:|/|/|p|r|a|c|t|i|c|a|l|-|s|c|h|e|m|e|.|n|e|t|/|w|i|l|i|k|i|/|w|i|l|i|k|i|.|c|g|i|?|c|=|a|"|
-| | | | | | | | | | |"|h|t|t|p|:|/|/|t|i|p|s|.|l|i|s|p|-|u|s|e|r|s|.|o|r|g|/|c|o|m|m|o|n|-|l|i|s|p|/|i|n|d|e|x|.|c|g|i|?|c|=|a|"|
-| | | | | | | | | | |"|h|t|t|p|:|/|/|t|i|p|s|.|l|i|s|p|-|u|s|e|r|s|.|o|r|g|/|s|c|h|e|m|e|/|i|n|d|e|x|.|c|g|i|?|c|=|a|"|)|)|
-|;|=|>|(|9|4|2| |2|0|2| |1|1|4|)|
-|`|`|`|
-|#| |d|r|a|k|m|a|:|h|t|t|p|-|r|e|q|u|e|s|t|で|W|i|l|i|k|i|の|ペ|ー|ジ|一|覧|を|取|得|し|
-|#| |<|l|i|>|の|項|目|の|中|の|文|字|列|を|取|得|す|る|
-|
-|
-|`|`|`|c|l|
-|(|d|e|f|u|n| |a|l|l|-|i|t|e|m|s| |(|u|r|l|)|
-| | |(|l|e|t|*| |(|(|p|a|g|e| |(|d|r|a|k|m|a|:|h|t|t|p|-|r|e|q|u|e|s|t| |u|r|l|)|)|
-| | | | | | | | | |(|d|o|c| |(|c|h|t|m|l|:|p|a|r|s|e| |p|a|g|e| |(|c|x|m|l|-|s|t|p|:|m|a|k|e|-|b|u|i|l|d|e|r|)|)|)|
-| | | | | | | | | |(|n|s| |(|s|t|p|:|n|a|m|e|s|p|a|c|e|-|u|r|i| |(|s|t|p|:|d|o|c|u|m|e|n|t|-|e|l|e|m|e|n|t| |d|o|c|)|)|)|)|
-| | | | |(|m|a|p|c|a|r| |#|'|s|t|p|:|s|t|r|i|n|g|-|v|a|l|u|e|
-| | | | | | | | | | | | |(|s|t|p|:|f|i|l|t|e|r|-|r|e|c|u|r|s|i|v|e|l|y| |(|s|t|p|:|o|f|-|n|a|m|e| |"|l|i|"| |n|s|)| |d|o|c|)|)|)|)|
-|
-|;|;| |逆|引|き|S|c|h|e|m|e|に|存|在|し|て| |逆|引|き|C|L|に|存|在|し|な|い|項|目|を|リ|ス|ト|に|す|る|
-|(|l|e|t| |(|(|p|1| |(|a|l|l|-|i|t|e|m|s| |"|h|t|t|p|:|/|/|t|i|p|s|.|l|i|s|p|-|u|s|e|r|s|.|o|r|g|/|c|o|m|m|o|n|-|l|i|s|p|/|i|n|d|e|x|.|c|g|i|?|c|=|a|"|)|)|
-| | | | | | |(|p|2| |(|a|l|l|-|i|t|e|m|s| |"|h|t|t|p|:|/|/|t|i|p|s|.|l|i|s|p|-|u|s|e|r|s|.|o|r|g|/|s|c|h|e|m|e|/|i|n|d|e|x|.|c|g|i|?|c|=|a|"|)|)|)|
-| | |(|s|e|t|-|d|i|f|f|e|r|e|n|c|e| |p|2| |p|1| |:|t|e|s|t| |#|'|s|t|r|i|n|g|=|)|)|
-|;|=|>| |(|"|C|G|I| |を|作|る|"| |"|C|P|U|の|エ|ン|デ|ィ|ア|ン|を|調|べ|る|"| |.|.|.|)|
-|`|`|`|
-|
+[[インターネットサービス]] [[HTML]]
+
+# HTML を処理する
+
+HTML から必要な情報を抜き出すためのライブラリは様々ありますが、下記では、[[CLiki:closure-html]]を使用しています。
+
+# drakma:http-requestでWilikiのページ一覧を取得し
+# <li>の項目の数を数える
+
+
+```cl
+(defun count-pages (url)
+  (let* ((page (drakma:http-request url))
+         (doc (chtml:parse page (cxml-stp:make-builder)))
+         (ans 0))
+    (stp:do-recursively (a doc)
+      (when (and (typep a 'stp:element)
+                 (equal (stp:local-name a) "li"))
+        (incf ans)))
+    ans))
+
+;; 試してみる
+(mapcar #'count-pages
+        '("http://practical-scheme.net/wiliki/wiliki.cgi?c=a"
+          "http://tips.lisp-users.org/common-lisp/index.cgi?c=a"
+          "http://tips.lisp-users.org/scheme/index.cgi?c=a"))
+;=>(942 202 114)
+```
+# drakma:http-requestでWilikiのページ一覧を取得し
+# <li>の項目の中の文字列を取得する
+
+
+```cl
+(defun all-items (url)
+  (let* ((page (drakma:http-request url))
+         (doc (chtml:parse page (cxml-stp:make-builder)))
+         (ns (stp:namespace-uri (stp:document-element doc))))
+    (mapcar #'stp:string-value
+            (stp:filter-recursively (stp:of-name "li" ns) doc))))
+
+;; 逆引きSchemeに存在して 逆引きCLに存在しない項目をリストにする
+(let ((p1 (all-items "http://tips.lisp-users.org/common-lisp/index.cgi?c=a"))
+      (p2 (all-items "http://tips.lisp-users.org/scheme/index.cgi?c=a")))
+  (set-difference p2 p1 :test #'string=))
+;=> ("CGI を作る" "CPUのエンディアンを調べる" ...)
+```
+

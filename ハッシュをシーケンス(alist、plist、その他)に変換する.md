@@ -1,29 +1,29 @@
 <!-- (ctime 1227413735 cuser nil mtime 1227424805 muser nil) -->
-|[|[|ハ|ッ|シ|ュ|]|]| |[|[|A|l|e|x|a|n|d|r|i|a|]|]| |[|[|ラ|イ|ブ|ラ|リ|]|]|
-|#| |ハ|ッ|シ|ュ|を|シ|ー|ケ|ン|ス|(|a|l|i|s|t|、|p|l|i|s|t|、|そ|の|他|)|に|変|換|す|る|
-|自|作|す|る|か|、|ラ|イ|ブ|ラ|リ|を|利|用|し|ま|す|。|
-|
-|`|`|`|c|l|
-|(|l|e|t| |(|(|h|t| |(|m|a|k|e|-|h|a|s|h|-|t|a|b|l|e| |:|t|e|s|t| |#|'|e|q|u|a|l|)|)|)|
-| | |(|s|e|t|f| |(|g|e|t|h|a|s|h| |"|a|p|p|l|e|"| |h|t|)| |1|5|0|
-| | | | | | | | |(|g|e|t|h|a|s|h| |"|b|a|n|a|n|a|"| |h|t|)| |3|0|0|
-| | | | | | | | |(|g|e|t|h|a|s|h| |"|l|e|m|o|n|"| |h|t|)| |3|0|0|)|
-|
-| | |(|l|e|t| |(|(|a|l|i|s|t| |(|)| |)|)|
-| | | | |(|m|a|p|h|a|s|h| |(|l|a|m|b|d|a| |(|k|e|y| |v|a|l|)|
-| | | | | | | | | | | | | | | |(|p|u|s|h| |(|c|o|n|s| |k|e|y| |v|a|l|)| |a|l|i|s|t|)|)|
-| | | | | | | | | | | | | |h|t|)|
-| | | | |a|l|i|s|t|)|)|
-|`|`|`|
-|[|[|ラ|イ|ブ|ラ|リ|:|A|l|e|x|a|n|d|r|i|a|]|]|を|利|用|し|、|ハ|ッ|シ|ュ|テ|ー|ブ|ル|か|ら|p|l|i|s|t|へ|変|換|
-|
-|`|`|`|c|l|
-|(|l|e|t| |(|(|h|t| |(|m|a|k|e|-|h|a|s|h|-|t|a|b|l|e| |:|t|e|s|t| |#|'|e|q|u|a|l|)|)|)|
-| | |(|s|e|t|f| |(|g|e|t|h|a|s|h| |"|a|p|p|l|e|"| |h|t|)| |1|5|0|
-| | | | | | | | |(|g|e|t|h|a|s|h| |"|b|a|n|a|n|a|"| |h|t|)| |3|0|0|
-| | | | | | | | |(|g|e|t|h|a|s|h| |"|l|e|m|o|n|"| |h|t|)| |3|0|0|)|
-|
-| | |(|a|l|e|x|a|n|d|r|i|a|:|h|a|s|h|-|t|a|b|l|e|-|p|l|i|s|t| |h|t|)|)|
-|;|=|>| |(|"|l|e|m|o|n|"| |3|0|0| |"|b|a|n|a|n|a|"| |3|0|0| |"|a|p|p|l|e|"| |1|5|0|)|
-|`|`|`|
-|
+[[ハッシュ]] [[Alexandria]] [[ライブラリ]]
+# ハッシュをシーケンス(alist、plist、その他)に変換する
+自作するか、ライブラリを利用します。
+
+```cl
+(let ((ht (make-hash-table :test #'equal)))
+  (setf (gethash "apple" ht) 150
+        (gethash "banana" ht) 300
+        (gethash "lemon" ht) 300)
+
+  (let ((alist () ))
+    (maphash (lambda (key val)
+               (push (cons key val) alist))
+             ht)
+    alist))
+```
+[[ライブラリ:Alexandria]]を利用し、ハッシュテーブルからplistへ変換
+
+```cl
+(let ((ht (make-hash-table :test #'equal)))
+  (setf (gethash "apple" ht) 150
+        (gethash "banana" ht) 300
+        (gethash "lemon" ht) 300)
+
+  (alexandria:hash-table-plist ht))
+;=> ("lemon" 300 "banana" 300 "apple" 150)
+```
+

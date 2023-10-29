@@ -1,38 +1,39 @@
 <!-- (ctime 1336648760 cuser nil mtime 1336652782 muser nil) -->
-|[|[|F|I|X|M|E|]|]|
-|
-|下|記|の|例|で|は|、|属|性|i|d|の|値|が|'|x|'|の|要|素|を|探|し|ま|す|。|~|%|
-|
-|ラ|イ|ブ|ラ|リ|の|導|入|方|法|
-|
-|`|`|`|c|l|
-|(|q|l|:|q|u|i|c|k|l|o|a|d| |:|c|x|m|l|-|k|l|a|c|k|s|)|
-|`|`|`|
-|X|M|L|文|字|列|
-|
-|`|`|`|c|l|
-|(|d|e|f|p|a|r|a|m|e|t|e|r| |*|x|m|l|*|
-| | |"|<|a| |x|m|l|n|s|=|'|h|t|t|p|:|/|/|t|i|p|s|.|l|i|s|p|-|u|s|e|r|s|.|o|r|g|/|c|o|m|m|o|n|-|l|i|s|p|'|>|<|b|>|1|<|/|b|>|<|b| |i|d|=|'|x|'|>|1|<|/|b|>|<|b| |i|d|=|'|y|'|>|9|<|/|b|>|<|c|>|2|<|/|c|>|<|/|a|>|"|)|
-|`|`|`|
-|X|M|L|文|章|構|築|+|処|理|
-|
-|`|`|`|c|l|
-|(|d|o| |(|(|s|o|u|r|c|e| |(|c|x|m|l|:|m|a|k|e|-|s|o|u|r|c|e| |*|x|m|l|*|)|)|)|
-| | | | |(|(|n|u|l|l| |(|k|l|a|c|k|s|:|f|i|n|d|-|e|l|e|m|e|n|t| |s|o|u|r|c|e| |"|b|"|)|)|)|
-| | |(|l|e|t| |(|(|l|n|a|m|e| |(|k|l|a|c|k|s|:|c|u|r|r|e|n|t|-|l|n|a|m|e| |s|o|u|r|c|e|)|)|
-| | | | | | | | |(|i|d| |n|i|l|)|)|
-| | | | |;|;| |F|I|X|M|E| |m|a|p|-|a|t|t|r|i|b|u|t|e|s| |は|こ|の|使|い|方|で|合|っ|て|い|る|の|か|
-| | | | |(|k|l|a|c|k|s|:|m|a|p|-|a|t|t|r|i|b|u|t|e|s| |(|l|a|m|b|d|a| |(|&|r|e|s|t| |a|r|g|s|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|d|e|c|l|a|r|e| |(|d|y|n|a|m|i|c|-|e|x|t|e|n|t| |a|r|g|s|)|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|s|e|t|q| |i|d| |(|n|t|h| |3| |a|r|g|s|)|)|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | |s|o|u|r|c|e|)|
-| | | | |(|k|l|a|c|k|s|:|f|i|n|d|-|e|v|e|n|t| |s|o|u|r|c|e| |:|c|h|a|r|a|c|t|e|r|s|)|
-| | | | |(|w|h|e|n| |(|s|t|r|i|n|g|=| |"|x|"| |i|d|)|
-| | | | | | |(|f|o|r|m|a|t| |t|
-| | | | | | | | | | | | | | |"|~|A|[|@|i|d|=|'|~|A|'|]| |=|>| |~|A|~|%|"|
-| | | | | | | | | | | | | | |l|n|a|m|e| |i|d| |(|k|l|a|c|k|s|:|c|u|r|r|e|n|t|-|c|h|a|r|a|c|t|e|r|s| |s|o|u|r|c|e|)|)|)|)|)|
-|;|-|>| | |b|[|@|i|d|=|'|x|'|]| |=|>| |1|
-|;|
-|;|=|>| | |N|I|L|
-|`|`|`|
-|
+[[FIXME]]
+
+下記の例では、属性idの値が'x'の要素を探します。
+
+
+ライブラリの導入方法
+
+```cl
+(ql:quickload :cxml-klacks)
+```
+XML文字列
+
+```cl
+(defparameter *xml*
+  "<a xmlns='http://tips.lisp-users.org/common-lisp'><b>1</b><b id='x'>1</b><b id='y'>9</b><c>2</c></a>")
+```
+XML文章構築+処理
+
+```cl
+(do ((source (cxml:make-source *xml*)))
+    ((null (klacks:find-element source "b")))
+  (let ((lname (klacks:current-lname source))
+        (id nil))
+    ;; FIXME map-attributes はこの使い方で合っているのか
+    (klacks:map-attributes (lambda (&rest args)
+                             (declare (dynamic-extent args))
+                             (setq id (nth 3 args)))
+                           source)
+    (klacks:find-event source :characters)
+    (when (string= "x" id)
+      (format t
+              "~A[@id='~A'] => ~A~%"
+              lname id (klacks:current-characters source)))))
+;->  b[@id='x'] => 1
+;
+;=>  NIL
+```
+

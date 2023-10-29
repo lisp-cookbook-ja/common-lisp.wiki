@@ -1,139 +1,139 @@
 <!-- (ctime 1346850276 cuser nil mtime 1346932427 muser nil) -->
-|[|[|J|S|O|N|]|]| |[|[|c|l|-|j|s|o|n|]|]| |[|[|y|a|s|o|n|]|]|
-|
-|[|h|t|t|p|:|/|/|j|a|.|w|i|k|i|p|e|d|i|a|.|o|r|g|/|w|i|k|i|/|J|a|v|a|S|c|r|i|p|t|_|O|b|j|e|c|t|_|N|o|t|a|t|i|o|n| |J|S|O|N|]|を|扱|う|場|合|、|専|用|の|ラ|イ|ブ|ラ|リ|を|使|う|と|簡|単|で|す|。|
-|
-|#| |C|L|-|J|S|O|N|
-|
-|J|S|O|N|デ|ー|タ|と|C|o|m|m|o|n| |L|i|s|p|の|オ|ブ|ジ|ェ|ク|ト|を|変|換|す|る|た|め|の|ラ|イ|ブ|ラ|リ|で|す|。|動|作|を|細|か|く|変|更|で|き|る|よ|う|に|な|っ|て|い|る|の|で|、|幅|広|い|ケ|ー|ス|に|対|応|で|き|る|で|し|ょ|う|。|
-|
-|
-|`|`|`|c|l|
-|;|;|;| |J|S|O|N|文|字|列|の|変|換|
-|
-|(|j|s|o|n|:|d|e|c|o|d|e|-|j|s|o|n|-|f|r|o|m|-|s|t|r|i|n|g| |"|{|\|"|x|\|"|:| |0|,| |\|"|y|\|"|:| |1|}|"|)|
-|;|=|>| |(|(|:|X| |.| |0|)| |(|:|Y| |.| |1|)|)|
-|
-|(|j|s|o|n|:|e|n|c|o|d|e|-|j|s|o|n|-|t|o|-|s|t|r|i|n|g| |'|(|(|:|x| |.| |0|)| |(|:|y| |.| |1|)|)|)|
-|;|=|>| |"|{|\|"|x|\|"|:|0|,|\|"|y|\|"|:|1|}|"|
-|
-|;|;|;| |ス|ト|リ|ー|ム|か|ら|の|読|み|込|み|と|書|き|出|し|
-|
-|(|w|i|t|h|-|i|n|p|u|t|-|f|r|o|m|-|s|t|r|i|n|g| |(|s| |"|{|\|"|x|\|"|:| |0|,| |\|"|y|\|"|:| |1|}|"|)|
-| | |(|j|s|o|n|:|d|e|c|o|d|e|-|j|s|o|n| |s|)|)|
-|;|=|>| |(|(|:|X| |.| |0|)| |(|:|Y| |.| |1|)|)|
-|
-|(|w|i|t|h|-|o|u|t|p|u|t|-|t|o|-|s|t|r|i|n|g| |(|s|)|
-| | |(|j|s|o|n|:|e|n|c|o|d|e|-|j|s|o|n| |'|(|(|:|x| |.| |0|)| |(|:|y| |.| |1|)|)| |s|)|)|
-|;|=|>| |"|{|\|"|x|\|"|:|0|,|\|"|y|\|"|:|1|}|"|
-|`|`|`|
-|
-|#| |Y|A|S|O|N|
-|
-|C|L|-|J|S|O|N|と|目|的|や|で|き|る|こ|と|が|似|て|い|ま|す|が|、|単|純|な|仕|組|み|に|な|っ|て|い|ま|す|。|J|S|O|N|デ|ー|タ|か|ら|[|h|t|t|p|:|/|/|j|a|.|w|i|k|i|p|e|d|i|a|.|o|r|g|/|w|i|k|i|/|C|o|m|m|o|n|_|L|i|s|p|_|O|b|j|e|c|t|_|S|y|s|t|e|m| |C|L|O|S|]|オ|ブ|ジ|ェ|ク|ト|へ|の|直|接|的|な|変|換|は|サ|ポ|ー|ト|し|て|い|ま|せ|ん|。|
-|
-|J|S|O|N|デ|ー|タ|を|パ|ー|ス|す|る|に|は|[|h|t|t|p|:|/|/|c|o|m|m|o|n|-|l|i|s|p|.|n|e|t|/|p|r|o|j|e|c|t|/|y|a|s|o|n|/|#|p|a|r|s|e| |y|a|s|o|n|:|p|a|r|s|e|]|を|使|い|ま|す|。|
-|
-|
-|`|`|`|c|l|
-|(|l|e|t| |(|l| |(|h|t| |(|y|a|s|o|n|:|p|a|r|s|e| |"|{|\|"|x|\|"|:| |0|,| |\|"|y|\|"|:| |1|}|"|)|)|)|
-| | |(|m|a|p|h|a|s|h| |(|l|a|m|b|d|a| |(|k| |v|)| |(|p|u|s|h| |(|c|o|n|s| |k| |v|)| |l|)|)| |h|t|)|
-| | |(|v|a|l|u|e|s| |h|t| |l|)|)|
-|;|=|>| |#|<|H|A|S|H|-|T|A|B|L|E| |:|T|E|S|T| |E|Q|U|A|L| |s|i|z|e| |2|/|6|0| |#|x|3|0|2|0|0|0|F|5|2|B|0|D|>|,|
-|;| | | |(|(|"|y|"| |.| |1|)| |(|"|x|"| |.| |0|)|)|
-|`|`|`|
-|
-|y|a|s|o|n|:|p|a|r|s|e|に|入|力|と|し|て|指|定|で|き|る|の|は|[|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|d|o|c|u|m|e|n|t|a|t|i|o|n|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|2|6|_|g|l|o|_|s|.|h|t|m|#|s|t|r|i|n|g| |文|字|列|]|と|[|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|d|o|c|u|m|e|n|t|a|t|i|o|n|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|2|6|_|g|l|o|_|s|.|h|t|m|#|s|t|r|e|a|m| |ス|ト|リ|ー|ム|]|の|ど|ち|ら|か|で|す|。|
-|
-|
-|`|`|`|c|l|
-|(|l|e|t| |(|(|h|t| |(|y|a|s|o|n|:|p|a|r|s|e| |"|{|\|"|x|\|"|:| |0|,| |\|"|y|\|"|:| |1|}|"|)|)|)|
-| | |(|m|a|p|h|a|s|h| |(|l|a|m|b|d|a| |(|k| |v|)| |(|f|o|r|m|a|t| |t| |"|~|a|,| |~|a|~|%|"| |k| |v|)|)| |h|t|)|)|
-|;|-|>| |x|,| |0|
-|;| | | |y|,| |1|
-|
-|(|w|i|t|h|-|i|n|p|u|t|-|f|r|o|m|-|s|t|r|i|n|g| |(|s| |"|{|\|"|x|\|"|:| |0|,| |\|"|y|\|"|:| |1|}|"|)|
-| | |(|l|e|t| |(|(|h|t| |(|y|a|s|o|n|:|p|a|r|s|e| |s|)|)|)|
-| | | | |(|m|a|p|h|a|s|h| |(|l|a|m|b|d|a| |(|k| |v|)| |(|f|o|r|m|a|t| |t| |"|~|a|,| |~|a|~|%|"| |k| |v|)|)| |h|t|)|)|)|
-|;|-|>| |x|,| |0|
-|;| | | |y|,| |1|
-|`|`|`|
-|
-|J|S|O|N|オ|ブ|ジ|ェ|ク|ト|は|
-|
-|-| |[|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|d|o|c|u|m|e|n|t|a|t|i|o|n|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|2|6|_|g|l|o|_|a|.|h|t|m|#|a|s|s|o|c|i|a|t|i|o|n|_|l|i|s|t| |連|想|リ|ス|ト|]|
-|-| |[|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|d|o|c|u|m|e|n|t|a|t|i|o|n|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|2|6|_|g|l|o|_|p|.|h|t|m|#|p|r|o|p|e|r|t|y|_|l|i|s|t| |プ|ロ|パ|テ|ィ|リ|ス|ト|]|
-|-| |[|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|d|o|c|u|m|e|n|t|a|t|i|o|n|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|2|6|_|g|l|o|_|h|.|h|t|m|#|h|a|s|h|_|t|a|b|l|e| |ハ|ッ|シ|ュ|テ|ー|ブ|ル|]|
-|
-|に|変|換|で|き|ま|す|。|J|S|O|N|デ|ー|タ|と|C|o|m|m|o|n| |L|i|s|p|オ|ブ|ジ|ェ|ク|ト|の|対|応|の|詳|細|は|[|h|t|t|p|:|/|/|c|o|m|m|o|n|-|l|i|s|p|.|n|e|t|/|p|r|o|j|e|c|t|/|y|a|s|o|n|/|#|m|a|p|p|i|n|g| |M|a|p|p|i|n|g| |b|e|t|w|e|e|n| |J|S|O|N| |a|n|d| |C|L| |d|a|t|a|t|y|p|e|s|]|を|見|て|く|だ|さ|い|。|
-|
-|
-|`|`|`|c|l|
-|;|;| |標|準|で|は|比|較|関|数|が|c|l|:|e|q|u|a|l|の|ハ|ッ|シ|ュ|テ|ー|ブ|ル|に|変|換|す|る|
-|(|y|a|s|o|n|:|p|a|r|s|e| |"|{|\|"|x|\|"|:| |0|,| |\|"|y|\|"|:| |1|}|"|)|
-|;|=|>| |#|<|H|A|S|H|-|T|A|B|L|E| |:|T|E|S|T| |E|Q|U|A|L| |s|i|z|e| |2|/|6|0| |#|x|3|0|2|0|0|0|F|1|E|5|D|D|>|
-|
-|;|;| |連|想|リ|ス|ト|に|変|換|す|る|。|:|o|b|j|e|c|t|-|a|s|で|作|る|オ|ブ|ジ|ェ|ク|ト|の|種|類|を|決|め|ら|れ|る|
-|(|y|a|s|o|n|:|p|a|r|s|e| |"|{|\|"|x|\|"|:| |0|,| |\|"|y|\|"|:| |1|}|"| |:|o|b|j|e|c|t|-|a|s| |:|a|l|i|s|t|)|
-|;|=|>| |(|(|"|y|"| |.| |1|)| |(|"|x|"| |.| |0|)|)|
-|
-|;|;| |プ|ロ|パ|テ|ィ|リ|ス|ト|に|変|換|す|る|。|y|a|s|o|n|:|*|p|a|r|s|e|-|o|b|j|e|c|t|-|a|s|*|ス|ペ|シ|ャ|ル|変|数|で|も|コ|ン|ト|ロ|ー|ル|で|き|る|
-|(|l|e|t| |(|(|y|a|s|o|n|:|*|p|a|r|s|e|-|o|b|j|e|c|t|-|a|s|*| |:|p|l|i|s|t|)|)|
-| | |(|y|a|s|o|n|:|p|a|r|s|e| |"|{|\|"|x|\|"|:| |0|,| |\|"|y|\|"|:| |1|}|"|)|)|
-|;|=|>| |(|"|x|"| |0| |"|y|"| |1|)|
-|`|`|`|
-|
-|J|S|O|N|デ|ー|タ|へ|の|エ|ン|コ|ー|ド|に|は|
-|
-|-| |[|h|t|t|p|:|/|/|c|o|m|m|o|n|-|l|i|s|p|.|n|e|t|/|p|r|o|j|e|c|t|/|y|a|s|o|n|/|#|e|n|c|o|d|e| |y|a|s|o|n|:|e|n|c|o|d|e|]|
-|-| |[|h|t|t|p|:|/|/|c|o|m|m|o|n|-|l|i|s|p|.|n|e|t|/|p|r|o|j|e|c|t|/|y|a|s|o|n|/|#|e|n|c|o|d|e|-|a|l|i|s|t| |y|a|s|o|n|:|e|n|c|o|d|e|-|a|l|i|s|t|]|
-|-| |[|h|t|t|p|:|/|/|c|o|m|m|o|n|-|l|i|s|p|.|n|e|t|/|p|r|o|j|e|c|t|/|y|a|s|o|n|/|#|e|n|c|o|d|e|-|p|l|i|s|t| |y|a|s|o|n|:|e|n|c|o|d|e|-|p|l|i|s|t|]|
-|
-|を|使|い|ま|す|。|エ|ン|コ|ー|ド|さ|れ|た|結|果|は|ス|ト|リ|ー|ム|に|書|き|出|さ|れ|ま|す|。|
-|
-|
-|`|`|`|c|l|
-|;|;| |基|本|的|に|y|a|s|o|n|:|e|n|c|o|d|e|で|エ|ン|コ|ー|ド|す|る|
-|(|l|e|t| |(|(|h|t| |(|m|a|k|e|-|h|a|s|h|-|t|a|b|l|e| |:|t|e|s|t| |#|'|e|q|u|a|l|)|)|)|
-| | |(|s|e|t|f| |(|g|e|t|h|a|s|h| |"|x|"| |h|t|)| |0|)|
-| | |(|s|e|t|f| |(|g|e|t|h|a|s|h| |"|y|"| |h|t|)| |1|)|
-| | |(|y|a|s|o|n|:|e|n|c|o|d|e| |h|t| |*|s|t|a|n|d|a|r|d|-|o|u|t|p|u|t|*|)|)|
-|;|-|>| |{|"|x|"|:|0|,|"|y|"|:|1|}|
-|
-|;|;| |ス|ト|リ|ー|ム|の|指|定|を|省|略|す|る|と|標|準|出|力|へ|
-|(|l|e|t| |(|(|h|t| |(|m|a|k|e|-|h|a|s|h|-|t|a|b|l|e| |:|t|e|s|t| |#|'|e|q|u|a|l|)|)|)|
-| | |(|s|e|t|f| |(|g|e|t|h|a|s|h| |"|x|"| |h|t|)| |0|)|
-| | |(|s|e|t|f| |(|g|e|t|h|a|s|h| |"|y|"| |h|t|)| |1|)|
-| | |(|y|a|s|o|n|:|e|n|c|o|d|e| |h|t|)|)|
-|;|-|>| |{|"|x|"|:|0|,|"|y|"|:|1|}|
-|
-|;|;| |連|想|リ|ス|ト|か|ら|の|エ|ン|コ|ー|ド|に|は|e|n|c|o|d|e|-|a|l|i|s|t|を|使|う|
-|;|;| |連|想|リ|ス|ト|の|キ|ー|は|c|l|:|s|y|m|b|o|l|-|n|a|m|e|で|文|字|列|に|変|換|さ|れ|る|
-|(|y|a|s|o|n|:|e|n|c|o|d|e|-|a|l|i|s|t| |'|(|(|:|x| |.| |0|)| |(|:|y| |.| |1|)|)|)|
-|;|-|>| |{|"|X|"|:|0|,|"|Y|"|:|1|}|
-|
-|;|;| |J|S|O|N|オ|ブ|ジ|ェ|ク|ト|の|キ|ー|を|小|文|字|に|し|た|い|場|合|は|小|文|字|の|シ|ン|ボ|ル|を|使|う|
-|(|y|a|s|o|n|:|e|n|c|o|d|e|-|a|l|i|s|t| |'|(|(|:|||x||| |.| |0|)| |(|:|||y||| |.| |1|)|)|)|
-|;|-|>| |{|"|x|"|:|0|,|"|y|"|:|1|}|
-|
-|;|;| |プ|ロ|パ|テ|ィ|リ|ス|ト|か|ら|の|エ|ン|コ|ー|ド|に|は|e|n|c|o|d|e|-|p|l|i|s|t|を|使|う|
-|(|y|a|s|o|n|:|e|n|c|o|d|e|-|p|l|i|s|t| |'|(|:|x| |0| |:|y| |1|)|)|
-|;|-|>| |{|"|X|"|:|0|,|"|Y|"|:|1|}|
-|`|`|`|
-|
-|y|a|s|o|n|:|e|n|c|o|d|e|は|[|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|d|o|c|u|m|e|n|t|a|t|i|o|n|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|2|6|_|g|l|o|_|g|.|h|t|m|#|g|e|n|e|r|i|c|_|f|u|n|c|t|i|o|n| |総|称|関|数|]|な|の|で|、|[|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|d|o|c|u|m|e|n|t|a|t|i|o|n|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|2|6|_|g|l|o|_|m|.|h|t|m|#|m|e|t|h|o|d| |メ|ソ|ッ|ド|]|を|定|義|す|る|こ|と|で|ユ|ー|ザ|定|義|の|C|L|O|S|オ|ブ|ジ|ェ|ク|ト|を|直|接|エ|ン|コ|ー|ド|で|き|る|よ|う|に|な|り|ま|す|。|
-|
-|
-|`|`|`|c|l|
-|;|;| |連|想|リ|ス|ト|を|表|わ|す|ク|ラ|ス|を|定|義|す|る|
-|(|d|e|f|c|l|a|s|s| |a|l|i|s|t| |(|)| |(|(|c|o|n|t|e|n|t| |:|i|n|i|t|a|r|g| |:|c|o|n|t|e|n|t|)|)|)|
-|
-|;|;| |エ|ン|コ|ー|ド|の|た|め|に|特|殊|化|し|た|メ|ソ|ッ|ド|を|定|義|す|る|
-|(|d|e|f|m|e|t|h|o|d| |y|a|s|o|n|:|e|n|c|o|d|e| |(|(|o|b|j|e|c|t| |a|l|i|s|t|)| |&|o|p|t|i|o|n|a|l| |(|s|t|r|e|a|m| |*|s|t|a|n|d|a|r|d|-|o|u|t|p|u|t|*|)|)|
-| | |(|y|a|s|o|n|:|e|n|c|o|d|e|-|a|l|i|s|t| |(|s|l|o|t|-|v|a|l|u|e| |o|b|j|e|c|t| |'|c|o|n|t|e|n|t|)| |s|t|r|e|a|m|)|)|
-|
-|;|;| |オ|ブ|ジ|ェ|ク|ト|を|直|接|変|換|で|き|る|よ|う|に|
-|(|y|a|s|o|n|:|e|n|c|o|d|e| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|a|l|i|s|t| |:|c|o|n|t|e|n|t| |'|(|(|:|x| |.| |0|)| |(|:|y| |.| |1|)|)|)|)|
-|;|-|>| |{|"|X|"|:|0|,|"|Y|"|:|1|}|
-|`|`|`|
-|
+[[JSON]] [[cl-json]] [[yason]]
+
+[http://ja.wikipedia.org/wiki/JavaScript_Object_Notation JSON]を扱う場合、専用のライブラリを使うと簡単です。
+
+# CL-JSON
+
+JSONデータとCommon Lispのオブジェクトを変換するためのライブラリです。動作を細かく変更できるようになっているので、幅広いケースに対応できるでしょう。
+
+
+```cl
+;;; JSON文字列の変換
+
+(json:decode-json-from-string "{\"x\": 0, \"y\": 1}")
+;=> ((:X . 0) (:Y . 1))
+
+(json:encode-json-to-string '((:x . 0) (:y . 1)))
+;=> "{\"x\":0,\"y\":1}"
+
+;;; ストリームからの読み込みと書き出し
+
+(with-input-from-string (s "{\"x\": 0, \"y\": 1}")
+  (json:decode-json s))
+;=> ((:X . 0) (:Y . 1))
+
+(with-output-to-string (s)
+  (json:encode-json '((:x . 0) (:y . 1)) s))
+;=> "{\"x\":0,\"y\":1}"
+```
+
+# YASON
+
+CL-JSONと目的やできることが似ていますが、単純な仕組みになっています。JSONデータから[http://ja.wikipedia.org/wiki/Common_Lisp_Object_System CLOS]オブジェクトへの直接的な変換はサポートしていません。
+
+JSONデータをパースするには[http://common-lisp.net/project/yason/#parse yason:parse]を使います。
+
+
+```cl
+(let (l (ht (yason:parse "{\"x\": 0, \"y\": 1}")))
+  (maphash (lambda (k v) (push (cons k v) l)) ht)
+  (values ht l))
+;=> #<HASH-TABLE :TEST EQUAL size 2/60 #x302000F52B0D>,
+;   (("y" . 1) ("x" . 0))
+```
+
+yason:parseに入力として指定できるのは[http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_s.htm#string 文字列]と[http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_s.htm#stream ストリーム]のどちらかです。
+
+
+```cl
+(let ((ht (yason:parse "{\"x\": 0, \"y\": 1}")))
+  (maphash (lambda (k v) (format t "~a, ~a~%" k v)) ht))
+;-> x, 0
+;   y, 1
+
+(with-input-from-string (s "{\"x\": 0, \"y\": 1}")
+  (let ((ht (yason:parse s)))
+    (maphash (lambda (k v) (format t "~a, ~a~%" k v)) ht)))
+;-> x, 0
+;   y, 1
+```
+
+JSONオブジェクトは
+
+- [http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_a.htm#association_list 連想リスト]
+- [http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_p.htm#property_list プロパティリスト]
+- [http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_h.htm#hash_table ハッシュテーブル]
+
+に変換できます。JSONデータとCommon Lispオブジェクトの対応の詳細は[http://common-lisp.net/project/yason/#mapping Mapping between JSON and CL datatypes]を見てください。
+
+
+```cl
+;; 標準では比較関数がcl:equalのハッシュテーブルに変換する
+(yason:parse "{\"x\": 0, \"y\": 1}")
+;=> #<HASH-TABLE :TEST EQUAL size 2/60 #x302000F1E5DD>
+
+;; 連想リストに変換する。:object-asで作るオブジェクトの種類を決められる
+(yason:parse "{\"x\": 0, \"y\": 1}" :object-as :alist)
+;=> (("y" . 1) ("x" . 0))
+
+;; プロパティリストに変換する。yason:*parse-object-as*スペシャル変数でもコントロールできる
+(let ((yason:*parse-object-as* :plist))
+  (yason:parse "{\"x\": 0, \"y\": 1}"))
+;=> ("x" 0 "y" 1)
+```
+
+JSONデータへのエンコードには
+
+- [http://common-lisp.net/project/yason/#encode yason:encode]
+- [http://common-lisp.net/project/yason/#encode-alist yason:encode-alist]
+- [http://common-lisp.net/project/yason/#encode-plist yason:encode-plist]
+
+を使います。エンコードされた結果はストリームに書き出されます。
+
+
+```cl
+;; 基本的にyason:encodeでエンコードする
+(let ((ht (make-hash-table :test #'equal)))
+  (setf (gethash "x" ht) 0)
+  (setf (gethash "y" ht) 1)
+  (yason:encode ht *standard-output*))
+;-> {"x":0,"y":1}
+
+;; ストリームの指定を省略すると標準出力へ
+(let ((ht (make-hash-table :test #'equal)))
+  (setf (gethash "x" ht) 0)
+  (setf (gethash "y" ht) 1)
+  (yason:encode ht))
+;-> {"x":0,"y":1}
+
+;; 連想リストからのエンコードにはencode-alistを使う
+;; 連想リストのキーはcl:symbol-nameで文字列に変換される
+(yason:encode-alist '((:x . 0) (:y . 1)))
+;-> {"X":0,"Y":1}
+
+;; JSONオブジェクトのキーを小文字にしたい場合は小文字のシンボルを使う
+(yason:encode-alist '((:|x| . 0) (:|y| . 1)))
+;-> {"x":0,"y":1}
+
+;; プロパティリストからのエンコードにはencode-plistを使う
+(yason:encode-plist '(:x 0 :y 1))
+;-> {"X":0,"Y":1}
+```
+
+yason:encodeは[http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_g.htm#generic_function 総称関数]なので、[http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_m.htm#method メソッド]を定義することでユーザ定義のCLOSオブジェクトを直接エンコードできるようになります。
+
+
+```cl
+;; 連想リストを表わすクラスを定義する
+(defclass alist () ((content :initarg :content)))
+
+;; エンコードのために特殊化したメソッドを定義する
+(defmethod yason:encode ((object alist) &optional (stream *standard-output*))
+  (yason:encode-alist (slot-value object 'content) stream))
+
+;; オブジェクトを直接変換できるように
+(yason:encode (make-instance 'alist :content '((:x . 0) (:y . 1))))
+;-> {"X":0,"Y":1}
+```
+

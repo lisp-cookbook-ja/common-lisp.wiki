@@ -1,27 +1,27 @@
 <!-- (ctime 1227414526 cuser nil mtime 1227414526 muser nil) -->
-|[|[|日|付|と|時|刻|]|]|
-|#| |U|n|i|v|e|r|s|a|l| |T|i|m|e|を|文|字|列|に|変|換|す|る|
-|ラ|イ|ブ|ラ|リ|で|提|供|さ|れ|て|い|る|こ|と|も|多|い|。|[|[|ラ|イ|ブ|ラ|リ|:|K|M|R|C|L|]|]|等|
-|
-|`|`|`|c|l|
-|(|m|u|l|t|i|p|l|e|-|v|a|l|u|e|-|b|i|n|d| |(|s|e|c| |m|i|n| |h|r| |d|a|y| |m|o|n| |y|e|a|r| |d|o|w| |d|a|y|l|i|g|h|t|-|p| |z|o|n|e|)|
-| | | | |(|d|e|c|o|d|e|-|u|n|i|v|e|r|s|a|l|-|t|i|m|e| |3|4|3|6|1|4|3|0|2|3|)|
-| | |(|d|e|c|l|a|r|e| |(|i|g|n|o|r|e| |d|a|y|l|i|g|h|t|-|p| |z|o|n|e|)|)|
-| | |(|f|o|r|m|a|t| |n|i|l| |"|~|[|M|o|n|~|;|T|u|e|~|;|W|e|d|~|;|T|h|u|~|;|F|r|i|~|;|S|a|t|~|;|S|u|n|~|]| |~|d| |~|[|J|a|n|~|;|F|e|b|~|;|M|a|r|~|;|A|p|r|~|;|M|a|y|~|;|J|u|n|~|;|J|u|l|~|;|A|u|g|~|;|S|e|p|~|;|O|c|t|~|;|N|o|v|~|;|D|e|c|~|]| |~|d| |~|2|,|'|0|d|:|~|2|,|'|0|d|:|~|2|,|'|0|d|"|
-| | | | | | | | | | |d|o|w|
-| | | | | | | | | | |d|a|y|
-| | | | | | | | | | |(|1|-| |m|o|n|)|
-| | | | | | | | | | |y|e|a|r|
-| | | | | | | | | | |h|r| |m|i|n| |s|e|c|)|)|
-|;|=|>| |"|T|h|u| |2|0| |N|o|v| |2|0|0|8| |1|3|:|1|0|:|2|3|"|
-|`|`|`|
-|
-|`|`|`|c|l|
-|(|f|o|r|m|a|t| |n|i|l| |"|~|{|~|A|~|^|-|~|}|"| |(|r|e|v|e|r|s|e| |
-| | | | | | | | | | | | | | | | | | | | | | | |(|b|u|t|l|a|s|t| |
-| | | | | | | | | | | | | | | | | | | | | | | | |(|m|u|l|t|i|p|l|e|-|v|a|l|u|e|-|l|i|s|t| |
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|d|e|c|o|d|e|-|u|n|i|v|e|r|s|a|l|-|t|i|m|e| |3|4|3|6|1|4|3|0|2|3|)|)|
-| | | | | | | | | | | | | | | | | | | | | | | | |3|)|)|)|
-|;|=|>| |"|2|0|0|8|-|1|1|-|2|0|-|1|3|-|1|0|-|2|3|"|
-|`|`|`|
-|
+[[日付と時刻]]
+# Universal Timeを文字列に変換する
+ライブラリで提供されていることも多い。[[ライブラリ:KMRCL]]等
+
+```cl
+(multiple-value-bind (sec min hr day mon year dow daylight-p zone)
+    (decode-universal-time 3436143023)
+  (declare (ignore daylight-p zone))
+  (format nil "~[Mon~;Tue~;Wed~;Thu~;Fri~;Sat~;Sun~] ~d ~[Jan~;Feb~;Mar~;Apr~;May~;Jun~;Jul~;Aug~;Sep~;Oct~;Nov~;Dec~] ~d ~2,'0d:~2,'0d:~2,'0d"
+          dow
+          day
+          (1- mon)
+          year
+          hr min sec))
+;=> "Thu 20 Nov 2008 13:10:23"
+```
+
+```cl
+(format nil "~{~A~^-~}" (reverse 
+                       (butlast 
+                        (multiple-value-list 
+                            (decode-universal-time 3436143023))
+                        3)))
+;=> "2008-11-20-13-10-23"
+```
+

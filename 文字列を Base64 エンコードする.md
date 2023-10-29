@@ -1,21 +1,21 @@
 <!-- (ctime 1229665104 cuser nil mtime 1229665104 muser nil) -->
-|[|[|イ|ン|タ|ー|ネ|ッ|ト|サ|ー|ビ|ス|]|]|
-|
-|#| |文|字|列|を| |B|a|s|e|6|4| |エ|ン|コ|ー|ド|す|る|
-|
-|ラ|イ|ブ|ラ|リ|を|利|用|す|る|か|自|作|し|ま|す|。|
-|下|記|の|例|で|は|、|[|[|C|L|i|k|i|:|c|l|-|b|a|s|e|6|4|]|]| |と| |J|P|パ|ッ|ケ|ー|ジ|を|利|用|し|て|い|ま|す|。|
-|
-|`|`|`|c|l|
-|(|c|l|-|b|a|s|e|6|4|:|u|s|b|8|-|a|r|r|a|y|-|t|o|-|b|a|s|e|6|4|-|s|t|r|i|n|g|
-| |(|j|p|:|e|n|c|o|d|e| |"|逆|引|き| |C|o|m|m|o|n| |L|i|s|p|"| |:|u|t|f|-|8|)|)|
-|;|=|>| |"|6|Y|C|G|5|b|y|V|4|4|G|N|I|E|N|v|b|W|1|v|b|i|B|M|a|X|N|w|"|
-|
-|(|j|p|:|d|e|c|o|d|e|
-| |(|c|l|-|b|a|s|e|6|4|:|b|a|s|e|6|4|-|s|t|r|i|n|g|-|t|o|-|u|s|b|8|-|a|r|r|a|y| |
-| | |(|c|l|-|b|a|s|e|6|4|:|u|s|b|8|-|a|r|r|a|y|-|t|o|-|b|a|s|e|6|4|-|s|t|r|i|n|g| |(|j|p|:|e|n|c|o|d|e| |"|逆|引|き| |C|o|m|m|o|n| |L|i|s|p|"| |:|u|t|f|-|8|)|)|)|
-| |:|u|t|f|-|8|)|
-|;|=|>| |"|逆|引|き| |C|o|m|m|o|n| |L|i|s|p|"|
-|`|`|`|
-|j|p|パ|ッ|ケ|ー|ジ|の|詳|細|に|つ|い|て|は|[|h|t|t|p|:|/|/|l|i|s|p|u|s|e|r|.|n|e|t|/|c|o|m|m|o|n|l|i|s|p|/|j|a|p|a|n|e|s|e|.|h|t|m|l| |C|o|m|m|o|n| |L|i|s|p| |と| |日|本|語| |と| |文|字|コ|ー|ド|]|を|参|照|し|て|下|さ|い|
-|
+[[インターネットサービス]]
+
+# 文字列を Base64 エンコードする
+
+ライブラリを利用するか自作します。
+下記の例では、[[CLiki:cl-base64]] と JPパッケージを利用しています。
+
+```cl
+(cl-base64:usb8-array-to-base64-string
+ (jp:encode "逆引き Common Lisp" :utf-8))
+;=> "6YCG5byV44GNIENvbW1vbiBMaXNw"
+
+(jp:decode
+ (cl-base64:base64-string-to-usb8-array 
+  (cl-base64:usb8-array-to-base64-string (jp:encode "逆引き Common Lisp" :utf-8)))
+ :utf-8)
+;=> "逆引き Common Lisp"
+```
+jpパッケージの詳細については[http://lispuser.net/commonlisp/japanese.html Common Lisp と 日本語 と 文字コード]を参照して下さい
+

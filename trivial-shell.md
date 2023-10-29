@@ -1,29 +1,29 @@
 <!-- (ctime 1432435430 cuser nil mtime 1432435430 muser nil) -->
-|[|[|コ|マ|ン|ド|ラ|イ|ン|]|]| |[|[|t|r|i|v|i|a|l|-|s|h|e|l|l|]|]| |[|[|ラ|イ|ブ|ラ|リ|]|]|
-|
-|[|[|C|L|i|k|i|:|t|r|i|v|i|a|l|-|s|h|e|l|l|]|]|は|シ|ェ|ル|の|呼|び|出|し|機|能|の|処|理|系|ご|と|の|違|い|を|吸|収|し|て|可|搬|性|を|向|上|さ|せ|る|ラ|イ|ブ|ラ|リ|
-|
-|
-|
-|`|`|`|c|l|
-|;|;| |Q|u|i|c|k|l|i|s|p|で|イ|ン|ス|ト|ー|ル|
-|(|q|l|:|q|u|i|c|k|l|o|a|d| |:|t|r|i|v|i|a|l|-|s|h|e|l|l|)|
-|
-|
-|;|;| |環|境|編|集|を|取|得|す|る|
-|(|t|r|i|v|i|a|l|-|s|h|e|l|l|:|g|e|t|-|e|n|v|-|v|a|r| |"|S|H|E|L|L|"|)|
-|;|=|>| | |"|/|b|i|n|/|z|s|h|"|
-|
-|;|;| |シ|ェ|ル|の|パ|ス|の|設|定|
-|t|r|i|v|i|a|l|-|s|h|e|l|l|:|*|s|h|e|l|l|-|s|e|a|r|c|h|-|p|a|t|h|s|*|
-|;|=|>| | |(|"|/|u|s|r|/|b|i|n|/|"| |"|/|u|s|r|/|l|o|c|a|l|/|b|i|n|/|"|)|
-|
-|;|;| |シ|ェ|ル|コ|マ|ン|ド|を|呼|び|出|し|て|文|字|列|を|取|得|
-|(|t|r|i|v|i|a|l|-|s|h|e|l|l|:|s|h|e|l|l|-|c|o|m|m|a|n|d| |"|w|c| |/|u|s|r|/|s|h|a|r|e|/|d|i|c|t|/|w|o|r|d|s|"|)|
-|;|=|>| | |"| |9|9|1|7|1| | |9|9|1|7|1| |9|3|8|8|4|8| |/|u|s|r|/|s|h|a|r|e|/|d|i|c|t|/|w|o|r|d|s|
-|
-|;|;| |処|理|系|の|終|了|
-|(|t|r|i|v|i|a|l|-|s|h|e|l|l|:|e|x|i|t|)| |
-|
-|`|`|`|
-|
+[[コマンドライン]] [[trivial-shell]] [[ライブラリ]]
+
+[[CLiki:trivial-shell]]はシェルの呼び出し機能の処理系ごとの違いを吸収して可搬性を向上させるライブラリ
+
+
+
+```cl
+;; Quicklispでインストール
+(ql:quickload :trivial-shell)
+
+
+;; 環境編集を取得する
+(trivial-shell:get-env-var "SHELL")
+;=>  "/bin/zsh"
+
+;; シェルのパスの設定
+trivial-shell:*shell-search-paths*
+;=>  ("/usr/bin/" "/usr/local/bin/")
+
+;; シェルコマンドを呼び出して文字列を取得
+(trivial-shell:shell-command "wc /usr/share/dict/words")
+;=>  " 99171  99171 938848 /usr/share/dict/words
+
+;; 処理系の終了
+(trivial-shell:exit) 
+
+```
+

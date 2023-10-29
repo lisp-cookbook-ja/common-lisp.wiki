@@ -1,27 +1,27 @@
 <!-- (ctime 1227414467 cuser nil mtime 1227414468 muser nil) -->
-|[|[|日|付|と|時|刻|]|]|
-|#| |現|在|の|時|刻|(|U|n|i|v|e|r|s|a|l| |T|i|m|e|)|を|取|得|す|る|
-|g|e|t|-|u|n|i|v|e|r|s|a|l|-|t|i|m|e|で|取|得|で|き|る|
-|
-|`|`|`|c|l|
-|(|g|e|t|-|u|n|i|v|e|r|s|a|l|-|t|i|m|e|)|
-|;|=|>| |3|4|3|6|1|4|3|0|2|3|
-|`|`|`|
-|通|常|は|、|d|e|c|o|d|e|-|u|n|i|v|e|r|s|a|l|-|t|i|m|e|で|取|得|し|た|時|刻|を|変|換|し|て|利|用|す|る|
-|
-|`|`|`|c|l|
-|(|d|e|c|o|d|e|-|u|n|i|v|e|r|s|a|l|-|t|i|m|e| |3|4|3|6|1|4|3|0|2|3|)|
-|;|=|>| |2|3|
-| | | | |1|0|
-| | | | |1|3|
-| | | | |2|0|
-| | | | |1|1|
-| | | | |2|0|0|8|
-| | | | |3|
-| | | | |N|I|L|
-| | | | |-|9|
-|`|`|`|
-|d|e|c|o|d|e|-|u|n|i|v|e|r|s|a|l|-|t|i|m|e|は|9|つ|の|[|[|多|値|]|]|で|
-|s|e|c|o|n|d|,| |m|i|n|u|t|e|,| |h|o|u|r|,| |d|a|t|e|,| |m|o|n|t|h|,| |y|e|a|r|,| |d|a|y|,| |d|a|y|l|i|g|h|t|-|p|,| |z|o|n|e|
-|を|返|す|
-|
+[[日付と時刻]]
+# 現在の時刻(Universal Time)を取得する
+get-universal-timeで取得できる
+
+```cl
+(get-universal-time)
+;=> 3436143023
+```
+通常は、decode-universal-timeで取得した時刻を変換して利用する
+
+```cl
+(decode-universal-time 3436143023)
+;=> 23
+    10
+    13
+    20
+    11
+    2008
+    3
+    NIL
+    -9
+```
+decode-universal-timeは9つの[[多値]]で
+second, minute, hour, date, month, year, day, daylight-p, zone
+を返す
+

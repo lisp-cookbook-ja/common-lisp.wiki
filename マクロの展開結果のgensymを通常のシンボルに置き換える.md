@@ -1,62 +1,65 @@
 <!-- (ctime 1385900140 cuser nil mtime 1385983090 muser nil) -->
-|大|き|な|展|開|結|果|の|マ|ク|ロ|を|デ|バ|ッ|グ|す|る|場|合|、|展|開|結|果|の|全|体|や|一|部|を|直|接|実|行|し|た|い|こ|と|が|あ|り|ま|す|。|~|%|
-|し|か|し|、|展|開|結|果|に|[|g|e|n|s|y|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|g|e|n|s|y|m|.|h|t|m|)|が|混|っ|て|い|る|と|色|々|と|厄|介|で|す|。|~|%|
-|こ|の|様|な|場|合|、|[|*|p|r|i|n|t|-|g|e|n|s|y|m|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|r|_|g|e|n|.|h|t|m|)|を|[|n|i|l|]|(|n|i|l|)|に|す|る|こ|と|に|よ|り|結|果|か|ら|[|g|e|n|s|y|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|g|e|n|s|y|m|.|h|t|m|)|の|#|:|を|取|り|除|く|こ|と|が|可|能|で|す|。|~|%|
-|(|た|だ|し|、|シ|ン|ボ|ル|そ|の|も|の|を|置|き|換|え|る|わ|け|で|は|な|く|、|印|字|表|現|を|得|る|の|み|で|す|)|
-|
-|
-|`|`|`|c|l|
-|(|p|r|i|n|1|-|t|o|-|s|t|r|i|n|g|
-| |(|m|a|c|r|o|e|x|p|a|n|d| |'|(|l|o|o|p| |:|r|e|p|e|a|t| |1|0|0| |:|d|o| |(|p|r|i|n|t| |'|h|e|l|l|o|)|)|)|)|
-|;|=|>| | |"|(|B|L|O|C|K| |N|I|L|
-|;| | | | | | |(|L|E|T| |(|(|#|:|L|O|O|P|-|R|E|P|E|A|T|-|3|1|0|0| |(|C|E|I|L|I|N|G| |1|0|0|)|)|)|
-|;| | | | | | | | |(|D|E|C|L|A|R|E| |(|T|Y|P|E| |I|N|T|E|G|E|R| |#|:|L|O|O|P|-|R|E|P|E|A|T|-|3|1|0|0|)|)|
-|;| | | | | | | | |(|S|B|-|L|O|O|P|:|:|L|O|O|P|-|B|O|D|Y| |N|I|L|
-|;| | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|(|I|F| |(|<|=| |#|:|L|O|O|P|-|R|E|P|E|A|T|-|3|1|0|0| |0|)|
-|;| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|G|O| |S|B|-|L|O|O|P|:|:|E|N|D|-|L|O|O|P|)|
-|;| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|D|E|C|F| |#|:|L|O|O|P|-|R|E|P|E|A|T|-|3|1|0|0|)|)|)|
-|;| | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|(|P|R|I|N|T| |'|H|E|L|L|O|)|)|
-|;| | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|(|I|F| |(|<|=| |#|:|L|O|O|P|-|R|E|P|E|A|T|-|3|1|0|0| |0|)|
-|;| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|G|O| |S|B|-|L|O|O|P|:|:|E|N|D|-|L|O|O|P|)|
-|;| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|D|E|C|F| |#|:|L|O|O|P|-|R|E|P|E|A|T|-|3|1|0|0|)|)|)|
-|;| | | | | | | | | | | | | | | | | | | | | | | | | | | | |N|I|L|)|)|)|"|
-|`|`|`|
-|
-|-| |[|*|p|r|i|n|t|-|g|e|n|s|y|m|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|r|_|g|e|n|.|h|t|m|)|を|n|i|l|に|す|れ|ば|、|#|:|が|印|字|さ|れ|な|い|
-|
-|
-|`|`|`|c|l|
-|(|l|e|t| |(|(|*|p|r|i|n|t|-|g|e|n|s|y|m|*| |n|i|l|)|)|
-| | |(|p|r|i|n|1|-|t|o|-|s|t|r|i|n|g| |(|m|a|c|r|o|e|x|p|a|n|d| |'|(|l|o|o|p| |:|r|e|p|e|a|t| |1|0|0| |:|d|o| |(|p|r|i|n|t| |'|h|e|l|l|o|)|)|)|)|)|
-|;|=|>| | |"|(|B|L|O|C|K| |N|I|L|
-|;| | | | | | |(|L|E|T| |(|(|L|O|O|P|-|R|E|P|E|A|T|-|3|0|9|9| |(|C|E|I|L|I|N|G| |1|0|0|)|)|)|
-|;| | | | | | | | |(|D|E|C|L|A|R|E| |(|T|Y|P|E| |I|N|T|E|G|E|R| |L|O|O|P|-|R|E|P|E|A|T|-|3|0|9|9|)|)|
-|;| | | | | | | | |(|S|B|-|L|O|O|P|:|:|L|O|O|P|-|B|O|D|Y| |N|I|L|
-|;| | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|(|I|F| |(|<|=| |L|O|O|P|-|R|E|P|E|A|T|-|3|0|9|9| |0|)|
-|;| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|G|O| |S|B|-|L|O|O|P|:|:|E|N|D|-|L|O|O|P|)|
-|;| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|D|E|C|F| |L|O|O|P|-|R|E|P|E|A|T|-|3|0|9|9|)|)|)|
-|;| | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|(|P|R|I|N|T| |'|H|E|L|L|O|)|)|
-|;| | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|(|I|F| |(|<|=| |L|O|O|P|-|R|E|P|E|A|T|-|3|0|9|9| |0|)|
-|;| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|G|O| |S|B|-|L|O|O|P|:|:|E|N|D|-|L|O|O|P|)|
-|;| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|D|E|C|F| |L|O|O|P|-|R|E|P|E|A|T|-|3|0|9|9|)|)|)|
-|;| | | | | | | | | | | | | | | | | | | | | | | | | | | | |N|I|L|)|)|)|"|
-|`|`|`|
-|
-|#|#|#| |s|l|i|m|e|/|s|w|a|n|k|で|の|応|用|
-|s|w|a|n|k|で|は|、|s|w|a|n|k|:|:|*|m|a|c|r|o|e|x|p|a|n|d|-|p|r|i|n|t|e|r|-|b|i|n|d|i|n|g|s|*| |で|印|字|時|に|束|縛|す|る|変|数|を|指|定|で|き|ま|す|の|で|こ|れ|を|利|用|し|て|"|#|:|"|が|印|字|さ|れ|な|い|展|開|結|果|を|表|示|す|る|コ|マ|ン|ド|も|作|れ|る|で|し|ょ|う|。|
-|
-|`|`|`|c|l|
-|(|d|e|f|u|n| |s|w|a|n|k|-|m|a|c|r|o|e|x|p|a|n|d|-|a|l|l|/|n|o|-|g|e|n|s|y|m| |(|f|o|r|m|)|
-| | |(|l|e|t| |(|(|s|w|a|n|k|:|:|*|m|a|c|r|o|e|x|p|a|n|d|-|p|r|i|n|t|e|r|-|b|i|n|d|i|n|g|s|*|
-| | | | | | | | | |(|c|o|n|s| |'|(|*|p|r|i|n|t|-|g|e|n|s|y|m|*|)|
-| | | | | | | | | | | | | | | |s|w|a|n|k|:|:|*|m|a|c|r|o|e|x|p|a|n|d|-|p|r|i|n|t|e|r|-|b|i|n|d|i|n|g|s|*| |)| |)|)|
-| | | | |(|s|w|a|n|k|:|s|w|a|n|k|-|m|a|c|r|o|e|x|p|a|n|d|-|a|l|l| |f|o|r|m|)| |)|)|
-|`|`|`|
-|
-|`|`|`|c|l|
-|;|;|;| |e|m|a|c|s|
-|(|d|e|f|u|n| |s|l|i|m|e|-|m|a|c|r|o|e|x|p|a|n|d|-|a|l|l|/|n|o|-|g|e|n|s|y|m| |(|)|
-| | |(|i|n|t|e|r|a|c|t|i|v|e|)|
-| | |(|s|l|i|m|e|-|e|v|a|l|-|m|a|c|r|o|e|x|p|a|n|d| |'|s|w|a|n|k|-|m|a|c|r|o|e|x|p|a|n|d|-|a|l|l|/|n|o|-|g|e|n|s|y|m|)|)|
-|`|`|`|
-|
+大きな展開結果のマクロをデバッグする場合、展開結果の全体や一部を直接実行したいことがあります。
+
+しかし、展開結果に[gensym](http://www.lispworks.com/reference/HyperSpec/Body/f_gensym.htm)が混っていると色々と厄介です。
+
+この様な場合、[*print-gensym*](http://www.lispworks.com/reference/HyperSpec/Body/v_pr_gen.htm)を[nil](nil)にすることにより結果から[gensym](http://www.lispworks.com/reference/HyperSpec/Body/f_gensym.htm)の#:を取り除くことが可能です。
+
+(ただし、シンボルそのものを置き換えるわけではなく、印字表現を得るのみです)
+
+
+```cl
+(prin1-to-string
+ (macroexpand '(loop :repeat 100 :do (print 'hello))))
+;=>  "(BLOCK NIL
+;      (LET ((#:LOOP-REPEAT-3100 (CEILING 100)))
+;        (DECLARE (TYPE INTEGER #:LOOP-REPEAT-3100))
+;        (SB-LOOP::LOOP-BODY NIL
+;                            ((IF (<= #:LOOP-REPEAT-3100 0)
+;                                 (GO SB-LOOP::END-LOOP)
+;                                 (DECF #:LOOP-REPEAT-3100)))
+;                            ((PRINT 'HELLO))
+;                            ((IF (<= #:LOOP-REPEAT-3100 0)
+;                                 (GO SB-LOOP::END-LOOP)
+;                                 (DECF #:LOOP-REPEAT-3100)))
+;                            NIL)))"
+```
+
+- [*print-gensym*](http://www.lispworks.com/reference/HyperSpec/Body/v_pr_gen.htm)をnilにすれば、#:が印字されない
+
+
+```cl
+(let ((*print-gensym* nil))
+  (prin1-to-string (macroexpand '(loop :repeat 100 :do (print 'hello)))))
+;=>  "(BLOCK NIL
+;      (LET ((LOOP-REPEAT-3099 (CEILING 100)))
+;        (DECLARE (TYPE INTEGER LOOP-REPEAT-3099))
+;        (SB-LOOP::LOOP-BODY NIL
+;                            ((IF (<= LOOP-REPEAT-3099 0)
+;                                 (GO SB-LOOP::END-LOOP)
+;                                 (DECF LOOP-REPEAT-3099)))
+;                            ((PRINT 'HELLO))
+;                            ((IF (<= LOOP-REPEAT-3099 0)
+;                                 (GO SB-LOOP::END-LOOP)
+;                                 (DECF LOOP-REPEAT-3099)))
+;                            NIL)))"
+```
+
+### slime/swankでの応用
+swankでは、swank::*macroexpand-printer-bindings* で印字時に束縛する変数を指定できますのでこれを利用して"#:"が印字されない展開結果を表示するコマンドも作れるでしょう。
+
+```cl
+(defun swank-macroexpand-all/no-gensym (form)
+  (let ((swank::*macroexpand-printer-bindings*
+         (cons '(*print-gensym*)
+               swank::*macroexpand-printer-bindings* ) ))
+    (swank:swank-macroexpand-all form) ))
+```
+
+```cl
+;;; emacs
+(defun slime-macroexpand-all/no-gensym ()
+  (interactive)
+  (slime-eval-macroexpand 'swank-macroexpand-all/no-gensym))
+```
+

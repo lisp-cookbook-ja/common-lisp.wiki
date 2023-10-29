@@ -1,12 +1,12 @@
 <!-- (ctime 1227424335 cuser nil mtime 1431159651 muser nil) -->
-|[|[|イ|ン|タ|ー|ネ|ッ|ト|サ|ー|ビ|ス|]|]| |[|[|d|r|a|k|m|a|]|]| |[|[|ラ|イ|ブ|ラ|リ|]|]|
-|#| |特|定|の|U|R|L|か|ら|ド|キ|ュ|メ|ン|ト|を|抽|出|す|る|
-|[|[|C|L|i|k|i|:|d|r|a|k|m|a|]|]|を|利|用|
-|
-|`|`|`|c|l|
-|(|d|r|a|k|m|a|:|h|t|t|p|-|r|e|q|u|e|s|t| |"|h|t|t|p|:|/|/|t|i|p|s|.|l|i|s|p|-|u|s|e|r|s|.|o|r|g|/|c|o|m|m|o|n|-|l|i|s|p|"|)|
-|;|=|>| |"|<|!|D|O|C|T|Y|P|E| |H|T|M|L| |P|U|B|L|I|C| |\|"|-|/|/|W|3|C|/|/|D|T|D| |H|T|M|L| |4|.|0|1| |T|r|a|n|s|i|t|i|o|n|a|l|/|/|E|N|\|"|
-| | | | | | | |\|"|h|t|t|p|:|/|/|w|w|w|.|w|3|.|o|r|g|/|T|R|/|h|t|m|l|4|/|l|o|o|s|e|.|d|t|d|\|"|>|
-|.|.|.|"|
-|`|`|`|
-|
+[[インターネットサービス]] [[drakma]] [[ライブラリ]]
+# 特定のURLからドキュメントを抽出する
+[[CLiki:drakma]]を利用
+
+```cl
+(drakma:http-request "http://tips.lisp-users.org/common-lisp")
+;=> "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\"
+       \"http://www.w3.org/TR/html4/loose.dtd\">
+..."
+```
+

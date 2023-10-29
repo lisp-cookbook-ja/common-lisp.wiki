@@ -1,49 +1,49 @@
 <!-- (ctime 1619741850 cuser nil mtime 1619790387 muser nil) -->
-|*| |L|T|K|の|ウ|ィ|ジ|ェ|ッ|ト|ス|タ|イ|ル|を|変|更|
-|
-|
-|`|`|`|c|l|
-|;|;|;| |L|T|K|の|ス|タ|イ|ル|を|設|定|す|る|
-|
-|(|q|l|:|q|u|i|c|k|l|o|a|d| |:|l|t|k|)|
-|
-|(|d|e|f|p|a|c|k|a|g|e| |:|l|t|k|-|s|t|y|l|e|-|t|e|s|t|
-| | |(|:|u|s|e| |:|c|o|m|m|o|n|-|l|i|s|p| |:|l|t|k|)|
-| | |(|:|e|x|p|o|r|t| |:|m|a|i|n|)|)|
-|
-|(|i|n|-|p|a|c|k|a|g|e| |:|l|t|k|-|s|t|y|l|e|-|t|e|s|t|)|
-|
-|(|d|e|f|u|n| |p|a|c|k|-|q|u|i|t|-|b|u|t|t|o|n| |(|)|
-| | |(|p|a|c|k| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|b|u|t|t|o|n|
-| | | | | | | | | | | | | | | | | | | | | | | |:|t|e|x|t| |"|Q|u|i|t|"|
-| | | | | | | | | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d| |(|l|a|m|b|d|a| |(|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|s|e|t|f| |*|e|x|i|t|-|m|a|i|n|l|o|o|p|*| |t|)|)|)|)|)|
-|
-|(|d|e|f|u|n| |t|h|e|m|e|-|n|a|m|e|s| |(|)|
-| | |(|s|e|n|d|-|w|i|s|h| |"|s|e|n|d|d|a|t|a|s|t|r|i|n|g|s| |[|t|t|k|:|:|s|t|y|l|e| |t|h|e|m|e| |n|a|m|e|s|]|"|)|
-| | |(|l|t|k|:|:|r|e|a|d|-|d|a|t|a|)|)|
-|
-|(|d|e|f|u|n| |u|s|e|-|t|h|e|m|e| |(|n|a|m|e|)|
-| | |(|f|o|r|m|a|t|-|w|i|s|h| |"|t|t|k|:|:|s|t|y|l|e| |t|h|e|m|e| |u|s|e| |~|A|"| |n|a|m|e|)|)|
-|
-|(|d|e|f|u|n| |m|a|i|n| |(|)|
-| | |(|w|i|t|h|-|l|t|k| |(|)|
-| | | | |(|w|m|-|t|i|t|l|e| |*|t|k|*| |"|L|T|K| |S|T|Y|L|E| |T|E|S|T|"|)|
-| | | | |(|l|e|t| |(|(|f|r|a|d|i|o| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|f|r|a|m|e|)|)|)|
-| | | | | | |(|p|a|c|k| |f|r|a|d|i|o| |:|s|i|d|e| |:|t|o|p| |:|f|i|l|l| |:|x|)|
-| | | | | | |(|p|a|c|k| |(|m|a|p|c|a|r| |(|l|a|m|b|d|a| |(|n|a|m|e|)|
-| | | | | | | | | | | | | | | | | | | | | | |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|r|a|d|i|o|-|b|u|t|t|o|n| |
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|m|a|s|t|e|r| |f|r|a|d|i|o|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|t|e|x|t| |n|a|m|e|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|v|a|l|u|e| |n|a|m|e|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|v|a|r|i|a|b|l|e| |(|g|e|n|s|y|m| |"|r|a|d|i|o|_|b|u|t|t|o|n|"|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d| |#|'|u|s|e|-|t|h|e|m|e|)|)|
-| | | | | | | | | | | | | | | | | | | | |(|t|h|e|m|e|-|n|a|m|e|s|)|)|
-| | | | | | | | | | | | |:|s|i|d|e| |:|l|e|f|t|)|
-| | | | | | |(|p|a|c|k|-|q|u|i|t|-|b|u|t|t|o|n|)|)|)|)|
-|
-|;|;|;| |実|行|
-|(|m|a|i|n|)|
-|
-|`|`|`|
-|
+* LTKのウィジェットスタイルを変更
+
+
+```cl
+;;; LTKのスタイルを設定する
+
+(ql:quickload :ltk)
+
+(defpackage :ltk-style-test
+  (:use :common-lisp :ltk)
+  (:export :main))
+
+(in-package :ltk-style-test)
+
+(defun pack-quit-button ()
+  (pack (make-instance 'button
+                       :text "Quit"
+                       :command (lambda ()
+                                  (setf *exit-mainloop* t)))))
+
+(defun theme-names ()
+  (send-wish "senddatastrings [ttk::style theme names]")
+  (ltk::read-data))
+
+(defun use-theme (name)
+  (format-wish "ttk::style theme use ~A" name))
+
+(defun main ()
+  (with-ltk ()
+    (wm-title *tk* "LTK STYLE TEST")
+    (let ((fradio (make-instance 'frame)))
+      (pack fradio :side :top :fill :x)
+      (pack (mapcar (lambda (name)
+                      (make-instance 'radio-button 
+                                     :master fradio
+                                     :text name
+                                     :value name
+                                     :variable (gensym "radio_button")
+                                     :command #'use-theme))
+                    (theme-names))
+            :side :left)
+      (pack-quit-button))))
+
+;;; 実行
+(main)
+
+```
+

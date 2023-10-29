@@ -1,1022 +1,1022 @@
 <!-- (ctime 1616468946 cuser nil mtime 1619714066 muser nil) -->
-||||| |A|N|S|I|-|C|L| ||||| |C|L|t|L|2| ||||| |C|L|t|L|1| |||||
-||||| |[|&|a|l|l|o|w|-|o|t|h|e|r|-|k|e|y|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|0|3|_|d|a|.|h|t|m|)| ||||| |&|a|l|l|o|w|-|o|t|h|e|r|-|k|e|y|s| ||||| |&|a|l|l|o|w|-|o|t|h|e|r|-|k|e|y|s| |||||
-||||| |[|&|a|u|x|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|0|3|_|d|a|.|h|t|m|)| ||||| |&|a|u|x| ||||| |&|a|u|x| |||||
-||||| |[|&|b|o|d|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|0|3|_|d|d|.|h|t|m|)| ||||| |&|b|o|d|y| ||||| |&|b|o|d|y| |||||
-||||| |[|&|e|n|v|i|r|o|n|m|e|n|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|0|3|_|d|d|.|h|t|m|)| ||||| |&|e|n|v|i|r|o|n|m|e|n|t| ||||| |&|e|n|v|i|r|o|n|m|e|n|t| |||||
-||||| |[|&|k|e|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|0|3|_|d|a|.|h|t|m|)| ||||| |&|k|e|y| ||||| |&|k|e|y| |||||
-||||| |[|&|o|p|t|i|o|n|a|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|0|3|_|d|a|.|h|t|m|)| ||||| |&|o|p|t|i|o|n|a|l| ||||| |&|o|p|t|i|o|n|a|l| |||||
-||||| |[|&|r|e|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|0|3|_|d|a|.|h|t|m|)| ||||| |&|r|e|s|t| ||||| |&|r|e|s|t| |||||
-||||| |[|&|w|h|o|l|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|0|3|_|d|d|.|h|t|m|)| ||||| |&|w|h|o|l|e| ||||| |&|w|h|o|l|e| |||||
-||||| |[|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|s|t|.|h|t|m|)| ||||| |*| ||||| |*| |||||
-||||| |[|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|s|t|.|h|t|m|)| ||||| |*| ||||| |*| |||||
-||||| |[|*|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|_|s|t|s|t|_|.|h|t|m|)| ||||| |*|*| ||||| |*|*| |||||
-||||| |[|*|*|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|_|s|t|s|t|_|.|h|t|m|)| ||||| |*|*|*| ||||| |*|*|*| |||||
-||||| | ||||| | ||||| |*|a|p|p|l|y|h|o|o|k|*| |||||
-||||| |[|*|b|r|e|a|k|-|o|n|-|s|i|g|n|a|l|s|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|b|r|e|a|k|_|.|h|t|m|)| ||||| |*|b|r|e|a|k|-|o|n|-|s|i|g|n|a|l|s|*| ||||| | |||||
-||||| | ||||| | ||||| |*|b|r|e|a|k|-|o|n|-|w|a|r|n|i|n|g|s|*| |||||
-||||| |[|*|c|o|m|p|i|l|e|-|f|i|l|e|-|p|a|t|h|n|a|m|e|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|c|m|p|_|f|i|.|h|t|m|)| ||||| |*|c|o|m|p|i|l|e|-|f|i|l|e|-|p|a|t|h|n|a|m|e|*| ||||| | |||||
-||||| |[|*|c|o|m|p|i|l|e|-|f|i|l|e|-|t|r|u|e|n|a|m|e|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|c|m|p|_|f|i|.|h|t|m|)| ||||| |*|c|o|m|p|i|l|e|-|f|i|l|e|-|t|r|u|e|n|a|m|e|*| ||||| | |||||
-||||| |[|*|c|o|m|p|i|l|e|-|p|r|i|n|t|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|c|m|p|_|p|r|.|h|t|m|)| ||||| |*|c|o|m|p|i|l|e|-|p|r|i|n|t|*| ||||| | |||||
-||||| |[|*|c|o|m|p|i|l|e|-|v|e|r|b|o|s|e|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|c|m|p|_|p|r|.|h|t|m|)| ||||| |*|c|o|m|p|i|l|e|-|v|e|r|b|o|s|e|*| ||||| | |||||
-||||| |[|*|d|e|b|u|g|-|i|o|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|d|e|b|u|g|_|.|h|t|m|)| ||||| |*|d|e|b|u|g|-|i|o|*| ||||| |*|d|e|b|u|g|-|i|o|*| |||||
-||||| |[|*|d|e|b|u|g|g|e|r|-|h|o|o|k|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|d|e|b|u|g|g|.|h|t|m|)| ||||| |*|d|e|b|u|g|g|e|r|-|h|o|o|k|*| ||||| | |||||
-||||| |[|*|d|e|f|a|u|l|t|-|p|a|t|h|n|a|m|e|-|d|e|f|a|u|l|t|s|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|d|e|f|a|u|l|.|h|t|m|)| ||||| |*|d|e|f|a|u|l|t|-|p|a|t|h|n|a|m|e|-|d|e|f|a|u|l|t|s|*| ||||| |*|d|e|f|a|u|l|t|-|p|a|t|h|n|a|m|e|-|d|e|f|a|u|l|t|s|*| |||||
-||||| |[|*|e|r|r|o|r|-|o|u|t|p|u|t|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|d|e|b|u|g|_|.|h|t|m|)| ||||| |*|e|r|r|o|r|-|o|u|t|p|u|t|*| ||||| |*|e|r|r|o|r|-|o|u|t|p|u|t|*| |||||
-||||| | ||||| | ||||| |*|e|v|a|l|h|o|o|k|*| |||||
-||||| |[|*|f|e|a|t|u|r|e|s|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|f|e|a|t|u|r|.|h|t|m|)| ||||| |*|f|e|a|t|u|r|e|s|*| ||||| |*|f|e|a|t|u|r|e|s|*| |||||
-||||| |[|*|g|e|n|s|y|m|-|c|o|u|n|t|e|r|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|g|e|n|s|y|m|.|h|t|m|)| ||||| |*|g|e|n|s|y|m|-|c|o|u|n|t|e|r|*| ||||| | |||||
-||||| |[|*|l|o|a|d|-|p|a|t|h|n|a|m|e|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|l|d|_|p|n|s|.|h|t|m|)| ||||| |*|l|o|a|d|-|p|a|t|h|n|a|m|e|*| ||||| | |||||
-||||| |[|*|l|o|a|d|-|p|r|i|n|t|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|l|d|_|p|r|s|.|h|t|m|)| ||||| |*|l|o|a|d|-|p|r|i|n|t|*| ||||| | |||||
-||||| |[|*|l|o|a|d|-|t|r|u|e|n|a|m|e|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|l|d|_|p|n|s|.|h|t|m|)| ||||| |*|l|o|a|d|-|t|r|u|e|n|a|m|e|*| ||||| | |||||
-||||| |[|*|l|o|a|d|-|v|e|r|b|o|s|e|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|l|d|_|p|r|s|.|h|t|m|)| ||||| |*|l|o|a|d|-|v|e|r|b|o|s|e|*| ||||| |*|l|o|a|d|-|v|e|r|b|o|s|e|*| |||||
-||||| |[|*|m|a|c|r|o|e|x|p|a|n|d|-|h|o|o|k|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|e|x|p|_|h|.|h|t|m|)| ||||| |*|m|a|c|r|o|e|x|p|a|n|d|-|h|o|o|k|*| ||||| |*|m|a|c|r|o|e|x|p|a|n|d|-|h|o|o|k|*| |||||
-||||| |[|*|m|o|d|u|l|e|s|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|d|u|l|e|.|h|t|m|)| ||||| |*|m|o|d|u|l|e|s|*| ||||| |*|m|o|d|u|l|e|s|*| |||||
-||||| |[|*|p|a|c|k|a|g|e|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|k|g|.|h|t|m|)| ||||| |*|p|a|c|k|a|g|e|*| ||||| |*|p|a|c|k|a|g|e|*| |||||
-||||| |[|*|p|r|i|n|t|-|a|r|r|a|y|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|r|_|a|r|.|h|t|m|)| ||||| |*|p|r|i|n|t|-|a|r|r|a|y|*| ||||| |*|p|r|i|n|t|-|a|r|r|a|y|*| |||||
-||||| |[|*|p|r|i|n|t|-|b|a|s|e|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|r|_|b|a|s|.|h|t|m|)| ||||| |*|p|r|i|n|t|-|b|a|s|e|*| ||||| |*|p|r|i|n|t|-|b|a|s|e|*| |||||
-||||| |[|*|p|r|i|n|t|-|c|a|s|e|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|r|_|c|a|s|.|h|t|m|)| ||||| |*|p|r|i|n|t|-|c|a|s|e|*| ||||| |*|p|r|i|n|t|-|c|a|s|e|*| |||||
-||||| |[|*|p|r|i|n|t|-|c|i|r|c|l|e|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|r|_|c|i|r|.|h|t|m|)| ||||| |*|p|r|i|n|t|-|c|i|r|c|l|e|*| ||||| |*|p|r|i|n|t|-|c|i|r|c|l|e|*| |||||
-||||| |[|*|p|r|i|n|t|-|e|s|c|a|p|e|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|r|_|e|s|c|.|h|t|m|)| ||||| |*|p|r|i|n|t|-|e|s|c|a|p|e|*| ||||| |*|p|r|i|n|t|-|e|s|c|a|p|e|*| |||||
-||||| |[|*|p|r|i|n|t|-|g|e|n|s|y|m|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|r|_|g|e|n|.|h|t|m|)| ||||| |*|p|r|i|n|t|-|g|e|n|s|y|m|*| ||||| |*|p|r|i|n|t|-|g|e|n|s|y|m|*| |||||
-||||| |[|*|p|r|i|n|t|-|l|e|n|g|t|h|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|r|_|l|e|v|.|h|t|m|)| ||||| |*|p|r|i|n|t|-|l|e|n|g|t|h|*| ||||| |*|p|r|i|n|t|-|l|e|n|g|t|h|*| |||||
-||||| |[|*|p|r|i|n|t|-|l|e|v|e|l|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|r|_|l|e|v|.|h|t|m|)| ||||| |*|p|r|i|n|t|-|l|e|v|e|l|*| ||||| |*|p|r|i|n|t|-|l|e|v|e|l|*| |||||
-||||| |[|*|p|r|i|n|t|-|l|i|n|e|s|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|r|_|l|i|n|.|h|t|m|)| ||||| |*|p|r|i|n|t|-|l|i|n|e|s|*| ||||| | |||||
-||||| |[|*|p|r|i|n|t|-|m|i|s|e|r|-|w|i|d|t|h|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|r|_|m|i|s|.|h|t|m|)| ||||| |*|p|r|i|n|t|-|m|i|s|e|r|-|w|i|d|t|h|*| ||||| | |||||
-||||| |[|*|p|r|i|n|t|-|p|p|r|i|n|t|-|d|i|s|p|a|t|c|h|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|r|_|p|p|r|.|h|t|m|)| ||||| |*|p|r|i|n|t|-|p|p|r|i|n|t|-|d|i|s|p|a|t|c|h|*| ||||| | |||||
-||||| |[|*|p|r|i|n|t|-|p|r|e|t|t|y|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|r|_|p|r|e|.|h|t|m|)| ||||| |*|p|r|i|n|t|-|p|r|e|t|t|y|*| ||||| |*|p|r|i|n|t|-|p|r|e|t|t|y|*| |||||
-||||| |[|*|p|r|i|n|t|-|r|a|d|i|x|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|r|_|b|a|s|.|h|t|m|)| ||||| |*|p|r|i|n|t|-|r|a|d|i|x|*| ||||| |*|p|r|i|n|t|-|r|a|d|i|x|*| |||||
-||||| |[|*|p|r|i|n|t|-|r|e|a|d|a|b|l|y|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|r|_|r|d|a|.|h|t|m|)| ||||| |*|p|r|i|n|t|-|r|e|a|d|a|b|l|y|*| ||||| | |||||
-||||| |[|*|p|r|i|n|t|-|r|i|g|h|t|-|m|a|r|g|i|n|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|r|_|r|i|g|.|h|t|m|)| ||||| |*|p|r|i|n|t|-|r|i|g|h|t|-|m|a|r|g|i|n|*| ||||| | |||||
-||||| |[|*|q|u|e|r|y|-|i|o|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|d|e|b|u|g|_|.|h|t|m|)| ||||| |*|q|u|e|r|y|-|i|o|*| ||||| |*|q|u|e|r|y|-|i|o|*| |||||
-||||| |[|*|r|a|n|d|o|m|-|s|t|a|t|e|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|r|n|d|_|s|t|.|h|t|m|)| ||||| |*|r|a|n|d|o|m|-|s|t|a|t|e|*| ||||| |*|r|a|n|d|o|m|-|s|t|a|t|e|*| |||||
-||||| |[|*|r|e|a|d|-|b|a|s|e|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|r|d|_|b|a|s|.|h|t|m|)| ||||| |*|r|e|a|d|-|b|a|s|e|*| ||||| |*|r|e|a|d|-|b|a|s|e|*| |||||
-||||| |[|*|r|e|a|d|-|d|e|f|a|u|l|t|-|f|l|o|a|t|-|f|o|r|m|a|t|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|r|d|_|d|e|f|.|h|t|m|)| ||||| |*|r|e|a|d|-|d|e|f|a|u|l|t|-|f|l|o|a|t|-|f|o|r|m|a|t|*| ||||| |*|r|e|a|d|-|d|e|f|a|u|l|t|-|f|l|o|a|t|-|f|o|r|m|a|t|*| |||||
-||||| |[|*|r|e|a|d|-|e|v|a|l|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|r|d|_|e|v|a|.|h|t|m|)| ||||| |*|r|e|a|d|-|e|v|a|l|*| ||||| | |||||
-||||| |[|*|r|e|a|d|-|s|u|p|p|r|e|s|s|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|r|d|_|s|u|p|.|h|t|m|)| ||||| |*|r|e|a|d|-|s|u|p|p|r|e|s|s|*| ||||| |*|r|e|a|d|-|s|u|p|p|r|e|s|s|*| |||||
-||||| |[|*|r|e|a|d|t|a|b|l|e|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|r|d|t|a|b|l|.|h|t|m|)| ||||| |*|r|e|a|d|t|a|b|l|e|*| ||||| |*|r|e|a|d|t|a|b|l|e|*| |||||
-||||| |[|*|s|t|a|n|d|a|r|d|-|i|n|p|u|t|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|d|e|b|u|g|_|.|h|t|m|)| ||||| |*|s|t|a|n|d|a|r|d|-|i|n|p|u|t|*| ||||| |*|s|t|a|n|d|a|r|d|-|i|n|p|u|t|*| |||||
-||||| |[|*|s|t|a|n|d|a|r|d|-|o|u|t|p|u|t|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|d|e|b|u|g|_|.|h|t|m|)| ||||| |*|s|t|a|n|d|a|r|d|-|o|u|t|p|u|t|*| ||||| |*|s|t|a|n|d|a|r|d|-|o|u|t|p|u|t|*| |||||
-||||| |[|*|t|e|r|m|i|n|a|l|-|i|o|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|t|e|r|m|i|n|.|h|t|m|)| ||||| |*|t|e|r|m|i|n|a|l|-|i|o|*| ||||| |*|t|e|r|m|i|n|a|l|-|i|o|*| |||||
-||||| |[|*|t|r|a|c|e|-|o|u|t|p|u|t|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|d|e|b|u|g|_|.|h|t|m|)| ||||| |*|t|r|a|c|e|-|o|u|t|p|u|t|*| ||||| |*|t|r|a|c|e|-|o|u|t|p|u|t|*| |||||
-||||| |[|+|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|p|l|.|h|t|m|)| ||||| |+| ||||| |+| |||||
-||||| |[|+|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|p|l|.|h|t|m|)| ||||| |+| ||||| |+| |||||
-||||| |[|+|+|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|l|_|p|l|p|.|h|t|m|)| ||||| |+|+| ||||| |+|+| |||||
-||||| |[|+|+|+|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|l|_|p|l|p|.|h|t|m|)| ||||| |+|+|+| ||||| |+|+|+| |||||
-||||| |[|-|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|_|.|h|t|m|)| ||||| |-| ||||| |-| |||||
-||||| |[|-|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|_|.|h|t|m|)| ||||| |-| ||||| |-| |||||
-||||| |[|/|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|s|l|.|h|t|m|)| ||||| |/| ||||| |/| |||||
-||||| |[|/|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|s|l|.|h|t|m|)| ||||| |/| ||||| |/| |||||
-||||| |[|/|/|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|s|l|_|s|l|s|.|h|t|m|)| ||||| |/|/| ||||| |/|/| |||||
-||||| |[|/|/|/|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|s|l|_|s|l|s|.|h|t|m|)| ||||| |/|/|/| ||||| |/|/|/| |||||
-||||| |[|/|=|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|q|_|s|l|e|.|h|t|m|)| ||||| |/|=| ||||| |/|=| |||||
-||||| |[|1|+|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|1|p|l|_|1|_|.|h|t|m|)| ||||| |1|+| ||||| |1|+| |||||
-||||| |[|1|-|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|1|p|l|_|1|_|.|h|t|m|)| ||||| |1|-| ||||| |1|-| |||||
-||||| |[|<|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|q|_|s|l|e|.|h|t|m|)| ||||| |<| ||||| |<| |||||
-||||| |[|<|=|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|q|_|s|l|e|.|h|t|m|)| ||||| |<|=| ||||| |<|=| |||||
-||||| |[|=|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|q|_|s|l|e|.|h|t|m|)| ||||| |=| ||||| |=| |||||
-||||| |[|>|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|q|_|s|l|e|.|h|t|m|)| ||||| |>| ||||| |>| |||||
-||||| |[|>|=|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|q|_|s|l|e|.|h|t|m|)| ||||| |>|=| ||||| |>|=| |||||
-||||| |[|a|b|o|r|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|a|b|o|r|t|.|h|t|m|)| ||||| |a|b|o|r|t| ||||| | |||||
-||||| |[|a|b|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|b|s|.|h|t|m|)| ||||| |a|b|s| ||||| |a|b|s| |||||
-||||| |[|a|c|o|n|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|c|o|n|s|.|h|t|m|)| ||||| |a|c|o|n|s| ||||| |a|c|o|n|s| |||||
-||||| |[|a|c|o|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|s|i|n|_|.|h|t|m|)| ||||| |a|c|o|s| ||||| |a|c|o|s| |||||
-||||| |[|a|c|o|s|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|i|n|h|_|.|h|t|m|)| ||||| |a|c|o|s|h| ||||| |a|c|o|s|h| |||||
-||||| |[|a|d|d|-|m|e|t|h|o|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|d|d|_|m|e|.|h|t|m|)| ||||| |a|d|d|-|m|e|t|h|o|d| ||||| | |||||
-||||| |[|a|d|j|o|i|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|d|j|o|i|n|.|h|t|m|)| ||||| |a|d|j|o|i|n| ||||| |a|d|j|o|i|n| |||||
-||||| |[|a|d|j|u|s|t|-|a|r|r|a|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|d|j|u|s|t|.|h|t|m|)| ||||| |a|d|j|u|s|t|-|a|r|r|a|y| ||||| |a|d|j|u|s|t|-|a|r|r|a|y| |||||
-||||| |[|a|d|j|u|s|t|a|b|l|e|-|a|r|r|a|y|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|d|j|u|_|1|.|h|t|m|)| ||||| |a|d|j|u|s|t|a|b|l|e|-|a|r|r|a|y|-|p| ||||| |a|d|j|u|s|t|a|b|l|e|-|a|r|r|a|y|-|p| |||||
-||||| |[|a|l|l|o|c|a|t|e|-|i|n|s|t|a|n|c|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|l|l|o|c|a|.|h|t|m|)| ||||| | ||||| | |||||
-||||| |[|a|l|p|h|a|-|c|h|a|r|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|l|p|h|a|_|.|h|t|m|)| ||||| |a|l|p|h|a|-|c|h|a|r|-|p| ||||| |a|l|p|h|a|-|c|h|a|r|-|p| |||||
-||||| |[|a|l|p|h|a|n|u|m|e|r|i|c|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|l|p|h|a|n|.|h|t|m|)| ||||| |a|l|p|h|a|n|u|m|e|r|i|c|p| ||||| |a|l|p|h|a|n|u|m|e|r|i|c|p| |||||
-||||| |[|a|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|a|n|d|.|h|t|m|)| ||||| |a|n|d| ||||| |a|n|d| |||||
-||||| |[|a|p|p|e|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|p|p|e|n|d|.|h|t|m|)| ||||| |a|p|p|e|n|d| ||||| |a|p|p|e|n|d| |||||
-||||| |[|a|p|p|l|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|p|p|l|y|.|h|t|m|)| ||||| |a|p|p|l|y| ||||| |a|p|p|l|y| |||||
-||||| | ||||| | ||||| |a|p|p|l|y|h|o|o|k| |||||
-||||| |[|a|p|r|o|p|o|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|p|r|o|p|o|.|h|t|m|)| ||||| |a|p|r|o|p|o|s| ||||| |a|p|r|o|p|o|s| |||||
-||||| |[|a|p|r|o|p|o|s|-|l|i|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|p|r|o|p|o|.|h|t|m|)| ||||| |a|p|r|o|p|o|s|-|l|i|s|t| ||||| |a|p|r|o|p|o|s|-|l|i|s|t| |||||
-||||| |[|a|r|e|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|r|e|f|.|h|t|m|)| ||||| |a|r|e|f| ||||| |a|r|e|f| |||||
-||||| |[|a|r|i|t|h|m|e|t|i|c|-|e|r|r|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|a|r|i|t|h|m|.|h|t|m|)| ||||| |a|r|i|t|h|m|e|t|i|c|-|e|r|r|o|r| ||||| | |||||
-||||| |[|a|r|i|t|h|m|e|t|i|c|-|e|r|r|o|r|-|o|p|e|r|a|n|d|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|r|i|t|h|m|.|h|t|m|)| ||||| |a|r|i|t|h|m|e|t|i|c|-|e|r|r|o|r|-|o|p|e|r|a|n|d|s| ||||| | |||||
-||||| |[|a|r|i|t|h|m|e|t|i|c|-|e|r|r|o|r|-|o|p|e|r|a|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|r|i|t|h|m|.|h|t|m|)| ||||| |a|r|i|t|h|m|e|t|i|c|-|e|r|r|o|r|-|o|p|e|r|a|t|i|o|n| ||||| | |||||
-||||| |[|a|r|r|a|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|a|r|r|a|y|.|h|t|m|)| ||||| |a|r|r|a|y| ||||| |a|r|r|a|y| |||||
-||||| |[|a|r|r|a|y|-|d|i|m|e|n|s|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|r|_|d|i|m|.|h|t|m|)| ||||| |a|r|r|a|y|-|d|i|m|e|n|s|i|o|n| ||||| |a|r|r|a|y|-|d|i|m|e|n|s|i|o|n| |||||
-||||| |[|a|r|r|a|y|-|d|i|m|e|n|s|i|o|n|-|l|i|m|i|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|a|r|_|d|i|m|.|h|t|m|)| ||||| |a|r|r|a|y|-|d|i|m|e|n|s|i|o|n|-|l|i|m|i|t| ||||| |a|r|r|a|y|-|d|i|m|e|n|s|i|o|n|-|l|i|m|i|t| |||||
-||||| |[|a|r|r|a|y|-|d|i|m|e|n|s|i|o|n|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|r|_|d|_|1|.|h|t|m|)| ||||| |a|r|r|a|y|-|d|i|m|e|n|s|i|o|n|s| ||||| |a|r|r|a|y|-|d|i|m|e|n|s|i|o|n|s| |||||
-||||| |[|a|r|r|a|y|-|d|i|s|p|l|a|c|e|m|e|n|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|r|_|d|i|s|.|h|t|m|)| ||||| |a|r|r|a|y|-|d|i|s|p|l|a|c|e|m|e|n|t| ||||| | |||||
-||||| |[|a|r|r|a|y|-|e|l|e|m|e|n|t|-|t|y|p|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|r|_|e|l|e|.|h|t|m|)| ||||| |a|r|r|a|y|-|e|l|e|m|e|n|t|-|t|y|p|e| ||||| |a|r|r|a|y|-|e|l|e|m|e|n|t|-|t|y|p|e| |||||
-||||| |[|a|r|r|a|y|-|h|a|s|-|f|i|l|l|-|p|o|i|n|t|e|r|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|r|_|h|a|s|.|h|t|m|)| ||||| |a|r|r|a|y|-|h|a|s|-|f|i|l|l|-|p|o|i|n|t|e|r|-|p| ||||| |a|r|r|a|y|-|h|a|s|-|f|i|l|l|-|p|o|i|n|t|e|r|-|p| |||||
-||||| |[|a|r|r|a|y|-|i|n|-|b|o|u|n|d|s|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|r|_|i|n|_|.|h|t|m|)| ||||| |a|r|r|a|y|-|i|n|-|b|o|u|n|d|s|-|p| ||||| |a|r|r|a|y|-|i|n|-|b|o|u|n|d|s|-|p| |||||
-||||| |[|a|r|r|a|y|-|r|a|n|k|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|r|_|r|a|n|.|h|t|m|)| ||||| |a|r|r|a|y|-|r|a|n|k| ||||| |a|r|r|a|y|-|r|a|n|k| |||||
-||||| |[|a|r|r|a|y|-|r|a|n|k|-|l|i|m|i|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|a|r|_|r|a|n|.|h|t|m|)| ||||| |a|r|r|a|y|-|r|a|n|k|-|l|i|m|i|t| ||||| |a|r|r|a|y|-|r|a|n|k|-|l|i|m|i|t| |||||
-||||| |[|a|r|r|a|y|-|r|o|w|-|m|a|j|o|r|-|i|n|d|e|x|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|r|_|r|o|w|.|h|t|m|)| ||||| |a|r|r|a|y|-|r|o|w|-|m|a|j|o|r|-|i|n|d|e|x| ||||| |a|r|r|a|y|-|r|o|w|-|m|a|j|o|r|-|i|n|d|e|x| |||||
-||||| |[|a|r|r|a|y|-|t|o|t|a|l|-|s|i|z|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|r|_|t|o|t|.|h|t|m|)| ||||| |a|r|r|a|y|-|t|o|t|a|l|-|s|i|z|e| ||||| |a|r|r|a|y|-|t|o|t|a|l|-|s|i|z|e| |||||
-||||| |[|a|r|r|a|y|-|t|o|t|a|l|-|s|i|z|e|-|l|i|m|i|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|a|r|_|t|o|t|.|h|t|m|)| ||||| |a|r|r|a|y|-|t|o|t|a|l|-|s|i|z|e|-|l|i|m|i|t| ||||| |a|r|r|a|y|-|t|o|t|a|l|-|s|i|z|e|-|l|i|m|i|t| |||||
-||||| |[|a|r|r|a|y|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|r|r|a|y|p|.|h|t|m|)| ||||| |a|r|r|a|y|p| ||||| |a|r|r|a|y|p| |||||
-||||| |[|a|s|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|s|h|.|h|t|m|)| ||||| |a|s|h| ||||| |a|s|h| |||||
-||||| |[|a|s|i|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|s|i|n|_|.|h|t|m|)| ||||| |a|s|i|n| ||||| |a|s|i|n| |||||
-||||| |[|a|s|i|n|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|i|n|h|_|.|h|t|m|)| ||||| |a|s|i|n|h| ||||| |a|s|i|n|h| |||||
-||||| |[|a|s|s|e|r|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|a|s|s|e|r|t|.|h|t|m|)| ||||| |a|s|s|e|r|t| ||||| |a|s|s|e|r|t| |||||
-||||| |[|a|s|s|o|c|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|s|s|o|c|c|.|h|t|m|)| ||||| |a|s|s|o|c| ||||| |a|s|s|o|c| |||||
-||||| |[|a|s|s|o|c|-|i|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|s|s|o|c|c|.|h|t|m|)| ||||| |a|s|s|o|c|-|i|f| ||||| |a|s|s|o|c|-|i|f| |||||
-||||| |[|a|s|s|o|c|-|i|f|-|n|o|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|s|s|o|c|c|.|h|t|m|)| ||||| |a|s|s|o|c|-|i|f|-|n|o|t| ||||| |a|s|s|o|c|-|i|f|-|n|o|t| |||||
-||||| |[|a|t|a|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|s|i|n|_|.|h|t|m|)| ||||| |a|t|a|n| ||||| |a|t|a|n| |||||
-||||| |[|a|t|a|n|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|i|n|h|_|.|h|t|m|)| ||||| |a|t|a|n|h| ||||| |a|t|a|n|h| |||||
-||||| |[|a|t|o|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|a|t|o|m|.|h|t|m|)| ||||| |a|t|o|m| ||||| |a|t|o|m| |||||
-||||| |[|b|a|s|e|-|c|h|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|b|a|s|e|_|c|.|h|t|m|)| ||||| |b|a|s|e|-|c|h|a|r| ||||| | |||||
-||||| |[|b|a|s|e|-|s|t|r|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|b|a|s|e|_|s|.|h|t|m|)| ||||| |b|a|s|e|-|s|t|r|i|n|g| ||||| | |||||
-||||| |[|b|i|g|n|u|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|b|i|g|n|u|m|.|h|t|m|)| ||||| |b|i|g|n|u|m| ||||| | |||||
-||||| |[|b|i|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|b|i|t|.|h|t|m|)| ||||| |b|i|t| ||||| |b|i|t| |||||
-||||| |[|b|i|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|b|i|t|.|h|t|m|)| ||||| |b|i|t| ||||| |b|i|t| |||||
-||||| |[|b|i|t|-|a|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|a|n|d| ||||| |b|i|t|-|a|n|d| |||||
-||||| |[|b|i|t|-|a|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|a|n|d| ||||| |b|i|t|-|a|n|d| |||||
-||||| |[|b|i|t|-|a|n|d|c|1|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|a|n|d|c|1| ||||| |b|i|t|-|a|n|d|c|1| |||||
-||||| |[|b|i|t|-|a|n|d|c|1|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|a|n|d|c|1| ||||| |b|i|t|-|a|n|d|c|1| |||||
-||||| |[|b|i|t|-|a|n|d|c|2|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|a|n|d|c|2| ||||| |b|i|t|-|a|n|d|c|2| |||||
-||||| |[|b|i|t|-|a|n|d|c|2|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|a|n|d|c|2| ||||| |b|i|t|-|a|n|d|c|2| |||||
-||||| |[|b|i|t|-|e|q|v|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|e|q|v| ||||| |b|i|t|-|e|q|v| |||||
-||||| |[|b|i|t|-|e|q|v|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|e|q|v| ||||| |b|i|t|-|e|q|v| |||||
-||||| |[|b|i|t|-|i|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|i|o|r| ||||| |b|i|t|-|i|o|r| |||||
-||||| |[|b|i|t|-|i|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|i|o|r| ||||| |b|i|t|-|i|o|r| |||||
-||||| |[|b|i|t|-|n|a|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|n|a|n|d| ||||| |b|i|t|-|n|a|n|d| |||||
-||||| |[|b|i|t|-|n|a|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|n|a|n|d| ||||| |b|i|t|-|n|a|n|d| |||||
-||||| |[|b|i|t|-|n|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|n|o|r| ||||| |b|i|t|-|n|o|r| |||||
-||||| |[|b|i|t|-|n|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|n|o|r| ||||| |b|i|t|-|n|o|r| |||||
-||||| |[|b|i|t|-|n|o|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|n|o|t| ||||| |b|i|t|-|n|o|t| |||||
-||||| |[|b|i|t|-|n|o|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|n|o|t| ||||| |b|i|t|-|n|o|t| |||||
-||||| |[|b|i|t|-|o|r|c|1|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|o|r|c|1| ||||| |b|i|t|-|o|r|c|1| |||||
-||||| |[|b|i|t|-|o|r|c|1|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|o|r|c|1| ||||| |b|i|t|-|o|r|c|1| |||||
-||||| |[|b|i|t|-|o|r|c|2|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|o|r|c|2| ||||| |b|i|t|-|o|r|c|2| |||||
-||||| |[|b|i|t|-|o|r|c|2|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|o|r|c|2| ||||| |b|i|t|-|o|r|c|2| |||||
-||||| |[|b|i|t|-|v|e|c|t|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|b|t|_|v|e|c|.|h|t|m|)| ||||| |b|i|t|-|v|e|c|t|o|r| ||||| |b|i|t|-|v|e|c|t|o|r| |||||
-||||| |[|b|i|t|-|v|e|c|t|o|r|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|v|e|c|.|h|t|m|)| ||||| |b|i|t|-|v|e|c|t|o|r|-|p| ||||| |b|i|t|-|v|e|c|t|o|r|-|p| |||||
-||||| |[|b|i|t|-|x|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|x|o|r| ||||| |b|i|t|-|x|o|r| |||||
-||||| |[|b|i|t|-|x|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|a|n|d|.|h|t|m|)| ||||| |b|i|t|-|x|o|r| ||||| |b|i|t|-|x|o|r| |||||
-||||| |[|b|l|o|c|k|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|b|l|o|c|k|.|h|t|m|)| ||||| |b|l|o|c|k| ||||| |b|l|o|c|k| |||||
-||||| |[|b|o|o|l|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|o|o|l|e|.|h|t|m|)| ||||| |b|o|o|l|e| ||||| |b|o|o|l|e| |||||
-||||| |[|b|o|o|l|e|-|1|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|b|_|1|_|b|.|h|t|m|)| ||||| |b|o|o|l|e|-|1| ||||| |b|o|o|l|e|-|1| |||||
-||||| |[|b|o|o|l|e|-|2|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|b|_|1|_|b|.|h|t|m|)| ||||| |b|o|o|l|e|-|2| ||||| |b|o|o|l|e|-|2| |||||
-||||| |[|b|o|o|l|e|-|a|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|b|_|1|_|b|.|h|t|m|)| ||||| |b|o|o|l|e|-|a|n|d| ||||| |b|o|o|l|e|-|a|n|d| |||||
-||||| |[|b|o|o|l|e|-|a|n|d|c|1|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|b|_|1|_|b|.|h|t|m|)| ||||| |b|o|o|l|e|-|a|n|d|c|1| ||||| |b|o|o|l|e|-|a|n|d|c|1| |||||
-||||| |[|b|o|o|l|e|-|a|n|d|c|2|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|b|_|1|_|b|.|h|t|m|)| ||||| |b|o|o|l|e|-|a|n|d|c|2| ||||| |b|o|o|l|e|-|a|n|d|c|2| |||||
-||||| |[|b|o|o|l|e|-|c|1|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|b|_|1|_|b|.|h|t|m|)| ||||| |b|o|o|l|e|-|c|1| ||||| |b|o|o|l|e|-|c|1| |||||
-||||| |[|b|o|o|l|e|-|c|2|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|b|_|1|_|b|.|h|t|m|)| ||||| |b|o|o|l|e|-|c|2| ||||| |b|o|o|l|e|-|c|2| |||||
-||||| |[|b|o|o|l|e|-|c|l|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|b|_|1|_|b|.|h|t|m|)| ||||| |b|o|o|l|e|-|c|l|r| ||||| |b|o|o|l|e|-|c|l|r| |||||
-||||| |[|b|o|o|l|e|-|e|q|v|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|b|_|1|_|b|.|h|t|m|)| ||||| |b|o|o|l|e|-|e|q|v| ||||| |b|o|o|l|e|-|e|q|v| |||||
-||||| |[|b|o|o|l|e|-|i|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|b|_|1|_|b|.|h|t|m|)| ||||| |b|o|o|l|e|-|i|o|r| ||||| |b|o|o|l|e|-|i|o|r| |||||
-||||| |[|b|o|o|l|e|-|n|a|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|b|_|1|_|b|.|h|t|m|)| ||||| |b|o|o|l|e|-|n|a|n|d| ||||| |b|o|o|l|e|-|n|a|n|d| |||||
-||||| |[|b|o|o|l|e|-|n|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|b|_|1|_|b|.|h|t|m|)| ||||| |b|o|o|l|e|-|n|o|r| ||||| |b|o|o|l|e|-|n|o|r| |||||
-||||| |[|b|o|o|l|e|-|o|r|c|1|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|b|_|1|_|b|.|h|t|m|)| ||||| |b|o|o|l|e|-|o|r|c|1| ||||| |b|o|o|l|e|-|o|r|c|1| |||||
-||||| |[|b|o|o|l|e|-|o|r|c|2|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|b|_|1|_|b|.|h|t|m|)| ||||| |b|o|o|l|e|-|o|r|c|2| ||||| |b|o|o|l|e|-|o|r|c|2| |||||
-||||| |[|b|o|o|l|e|-|s|e|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|b|_|1|_|b|.|h|t|m|)| ||||| |b|o|o|l|e|-|s|e|t| ||||| |b|o|o|l|e|-|s|e|t| |||||
-||||| |[|b|o|o|l|e|-|x|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|b|_|1|_|b|.|h|t|m|)| ||||| |b|o|o|l|e|-|x|o|r| ||||| |b|o|o|l|e|-|x|o|r| |||||
-||||| |[|b|o|o|l|e|a|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|b|a|n|.|h|t|m|)| ||||| |b|o|o|l|e|a|n| ||||| | |||||
-||||| |[|b|o|t|h|-|c|a|s|e|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|u|p|p|e|r|_|.|h|t|m|)| ||||| |b|o|t|h|-|c|a|s|e|-|p| ||||| |b|o|t|h|-|c|a|s|e|-|p| |||||
-||||| |[|b|o|u|n|d|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|o|u|n|d|p|.|h|t|m|)| ||||| |b|o|u|n|d|p| ||||| |b|o|u|n|d|p| |||||
-||||| |[|b|r|e|a|k|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|r|e|a|k|.|h|t|m|)| ||||| |b|r|e|a|k| ||||| |b|r|e|a|k| |||||
-||||| |[|b|r|o|a|d|c|a|s|t|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|b|r|o|a|d|c|.|h|t|m|)| ||||| |b|r|o|a|d|c|a|s|t|-|s|t|r|e|a|m| ||||| | |||||
-||||| |[|b|r|o|a|d|c|a|s|t|-|s|t|r|e|a|m|-|s|t|r|e|a|m|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|r|o|a|d|c|.|h|t|m|)| ||||| |b|r|o|a|d|c|a|s|t|-|s|t|r|e|a|m|-|s|t|r|e|a|m|s| ||||| | |||||
-||||| |[|b|u|i|l|t|-|i|n|-|c|l|a|s|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|b|u|i|l|t|_|.|h|t|m|)| ||||| |b|u|i|l|t|-|i|n|-|c|l|a|s|s| ||||| | |||||
-||||| |[|b|u|t|l|a|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|u|t|l|a|s|.|h|t|m|)| ||||| |b|u|t|l|a|s|t| ||||| |b|u|t|l|a|s|t| |||||
-||||| |[|b|y|t|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|y|_|b|y|.|h|t|m|)| ||||| |b|y|t|e| ||||| |b|y|t|e| |||||
-||||| |[|b|y|t|e|-|p|o|s|i|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|y|_|b|y|.|h|t|m|)| ||||| |b|y|t|e|-|p|o|s|i|t|i|o|n| ||||| |b|y|t|e|-|p|o|s|i|t|i|o|n| |||||
-||||| |[|b|y|t|e|-|s|i|z|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|y|_|b|y|.|h|t|m|)| ||||| |b|y|t|e|-|s|i|z|e| ||||| |b|y|t|e|-|s|i|z|e| |||||
-||||| |[|c|a|a|a|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|a|a|a|a|r| ||||| |c|a|a|a|a|r| |||||
-||||| |[|c|a|a|a|d|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|a|a|a|d|r| ||||| |c|a|a|a|d|r| |||||
-||||| |[|c|a|a|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|a|a|a|r| ||||| |c|a|a|a|r| |||||
-||||| |[|c|a|a|d|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|a|a|d|a|r| ||||| |c|a|a|d|a|r| |||||
-||||| |[|c|a|a|d|d|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|a|a|d|d|r| ||||| |c|a|a|d|d|r| |||||
-||||| |[|c|a|a|d|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|a|a|d|r| ||||| |c|a|a|d|r| |||||
-||||| |[|c|a|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|a|a|r| ||||| |c|a|a|r| |||||
-||||| |[|c|a|d|a|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|a|d|a|a|r| ||||| |c|a|d|a|a|r| |||||
-||||| |[|c|a|d|a|d|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|a|d|a|d|r| ||||| |c|a|d|a|d|r| |||||
-||||| |[|c|a|d|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|a|d|a|r| ||||| |c|a|d|a|r| |||||
-||||| |[|c|a|d|d|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|a|d|d|a|r| ||||| |c|a|d|d|a|r| |||||
-||||| |[|c|a|d|d|d|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|a|d|d|d|r| ||||| |c|a|d|d|d|r| |||||
-||||| |[|c|a|d|d|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|a|d|d|r| ||||| |c|a|d|d|r| |||||
-||||| |[|c|a|d|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|a|d|r| ||||| |c|a|d|r| |||||
-||||| |[|c|a|l|l|-|a|r|g|u|m|e|n|t|s|-|l|i|m|i|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|c|a|l|l|_|a|.|h|t|m|)| ||||| |c|a|l|l|-|a|r|g|u|m|e|n|t|s|-|l|i|m|i|t| ||||| |c|a|l|l|-|a|r|g|u|m|e|n|t|s|-|l|i|m|i|t| |||||
-||||| |[|c|a|l|l|-|m|e|t|h|o|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|c|a|l|l|_|m|.|h|t|m|)| ||||| |c|a|l|l|-|m|e|t|h|o|d| ||||| | |||||
-||||| |[|c|a|l|l|-|n|e|x|t|-|m|e|t|h|o|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|l|l|_|n|.|h|t|m|)| ||||| |c|a|l|l|-|n|e|x|t|-|m|e|t|h|o|d| ||||| | |||||
-||||| |[|c|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|a|r| ||||| |c|a|r| |||||
-||||| |[|c|a|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|c|a|s|e|_|.|h|t|m|)| ||||| |c|a|s|e| ||||| |c|a|s|e| |||||
-||||| |[|c|a|t|c|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|c|a|t|c|h|.|h|t|m|)| ||||| |c|a|t|c|h| ||||| |c|a|t|c|h| |||||
-||||| |[|c|c|a|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|c|a|s|e|_|.|h|t|m|)| ||||| |c|c|a|s|e| ||||| |c|c|a|s|e| |||||
-||||| |[|c|d|a|a|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|d|a|a|a|r| ||||| |c|d|a|a|a|r| |||||
-||||| |[|c|d|a|a|d|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|d|a|a|d|r| ||||| |c|d|a|a|d|r| |||||
-||||| |[|c|d|a|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|d|a|a|r| ||||| |c|d|a|a|r| |||||
-||||| |[|c|d|a|d|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|d|a|d|a|r| ||||| |c|d|a|d|a|r| |||||
-||||| |[|c|d|a|d|d|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|d|a|d|d|r| ||||| |c|d|a|d|d|r| |||||
-||||| |[|c|d|a|d|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|d|a|d|r| ||||| |c|d|a|d|r| |||||
-||||| |[|c|d|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|d|a|r| ||||| |c|d|a|r| |||||
-||||| |[|c|d|d|a|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|d|d|a|a|r| ||||| |c|d|d|a|a|r| |||||
-||||| |[|c|d|d|a|d|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|d|d|a|d|r| ||||| |c|d|d|a|d|r| |||||
-||||| |[|c|d|d|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|d|d|a|r| ||||| |c|d|d|a|r| |||||
-||||| |[|c|d|d|d|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|d|d|d|a|r| ||||| |c|d|d|d|a|r| |||||
-||||| |[|c|d|d|d|d|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|d|d|d|d|r| ||||| |c|d|d|d|d|r| |||||
-||||| |[|c|d|d|d|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|d|d|d|r| ||||| |c|d|d|d|r| |||||
-||||| |[|c|d|d|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|d|d|r| ||||| |c|d|d|r| |||||
-||||| |[|c|d|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|a|r|_|c|.|h|t|m|)| ||||| |c|d|r| ||||| |c|d|r| |||||
-||||| |[|c|e|i|l|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|l|o|o|r|c|.|h|t|m|)| ||||| |c|e|i|l|i|n|g| ||||| |c|e|i|l|i|n|g| |||||
-||||| |[|c|e|l|l|-|e|r|r|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|c|e|l|l|_|e|.|h|t|m|)| ||||| |c|e|l|l|-|e|r|r|o|r| ||||| | |||||
-||||| |[|c|e|l|l|-|e|r|r|o|r|-|n|a|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|e|l|l|_|e|.|h|t|m|)| ||||| |c|e|l|l|-|e|r|r|o|r|-|n|a|m|e| ||||| | |||||
-||||| |[|c|e|r|r|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|e|r|r|o|r|.|h|t|m|)| ||||| |c|e|r|r|o|r| ||||| |c|e|r|r|o|r| |||||
-||||| |[|c|h|a|n|g|e|-|c|l|a|s|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|g|_|c|l|.|h|t|m|)| ||||| |c|h|a|n|g|e|-|c|l|a|s|s| ||||| | |||||
-||||| |[|c|h|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|a|r|_|.|h|t|m|)| ||||| |c|h|a|r| ||||| |c|h|a|r| |||||
-||||| | ||||| | ||||| |c|h|a|r|-|b|i|t| |||||
-||||| | ||||| | ||||| |c|h|a|r|-|b|i|t|s| |||||
-||||| | ||||| | ||||| |c|h|a|r|-|b|i|t|s|-|l|i|m|i|t| |||||
-||||| |[|c|h|a|r|-|c|o|d|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|a|r|_|c|.|h|t|m|)| ||||| |c|h|a|r|-|c|o|d|e| ||||| |c|h|a|r|-|c|o|d|e| |||||
-||||| |[|c|h|a|r|-|c|o|d|e|-|l|i|m|i|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|c|h|a|r|_|c|.|h|t|m|)| ||||| |c|h|a|r|-|c|o|d|e|-|l|i|m|i|t| ||||| |c|h|a|r|-|c|o|d|e|-|l|i|m|i|t| |||||
-||||| | ||||| | ||||| |c|h|a|r|-|c|o|n|t|r|o|l|-|b|i|t| |||||
-||||| |[|c|h|a|r|-|d|o|w|n|c|a|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|a|r|_|u|.|h|t|m|)| ||||| |c|h|a|r|-|d|o|w|n|c|a|s|e| ||||| |c|h|a|r|-|d|o|w|n|c|a|s|e| |||||
-||||| |[|c|h|a|r|-|e|q|u|a|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|a|r|e|q|.|h|t|m|)| ||||| |c|h|a|r|-|e|q|u|a|l| ||||| |c|h|a|r|-|e|q|u|a|l| |||||
-||||| | ||||| | ||||| |c|h|a|r|-|f|o|n|t| |||||
-||||| | ||||| | ||||| |c|h|a|r|-|f|o|n|t|-|l|i|m|i|t| |||||
-||||| |[|c|h|a|r|-|g|r|e|a|t|e|r|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|a|r|e|q|.|h|t|m|)| ||||| |c|h|a|r|-|g|r|e|a|t|e|r|p| ||||| |c|h|a|r|-|g|r|e|a|t|e|r|p| |||||
-||||| | ||||| | ||||| |c|h|a|r|-|h|y|p|e|r|-|b|i|t| |||||
-||||| |[|c|h|a|r|-|i|n|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|a|r|_|i|.|h|t|m|)| ||||| |c|h|a|r|-|i|n|t| ||||| |c|h|a|r|-|i|n|t| |||||
-||||| |[|c|h|a|r|-|l|e|s|s|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|a|r|e|q|.|h|t|m|)| ||||| |c|h|a|r|-|l|e|s|s|p| ||||| |c|h|a|r|-|l|e|s|s|p| |||||
-||||| | ||||| | ||||| |c|h|a|r|-|m|e|t|a|-|b|i|t| |||||
-||||| |[|c|h|a|r|-|n|a|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|a|r|_|n|.|h|t|m|)| ||||| |c|h|a|r|-|n|a|m|e| ||||| |c|h|a|r|-|n|a|m|e| |||||
-||||| |[|c|h|a|r|-|n|o|t|-|e|q|u|a|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|a|r|e|q|.|h|t|m|)| ||||| |c|h|a|r|-|n|o|t|-|e|q|u|a|l| ||||| |c|h|a|r|-|n|o|t|-|e|q|u|a|l| |||||
-||||| |[|c|h|a|r|-|n|o|t|-|g|r|e|a|t|e|r|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|a|r|e|q|.|h|t|m|)| ||||| |c|h|a|r|-|n|o|t|-|g|r|e|a|t|e|r|p| ||||| |c|h|a|r|-|n|o|t|-|g|r|e|a|t|e|r|p| |||||
-||||| |[|c|h|a|r|-|n|o|t|-|l|e|s|s|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|a|r|e|q|.|h|t|m|)| ||||| |c|h|a|r|-|n|o|t|-|l|e|s|s|p| ||||| |c|h|a|r|-|n|o|t|-|l|e|s|s|p| |||||
-||||| | ||||| | ||||| |c|h|a|r|-|s|u|p|e|r|-|b|i|t| |||||
-||||| |[|c|h|a|r|-|u|p|c|a|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|a|r|_|u|.|h|t|m|)| ||||| |c|h|a|r|-|u|p|c|a|s|e| ||||| |c|h|a|r|-|u|p|c|a|s|e| |||||
-||||| |[|c|h|a|r|/|=|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|a|r|e|q|.|h|t|m|)| ||||| |c|h|a|r|/|=| ||||| |c|h|a|r|/|=| |||||
-||||| |[|c|h|a|r|<|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|a|r|e|q|.|h|t|m|)| ||||| |c|h|a|r|<| ||||| |c|h|a|r|<| |||||
-||||| |[|c|h|a|r|<|=|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|a|r|e|q|.|h|t|m|)| ||||| |c|h|a|r|<|=| ||||| |c|h|a|r|<|=| |||||
-||||| |[|c|h|a|r|=|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|a|r|e|q|.|h|t|m|)| ||||| |c|h|a|r|=| ||||| |c|h|a|r|=| |||||
-||||| |[|c|h|a|r|>|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|a|r|e|q|.|h|t|m|)| ||||| |c|h|a|r|>| ||||| |c|h|a|r|>| |||||
-||||| |[|c|h|a|r|>|=|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|a|r|e|q|.|h|t|m|)| ||||| |c|h|a|r|>|=| ||||| |c|h|a|r|>|=| |||||
-||||| |[|c|h|a|r|a|c|t|e|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|c|h|.|h|t|m|)| ||||| |c|h|a|r|a|c|t|e|r| ||||| |c|h|a|r|a|c|t|e|r| |||||
-||||| |[|c|h|a|r|a|c|t|e|r|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|p|.|h|t|m|)| ||||| |c|h|a|r|a|c|t|e|r|p| ||||| |c|h|a|r|a|c|t|e|r|p| |||||
-||||| |[|c|h|e|c|k|-|t|y|p|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|c|h|e|c|k|_|.|h|t|m|)| ||||| |c|h|e|c|k|-|t|y|p|e| ||||| |c|h|e|c|k|-|t|y|p|e| |||||
-||||| |[|c|i|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|i|s|.|h|t|m|)| ||||| |c|i|s| ||||| |c|i|s| |||||
-||||| |[|c|l|a|s|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|c|l|a|s|s|.|h|t|m|)| ||||| |c|l|a|s|s| ||||| | |||||
-||||| |[|c|l|a|s|s|-|n|a|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|l|a|s|s|_|.|h|t|m|)| ||||| |c|l|a|s|s|-|n|a|m|e| ||||| | |||||
-||||| |[|c|l|a|s|s|-|o|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|l|a|s|_|1|.|h|t|m|)| ||||| |c|l|a|s|s|-|o|f| ||||| | |||||
-||||| |[|c|l|e|a|r|-|i|n|p|u|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|l|e|a|r|_|.|h|t|m|)| ||||| |c|l|e|a|r|-|i|n|p|u|t| ||||| |c|l|e|a|r|-|i|n|p|u|t| |||||
-||||| |[|c|l|e|a|r|-|o|u|t|p|u|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|n|i|s|h|.|h|t|m|)| ||||| |c|l|e|a|r|-|o|u|t|p|u|t| ||||| |c|l|e|a|r|-|o|u|t|p|u|t| |||||
-||||| |[|c|l|o|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|l|o|s|e|.|h|t|m|)| ||||| |c|l|o|s|e| ||||| |c|l|o|s|e| |||||
-||||| |[|c|l|r|h|a|s|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|l|r|h|a|s|.|h|t|m|)| ||||| |c|l|r|h|a|s|h| ||||| |c|l|r|h|a|s|h| |||||
-||||| |[|c|o|d|e|-|c|h|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|o|d|e|_|c|.|h|t|m|)| ||||| |c|o|d|e|-|c|h|a|r| ||||| |c|o|d|e|-|c|h|a|r| |||||
-||||| |[|c|o|e|r|c|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|o|e|r|c|e|.|h|t|m|)| ||||| |c|o|e|r|c|e| ||||| |c|o|e|r|c|e| |||||
-||||| | ||||| | ||||| |c|o|m|m|o|n|p| |||||
-||||| |[|c|o|m|p|i|l|a|t|i|o|n|-|s|p|e|e|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|d|_|o|p|t|i|m|i|.|h|t|m|)| ||||| |c|o|m|p|i|l|a|t|i|o|n|-|s|p|e|e|d| ||||| |c|o|m|p|i|l|a|t|i|o|n|-|s|p|e|e|d| |||||
-||||| |[|c|o|m|p|i|l|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|m|p|.|h|t|m|)| ||||| |c|o|m|p|i|l|e| ||||| |c|o|m|p|i|l|e| |||||
-||||| |[|c|o|m|p|i|l|e|-|f|i|l|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|m|p|_|f|i|.|h|t|m|)| ||||| |c|o|m|p|i|l|e|-|f|i|l|e| ||||| |c|o|m|p|i|l|e|-|f|i|l|e| |||||
-||||| |[|c|o|m|p|i|l|e|-|f|i|l|e|-|p|a|t|h|n|a|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|m|p|_|_|1|.|h|t|m|)| ||||| |c|o|m|p|i|l|e|-|f|i|l|e|-|p|a|t|h|n|a|m|e| ||||| | |||||
-||||| |[|c|o|m|p|i|l|e|d|-|f|u|n|c|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|c|m|p|d|_|f|.|h|t|m|)| ||||| |c|o|m|p|i|l|e|d|-|f|u|n|c|t|i|o|n| ||||| |c|o|m|p|i|l|e|d|-|f|u|n|c|t|i|o|n| |||||
-||||| |[|c|o|m|p|i|l|e|d|-|f|u|n|c|t|i|o|n|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|m|p|d|_|f|.|h|t|m|)| ||||| |c|o|m|p|i|l|e|d|-|f|u|n|c|t|i|o|n|-|p| ||||| |c|o|m|p|i|l|e|d|-|f|u|n|c|t|i|o|n|-|p| |||||
-||||| | ||||| | ||||| |c|o|m|p|i|l|e|r|-|l|e|t| |||||
-||||| |[|c|o|m|p|i|l|e|r|-|m|a|c|r|o|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|o|c|u|m|e|.|h|t|m|)| ||||| |c|o|m|p|i|l|e|r|-|m|a|c|r|o| ||||| | |||||
-||||| |[|c|o|m|p|i|l|e|r|-|m|a|c|r|o|-|f|u|n|c|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|m|p|_|m|a|.|h|t|m|)| ||||| |c|o|m|p|i|l|e|r|-|m|a|c|r|o|-|f|u|n|c|t|i|o|n| ||||| | |||||
-||||| |[|c|o|m|p|l|e|m|e|n|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|o|m|p|l|e|.|h|t|m|)| ||||| |c|o|m|p|l|e|m|e|n|t| ||||| | |||||
-||||| |[|c|o|m|p|l|e|x|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|c|o|m|p|l|e|.|h|t|m|)| ||||| |c|o|m|p|l|e|x| ||||| |c|o|m|p|l|e|x| |||||
-||||| |[|c|o|m|p|l|e|x|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|o|m|p|_|3|.|h|t|m|)| ||||| |c|o|m|p|l|e|x|p| ||||| |c|o|m|p|l|e|x|p| |||||
-||||| |[|c|o|m|p|u|t|e|-|a|p|p|l|i|c|a|b|l|e|-|m|e|t|h|o|d|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|o|m|p|u|t|.|h|t|m|)| ||||| |c|o|m|p|u|t|e|-|a|p|p|l|i|c|a|b|l|e|-|m|e|t|h|o|d|s| ||||| | |||||
-||||| |[|c|o|m|p|u|t|e|-|r|e|s|t|a|r|t|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|o|m|p|_|1|.|h|t|m|)| ||||| |c|o|m|p|u|t|e|-|r|e|s|t|a|r|t|s| ||||| | |||||
-||||| |[|c|o|n|c|a|t|e|n|a|t|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|o|n|c|a|t|.|h|t|m|)| ||||| |c|o|n|c|a|t|e|n|a|t|e| ||||| |c|o|n|c|a|t|e|n|a|t|e| |||||
-||||| |[|c|o|n|c|a|t|e|n|a|t|e|d|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|c|o|n|c|a|t|.|h|t|m|)| ||||| |c|o|n|c|a|t|e|n|a|t|e|d|-|s|t|r|e|a|m| ||||| | |||||
-||||| |[|c|o|n|c|a|t|e|n|a|t|e|d|-|s|t|r|e|a|m|-|s|t|r|e|a|m|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|o|n|c|_|1|.|h|t|m|)| ||||| |c|o|n|c|a|t|e|n|a|t|e|d|-|s|t|r|e|a|m|-|s|t|r|e|a|m|s| ||||| | |||||
-||||| |[|c|o|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|c|o|n|d|.|h|t|m|)| ||||| |c|o|n|d| ||||| |c|o|n|d| |||||
-||||| |[|c|o|n|d|i|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|c|n|d|.|h|t|m|)| ||||| |c|o|n|d|i|t|i|o|n| ||||| | |||||
-||||| |[|c|o|n|j|u|g|a|t|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|o|n|j|u|g|.|h|t|m|)| ||||| |c|o|n|j|u|g|a|t|e| ||||| |c|o|n|j|u|g|a|t|e| |||||
-||||| |[|c|o|n|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|c|o|n|s|.|h|t|m|)| ||||| |c|o|n|s| ||||| |c|o|n|s| |||||
-||||| |[|c|o|n|s|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|o|n|s|p|.|h|t|m|)| ||||| |c|o|n|s|p| ||||| |c|o|n|s|p| |||||
-||||| |[|c|o|n|s|t|a|n|t|l|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|o|n|s|_|1|.|h|t|m|)| ||||| |c|o|n|s|t|a|n|t|l|y| ||||| | |||||
-||||| |[|c|o|n|s|t|a|n|t|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|o|n|s|t|a|.|h|t|m|)| ||||| |c|o|n|s|t|a|n|t|p| ||||| |c|o|n|s|t|a|n|t|p| |||||
-||||| |[|c|o|n|t|i|n|u|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|c|o|n|t|i|n|.|h|t|m|)| ||||| |c|o|n|t|i|n|u|e| ||||| | |||||
-||||| |[|c|o|n|t|r|o|l|-|e|r|r|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|c|o|n|t|r|o|.|h|t|m|)| ||||| |c|o|n|t|r|o|l|-|e|r|r|o|r| ||||| | |||||
-||||| |[|c|o|p|y|-|a|l|i|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|p|_|a|l|i|.|h|t|m|)| ||||| |c|o|p|y|-|a|l|i|s|t| ||||| |c|o|p|y|-|a|l|i|s|t| |||||
-||||| |[|c|o|p|y|-|l|i|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|p|_|l|i|s|.|h|t|m|)| ||||| |c|o|p|y|-|l|i|s|t| ||||| |c|o|p|y|-|l|i|s|t| |||||
-||||| |[|c|o|p|y|-|p|p|r|i|n|t|-|d|i|s|p|a|t|c|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|p|_|p|p|r|.|h|t|m|)| ||||| |c|o|p|y|-|p|p|r|i|n|t|-|d|i|s|p|a|t|c|h| ||||| | |||||
-||||| |[|c|o|p|y|-|r|e|a|d|t|a|b|l|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|p|_|r|d|t|.|h|t|m|)| ||||| |c|o|p|y|-|r|e|a|d|t|a|b|l|e| ||||| |c|o|p|y|-|r|e|a|d|t|a|b|l|e| |||||
-||||| |[|c|o|p|y|-|s|e|q|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|p|_|s|e|q|.|h|t|m|)| ||||| |c|o|p|y|-|s|e|q| ||||| |c|o|p|y|-|s|e|q| |||||
-||||| |[|c|o|p|y|-|s|t|r|u|c|t|u|r|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|p|_|s|t|u|.|h|t|m|)| ||||| |c|o|p|y|-|s|t|r|u|c|t|u|r|e| ||||| | |||||
-||||| |[|c|o|p|y|-|s|y|m|b|o|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|p|_|s|y|m|.|h|t|m|)| ||||| |c|o|p|y|-|s|y|m|b|o|l| ||||| |c|o|p|y|-|s|y|m|b|o|l| |||||
-||||| |[|c|o|p|y|-|t|r|e|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|p|_|t|r|e|.|h|t|m|)| ||||| |c|o|p|y|-|t|r|e|e| ||||| |c|o|p|y|-|t|r|e|e| |||||
-||||| |[|c|o|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|i|n|_|c|.|h|t|m|)| ||||| |c|o|s| ||||| |c|o|s| |||||
-||||| |[|c|o|s|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|i|n|h|_|.|h|t|m|)| ||||| |c|o|s|h| ||||| |c|o|s|h| |||||
-||||| |[|c|o|u|n|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|o|u|n|t|c|.|h|t|m|)| ||||| |c|o|u|n|t| ||||| |c|o|u|n|t| |||||
-||||| |[|c|o|u|n|t|-|i|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|o|u|n|t|c|.|h|t|m|)| ||||| |c|o|u|n|t|-|i|f| ||||| |c|o|u|n|t|-|i|f| |||||
-||||| |[|c|o|u|n|t|-|i|f|-|n|o|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|o|u|n|t|c|.|h|t|m|)| ||||| |c|o|u|n|t|-|i|f|-|n|o|t| ||||| |c|o|u|n|t|-|i|f|-|n|o|t| |||||
-||||| |[|c|t|y|p|e|c|a|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|t|p|c|a|s|e|.|h|t|m|)| ||||| |c|t|y|p|e|c|a|s|e| ||||| |c|t|y|p|e|c|a|s|e| |||||
-||||| |[|d|e|b|u|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|d|_|o|p|t|i|m|i|.|h|t|m|)| ||||| |d|e|b|u|g| ||||| |d|e|b|u|g| |||||
-||||| |[|d|e|c|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|i|n|c|f|_|.|h|t|m|)| ||||| |d|e|c|f| ||||| |d|e|c|f| |||||
-||||| |[|d|e|c|l|a|i|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|e|c|l|a|i|.|h|t|m|)| ||||| |d|e|c|l|a|i|m| ||||| | |||||
-||||| |[|d|e|c|l|a|r|a|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|d|_|d|e|c|l|a|r|.|h|t|m|)| ||||| |d|e|c|l|a|r|a|t|i|o|n| ||||| |d|e|c|l|a|r|a|t|i|o|n| |||||
-||||| |[|d|e|c|l|a|r|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|d|e|c|l|a|r|.|h|t|m|)| ||||| |d|e|c|l|a|r|e| ||||| |d|e|c|l|a|r|e| |||||
-||||| |[|d|e|c|o|d|e|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|e|c|_|f|l|.|h|t|m|)| ||||| |d|e|c|o|d|e|-|f|l|o|a|t| ||||| |d|e|c|o|d|e|-|f|l|o|a|t| |||||
-||||| |[|d|e|c|o|d|e|-|u|n|i|v|e|r|s|a|l|-|t|i|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|e|c|_|u|n|.|h|t|m|)| ||||| |d|e|c|o|d|e|-|u|n|i|v|e|r|s|a|l|-|t|i|m|e| ||||| |d|e|c|o|d|e|-|u|n|i|v|e|r|s|a|l|-|t|i|m|e| |||||
-||||| |[|d|e|f|c|l|a|s|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|e|f|c|l|a|.|h|t|m|)| ||||| |d|e|f|c|l|a|s|s| ||||| | |||||
-||||| |[|d|e|f|c|o|n|s|t|a|n|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|e|f|c|o|n|.|h|t|m|)| ||||| |d|e|f|c|o|n|s|t|a|n|t| ||||| |d|e|f|c|o|n|s|t|a|n|t| |||||
-||||| |[|d|e|f|g|e|n|e|r|i|c|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|e|f|g|e|n|.|h|t|m|)| ||||| |d|e|f|g|e|n|e|r|i|c| ||||| | |||||
-||||| |[|d|e|f|i|n|e|-|c|o|m|p|i|l|e|r|-|m|a|c|r|o|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|e|f|i|n|e|.|h|t|m|)| ||||| |d|e|f|i|n|e|-|c|o|m|p|i|l|e|r|-|m|a|c|r|o| ||||| | |||||
-||||| |[|d|e|f|i|n|e|-|c|o|n|d|i|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|e|f|i|_|5|.|h|t|m|)| ||||| |d|e|f|i|n|e|-|c|o|n|d|i|t|i|o|n| ||||| | |||||
-||||| |[|d|e|f|i|n|e|-|m|e|t|h|o|d|-|c|o|m|b|i|n|a|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|e|f|i|_|4|.|h|t|m|)| ||||| |d|e|f|i|n|e|-|m|e|t|h|o|d|-|c|o|m|b|i|n|a|t|i|o|n| ||||| | |||||
-||||| |[|d|e|f|i|n|e|-|m|o|d|i|f|y|-|m|a|c|r|o|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|e|f|i|_|2|.|h|t|m|)| ||||| |d|e|f|i|n|e|-|m|o|d|i|f|y|-|m|a|c|r|o| ||||| |d|e|f|i|n|e|-|m|o|d|i|f|y|-|m|a|c|r|o| |||||
-||||| |[|d|e|f|i|n|e|-|s|e|t|f|-|e|x|p|a|n|d|e|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|e|f|i|_|3|.|h|t|m|)| ||||| |d|e|f|i|n|e|-|s|e|t|f|-|e|x|p|a|n|d|e|r| ||||| | |||||
-||||| | ||||| | ||||| |d|e|f|i|n|e|-|s|e|t|f|-|m|e|t|h|o|d| |||||
-||||| |[|d|e|f|i|n|e|-|s|y|m|b|o|l|-|m|a|c|r|o|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|e|f|i|_|1|.|h|t|m|)| ||||| |d|e|f|i|n|e|-|s|y|m|b|o|l|-|m|a|c|r|o| ||||| | |||||
-||||| |[|d|e|f|m|a|c|r|o|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|e|f|m|a|c|.|h|t|m|)| ||||| |d|e|f|m|a|c|r|o| ||||| |d|e|f|m|a|c|r|o| |||||
-||||| |[|d|e|f|m|e|t|h|o|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|e|f|m|e|t|.|h|t|m|)| ||||| |d|e|f|m|e|t|h|o|d| ||||| | |||||
-||||| |[|d|e|f|p|a|c|k|a|g|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|e|f|p|k|g|.|h|t|m|)| ||||| |d|e|f|p|a|c|k|a|g|e| ||||| | |||||
-||||| |[|d|e|f|p|a|r|a|m|e|t|e|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|e|f|p|a|r|.|h|t|m|)| ||||| |d|e|f|p|a|r|a|m|e|t|e|r| ||||| |d|e|f|p|a|r|a|m|e|t|e|r| |||||
-||||| |[|d|e|f|s|e|t|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|e|f|s|e|t|.|h|t|m|)| ||||| |d|e|f|s|e|t|f| ||||| |d|e|f|s|e|t|f| |||||
-||||| |[|d|e|f|s|t|r|u|c|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|e|f|s|t|r|.|h|t|m|)| ||||| |d|e|f|s|t|r|u|c|t| ||||| |d|e|f|s|t|r|u|c|t| |||||
-||||| |[|d|e|f|t|y|p|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|e|f|t|p|.|h|t|m|)| ||||| |d|e|f|t|y|p|e| ||||| |d|e|f|t|y|p|e| |||||
-||||| |[|d|e|f|u|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|e|f|u|n|.|h|t|m|)| ||||| |d|e|f|u|n| ||||| |d|e|f|u|n| |||||
-||||| |[|d|e|f|v|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|e|f|p|a|r|.|h|t|m|)| ||||| |d|e|f|v|a|r| ||||| |d|e|f|v|a|r| |||||
-||||| |[|d|e|l|e|t|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|m|_|r|m|.|h|t|m|)| ||||| |d|e|l|e|t|e| ||||| |d|e|l|e|t|e| |||||
-||||| |[|d|e|l|e|t|e|-|d|u|p|l|i|c|a|t|e|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|m|_|d|u|p|.|h|t|m|)| ||||| |d|e|l|e|t|e|-|d|u|p|l|i|c|a|t|e|s| ||||| |d|e|l|e|t|e|-|d|u|p|l|i|c|a|t|e|s| |||||
-||||| |[|d|e|l|e|t|e|-|f|i|l|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|e|l|_|f|i|.|h|t|m|)| ||||| |d|e|l|e|t|e|-|f|i|l|e| ||||| |d|e|l|e|t|e|-|f|i|l|e| |||||
-||||| |[|d|e|l|e|t|e|-|i|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|m|_|r|m|.|h|t|m|)| ||||| |d|e|l|e|t|e|-|i|f| ||||| |d|e|l|e|t|e|-|i|f| |||||
-||||| |[|d|e|l|e|t|e|-|i|f|-|n|o|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|m|_|r|m|.|h|t|m|)| ||||| |d|e|l|e|t|e|-|i|f|-|n|o|t| ||||| |d|e|l|e|t|e|-|i|f|-|n|o|t| |||||
-||||| |[|d|e|l|e|t|e|-|p|a|c|k|a|g|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|e|l|_|p|k|.|h|t|m|)| ||||| |d|e|l|e|t|e|-|p|a|c|k|a|g|e| ||||| | |||||
-||||| |[|d|e|n|o|m|i|n|a|t|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|n|u|m|e|r|a|.|h|t|m|)| ||||| |d|e|n|o|m|i|n|a|t|o|r| ||||| |d|e|n|o|m|i|n|a|t|o|r| |||||
-||||| |[|d|e|p|o|s|i|t|-|f|i|e|l|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|e|p|o|s|i|.|h|t|m|)| ||||| |d|e|p|o|s|i|t|-|f|i|e|l|d| ||||| |d|e|p|o|s|i|t|-|f|i|e|l|d| |||||
-||||| |[|d|e|s|c|r|i|b|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|e|s|c|r|i|.|h|t|m|)| ||||| |d|e|s|c|r|i|b|e| ||||| |d|e|s|c|r|i|b|e| |||||
-||||| |[|d|e|s|c|r|i|b|e|-|o|b|j|e|c|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|e|s|c|_|1|.|h|t|m|)| ||||| |d|e|s|c|r|i|b|e|-|o|b|j|e|c|t| ||||| | |||||
-||||| |[|d|e|s|t|r|u|c|t|u|r|i|n|g|-|b|i|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|e|s|t|r|u|.|h|t|m|)| ||||| |d|e|s|t|r|u|c|t|u|r|i|n|g|-|b|i|n|d| ||||| | |||||
-||||| |[|d|i|g|i|t|-|c|h|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|i|g|i|t|_|.|h|t|m|)| ||||| |d|i|g|i|t|-|c|h|a|r| ||||| |d|i|g|i|t|-|c|h|a|r| |||||
-||||| |[|d|i|g|i|t|-|c|h|a|r|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|i|g|i|_|1|.|h|t|m|)| ||||| |d|i|g|i|t|-|c|h|a|r|-|p| ||||| |d|i|g|i|t|-|c|h|a|r|-|p| |||||
-||||| |[|d|i|r|e|c|t|o|r|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|i|r|.|h|t|m|)| ||||| |d|i|r|e|c|t|o|r|y| ||||| |d|i|r|e|c|t|o|r|y| |||||
-||||| |[|d|i|r|e|c|t|o|r|y|-|n|a|m|e|s|t|r|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|n|a|m|e|s|t|.|h|t|m|)| ||||| |d|i|r|e|c|t|o|r|y|-|n|a|m|e|s|t|r|i|n|g| ||||| |d|i|r|e|c|t|o|r|y|-|n|a|m|e|s|t|r|i|n|g| |||||
-||||| |[|d|i|s|a|s|s|e|m|b|l|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|i|s|a|s|s|.|h|t|m|)| ||||| |d|i|s|a|s|s|e|m|b|l|e| ||||| |d|i|s|a|s|s|e|m|b|l|e| |||||
-||||| |[|d|i|v|i|s|i|o|n|-|b|y|-|z|e|r|o|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|d|i|v|i|s|i|.|h|t|m|)| ||||| |d|i|v|i|s|i|o|n|-|b|y|-|z|e|r|o| ||||| | |||||
-||||| |[|d|o|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|o|_|d|o|.|h|t|m|)| ||||| |d|o| ||||| |d|o| |||||
-||||| |[|d|o|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|o|_|d|o|.|h|t|m|)| ||||| |d|o|*| ||||| |d|o|*| |||||
-||||| |[|d|o|-|a|l|l|-|s|y|m|b|o|l|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|o|_|s|y|m|.|h|t|m|)| ||||| |d|o|-|a|l|l|-|s|y|m|b|o|l|s| ||||| |d|o|-|a|l|l|-|s|y|m|b|o|l|s| |||||
-||||| |[|d|o|-|e|x|t|e|r|n|a|l|-|s|y|m|b|o|l|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|o|_|s|y|m|.|h|t|m|)| ||||| |d|o|-|e|x|t|e|r|n|a|l|-|s|y|m|b|o|l|s| ||||| |d|o|-|e|x|t|e|r|n|a|l|-|s|y|m|b|o|l|s| |||||
-||||| |[|d|o|-|s|y|m|b|o|l|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|o|_|s|y|m|.|h|t|m|)| ||||| |d|o|-|s|y|m|b|o|l|s| ||||| |d|o|-|s|y|m|b|o|l|s| |||||
-||||| |[|d|o|c|u|m|e|n|t|a|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|o|c|u|m|e|.|h|t|m|)| ||||| |d|o|c|u|m|e|n|t|a|t|i|o|n| ||||| |d|o|c|u|m|e|n|t|a|t|i|o|n| |||||
-||||| |[|d|o|l|i|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|o|l|i|s|t|.|h|t|m|)| ||||| |d|o|l|i|s|t| ||||| |d|o|l|i|s|t| |||||
-||||| |[|d|o|t|i|m|e|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|d|o|t|i|m|e|.|h|t|m|)| ||||| |d|o|t|i|m|e|s| ||||| |d|o|t|i|m|e|s| |||||
-||||| |[|d|o|u|b|l|e|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|h|o|r|t|_|.|h|t|m|)| ||||| |d|o|u|b|l|e|-|f|l|o|a|t| ||||| |d|o|u|b|l|e|-|f|l|o|a|t| |||||
-||||| |[|d|o|u|b|l|e|-|f|l|o|a|t|-|e|p|s|i|l|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|s|h|o|r|t|_|.|h|t|m|)| ||||| |d|o|u|b|l|e|-|f|l|o|a|t|-|e|p|s|i|l|o|n| ||||| |d|o|u|b|l|e|-|f|l|o|a|t|-|e|p|s|i|l|o|n| |||||
-||||| |[|d|o|u|b|l|e|-|f|l|o|a|t|-|n|e|g|a|t|i|v|e|-|e|p|s|i|l|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|s|h|o|r|t|_|.|h|t|m|)| ||||| |d|o|u|b|l|e|-|f|l|o|a|t|-|n|e|g|a|t|i|v|e|-|e|p|s|i|l|o|n| ||||| |d|o|u|b|l|e|-|f|l|o|a|t|-|n|e|g|a|t|i|v|e|-|e|p|s|i|l|o|n| |||||
-||||| |[|d|p|b|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|p|b|.|h|t|m|)| ||||| |d|p|b| ||||| |d|p|b| |||||
-||||| |[|d|r|i|b|b|l|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|r|i|b|b|l|.|h|t|m|)| ||||| |d|r|i|b|b|l|e| ||||| |d|r|i|b|b|l|e| |||||
-||||| |[|d|y|n|a|m|i|c|-|e|x|t|e|n|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|d|_|d|y|n|a|m|i|.|h|t|m|)| ||||| |d|y|n|a|m|i|c|-|e|x|t|e|n|t| ||||| | |||||
-||||| |[|e|c|a|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|c|a|s|e|_|.|h|t|m|)| ||||| |e|c|a|s|e| ||||| |e|c|a|s|e| |||||
-||||| |[|e|c|h|o|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|e|c|h|o|_|s|.|h|t|m|)| ||||| |e|c|h|o|-|s|t|r|e|a|m| ||||| | |||||
-||||| |[|e|c|h|o|-|s|t|r|e|a|m|-|i|n|p|u|t|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|c|h|o|_|s|.|h|t|m|)| ||||| |e|c|h|o|-|s|t|r|e|a|m|-|i|n|p|u|t|-|s|t|r|e|a|m| ||||| | |||||
-||||| |[|e|c|h|o|-|s|t|r|e|a|m|-|o|u|t|p|u|t|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|c|h|o|_|s|.|h|t|m|)| ||||| |e|c|h|o|-|s|t|r|e|a|m|-|o|u|t|p|u|t|-|s|t|r|e|a|m| ||||| | |||||
-||||| |[|e|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|d|.|h|t|m|)| ||||| |e|d| ||||| |e|d| |||||
-||||| |[|e|i|g|h|t|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|r|s|t|c|.|h|t|m|)| ||||| |e|i|g|h|t|h| ||||| |e|i|g|h|t|h| |||||
-||||| |[|e|l|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|l|t|.|h|t|m|)| ||||| |e|l|t| ||||| |e|l|t| |||||
-||||| |[|e|n|c|o|d|e|-|u|n|i|v|e|r|s|a|l|-|t|i|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|n|c|o|d|e|.|h|t|m|)| ||||| |e|n|c|o|d|e|-|u|n|i|v|e|r|s|a|l|-|t|i|m|e| ||||| |e|n|c|o|d|e|-|u|n|i|v|e|r|s|a|l|-|t|i|m|e| |||||
-||||| |[|e|n|d|-|o|f|-|f|i|l|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|e|n|d|_|o|f|.|h|t|m|)| ||||| |e|n|d|-|o|f|-|f|i|l|e| ||||| | |||||
-||||| |[|e|n|d|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|n|d|p|.|h|t|m|)| ||||| |e|n|d|p| ||||| |e|n|d|p| |||||
-||||| |[|e|n|o|u|g|h|-|n|a|m|e|s|t|r|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|n|a|m|e|s|t|.|h|t|m|)| ||||| |e|n|o|u|g|h|-|n|a|m|e|s|t|r|i|n|g| ||||| |e|n|o|u|g|h|-|n|a|m|e|s|t|r|i|n|g| |||||
-||||| |[|e|n|s|u|r|e|-|d|i|r|e|c|t|o|r|i|e|s|-|e|x|i|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|n|s|u|_|1|.|h|t|m|)| ||||| |e|n|s|u|r|e|-|d|i|r|e|c|t|o|r|i|e|s|-|e|x|i|s|t| ||||| | |||||
-||||| |[|e|n|s|u|r|e|-|g|e|n|e|r|i|c|-|f|u|n|c|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|n|s|u|r|e|.|h|t|m|)| ||||| |e|n|s|u|r|e|-|g|e|n|e|r|i|c|-|f|u|n|c|t|i|o|n| ||||| | |||||
-||||| |[|e|q|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|q|.|h|t|m|)| ||||| |e|q| ||||| |e|q| |||||
-||||| |[|e|q|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|e|q|l|.|h|t|m|)| ||||| |e|q|l| ||||| |e|q|l| |||||
-||||| |[|e|q|u|a|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|q|u|a|l|.|h|t|m|)| ||||| |e|q|u|a|l| ||||| |e|q|u|a|l| |||||
-||||| |[|e|q|u|a|l|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|q|u|a|l|p|.|h|t|m|)| ||||| |e|q|u|a|l|p| ||||| |e|q|u|a|l|p| |||||
-||||| |[|e|r|r|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|e|r|r|o|r|.|h|t|m|)| ||||| |e|r|r|o|r| ||||| |e|r|r|o|r| |||||
-||||| |[|e|t|y|p|e|c|a|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|t|p|c|a|s|e|.|h|t|m|)| ||||| |e|t|y|p|e|c|a|s|e| ||||| |e|t|y|p|e|c|a|s|e| |||||
-||||| |[|e|v|a|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|v|a|l|.|h|t|m|)| ||||| |e|v|a|l| ||||| |e|v|a|l| |||||
-||||| |[|e|v|a|l|-|w|h|e|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|e|v|a|l|_|w|.|h|t|m|)| ||||| |e|v|a|l|-|w|h|e|n| ||||| |e|v|a|l|-|w|h|e|n| |||||
-||||| | ||||| | ||||| |e|v|a|l|h|o|o|k| |||||
-||||| |[|e|v|e|n|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|v|e|n|p|c|.|h|t|m|)| ||||| |e|v|e|n|p| ||||| |e|v|e|n|p| |||||
-||||| |[|e|v|e|r|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|v|e|r|y|c|.|h|t|m|)| ||||| |e|v|e|r|y| ||||| |e|v|e|r|y| |||||
-||||| |[|e|x|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|x|p|_|e|.|h|t|m|)| ||||| |e|x|p| ||||| |e|x|p| |||||
-||||| |[|e|x|p|o|r|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|x|p|o|r|t|.|h|t|m|)| ||||| |e|x|p|o|r|t| ||||| |e|x|p|o|r|t| |||||
-||||| |[|e|x|p|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|x|p|_|e|.|h|t|m|)| ||||| |e|x|p|t| ||||| |e|x|p|t| |||||
-||||| |[|e|x|t|e|n|d|e|d|-|c|h|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|e|x|t|e|n|d|.|h|t|m|)| ||||| |e|x|t|e|n|d|e|d|-|c|h|a|r| ||||| | |||||
-||||| |[|f|b|o|u|n|d|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|b|o|u|n|d|.|h|t|m|)| ||||| |f|b|o|u|n|d|p| ||||| |f|b|o|u|n|d|p| |||||
-||||| |[|f|c|e|i|l|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|l|o|o|r|c|.|h|t|m|)| ||||| |f|c|e|i|l|i|n|g| ||||| |f|c|e|i|l|i|n|g| |||||
-||||| |[|f|d|e|f|i|n|i|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|d|e|f|i|n|.|h|t|m|)| ||||| |f|d|e|f|i|n|i|t|i|o|n| ||||| | |||||
-||||| |[|f|f|l|o|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|l|o|o|r|c|.|h|t|m|)| ||||| |f|f|l|o|o|r| ||||| |f|f|l|o|o|r| |||||
-||||| |[|f|i|f|t|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|r|s|t|c|.|h|t|m|)| ||||| |f|i|f|t|h| ||||| |f|i|f|t|h| |||||
-||||| |[|f|i|l|e|-|a|u|t|h|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|l|e|_|a|.|h|t|m|)| ||||| |f|i|l|e|-|a|u|t|h|o|r| ||||| |f|i|l|e|-|a|u|t|h|o|r| |||||
-||||| |[|f|i|l|e|-|e|r|r|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|f|i|l|e|_|e|.|h|t|m|)| ||||| |f|i|l|e|-|e|r|r|o|r| ||||| | |||||
-||||| |[|f|i|l|e|-|e|r|r|o|r|-|p|a|t|h|n|a|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|l|e|_|e|.|h|t|m|)| ||||| |f|i|l|e|-|e|r|r|o|r|-|p|a|t|h|n|a|m|e| ||||| | |||||
-||||| |[|f|i|l|e|-|l|e|n|g|t|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|l|e|_|l|.|h|t|m|)| ||||| |f|i|l|e|-|l|e|n|g|t|h| ||||| |f|i|l|e|-|l|e|n|g|t|h| |||||
-||||| |[|f|i|l|e|-|n|a|m|e|s|t|r|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|n|a|m|e|s|t|.|h|t|m|)| ||||| |f|i|l|e|-|n|a|m|e|s|t|r|i|n|g| ||||| |f|i|l|e|-|n|a|m|e|s|t|r|i|n|g| |||||
-||||| |[|f|i|l|e|-|p|o|s|i|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|l|e|_|p|.|h|t|m|)| ||||| |f|i|l|e|-|p|o|s|i|t|i|o|n| ||||| |f|i|l|e|-|p|o|s|i|t|i|o|n| |||||
-||||| |[|f|i|l|e|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|f|i|l|e|_|s|.|h|t|m|)| ||||| |f|i|l|e|-|s|t|r|e|a|m| ||||| | |||||
-||||| |[|f|i|l|e|-|s|t|r|i|n|g|-|l|e|n|g|t|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|l|e|_|s|.|h|t|m|)| ||||| |f|i|l|e|-|s|t|r|i|n|g|-|l|e|n|g|t|h| ||||| | |||||
-||||| |[|f|i|l|e|-|w|r|i|t|e|-|d|a|t|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|l|e|_|w|.|h|t|m|)| ||||| |f|i|l|e|-|w|r|i|t|e|-|d|a|t|e| ||||| |f|i|l|e|-|w|r|i|t|e|-|d|a|t|e| |||||
-||||| |[|f|i|l|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|l|l|.|h|t|m|)| ||||| |f|i|l|l| ||||| |f|i|l|l| |||||
-||||| |[|f|i|l|l|-|p|o|i|n|t|e|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|l|l|_|p|.|h|t|m|)| ||||| |f|i|l|l|-|p|o|i|n|t|e|r| ||||| |f|i|l|l|-|p|o|i|n|t|e|r| |||||
-||||| |[|f|i|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|n|d|_|.|h|t|m|)| ||||| |f|i|n|d| ||||| |f|i|n|d| |||||
-||||| |[|f|i|n|d|-|a|l|l|-|s|y|m|b|o|l|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|n|d|_|a|.|h|t|m|)| ||||| |f|i|n|d|-|a|l|l|-|s|y|m|b|o|l|s| ||||| |f|i|n|d|-|a|l|l|-|s|y|m|b|o|l|s| |||||
-||||| |[|f|i|n|d|-|c|l|a|s|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|n|d|_|c|.|h|t|m|)| ||||| |f|i|n|d|-|c|l|a|s|s| ||||| | |||||
-||||| |[|f|i|n|d|-|i|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|n|d|_|.|h|t|m|)| ||||| |f|i|n|d|-|i|f| ||||| |f|i|n|d|-|i|f| |||||
-||||| |[|f|i|n|d|-|i|f|-|n|o|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|n|d|_|.|h|t|m|)| ||||| |f|i|n|d|-|i|f|-|n|o|t| ||||| |f|i|n|d|-|i|f|-|n|o|t| |||||
-||||| |[|f|i|n|d|-|m|e|t|h|o|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|n|d|_|m|.|h|t|m|)| ||||| |f|i|n|d|-|m|e|t|h|o|d| ||||| | |||||
-||||| |[|f|i|n|d|-|p|a|c|k|a|g|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|n|d|_|p|.|h|t|m|)| ||||| |f|i|n|d|-|p|a|c|k|a|g|e| ||||| |f|i|n|d|-|p|a|c|k|a|g|e| |||||
-||||| |[|f|i|n|d|-|r|e|s|t|a|r|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|n|d|_|r|.|h|t|m|)| ||||| |f|i|n|d|-|r|e|s|t|a|r|t| ||||| | |||||
-||||| |[|f|i|n|d|-|s|y|m|b|o|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|n|d|_|s|.|h|t|m|)| ||||| |f|i|n|d|-|s|y|m|b|o|l| ||||| |f|i|n|d|-|s|y|m|b|o|l| |||||
-||||| |[|f|i|n|i|s|h|-|o|u|t|p|u|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|n|i|s|h|.|h|t|m|)| ||||| |f|i|n|i|s|h|-|o|u|t|p|u|t| ||||| |f|i|n|i|s|h|-|o|u|t|p|u|t| |||||
-||||| |[|f|i|r|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|r|s|t|c|.|h|t|m|)| ||||| |f|i|r|s|t| ||||| |f|i|r|s|t| |||||
-||||| |[|f|i|x|n|u|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|f|i|x|n|u|m|.|h|t|m|)| ||||| |f|i|x|n|u|m| ||||| |f|i|x|n|u|m| |||||
-||||| |[|f|l|e|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|f|l|e|t|_|.|h|t|m|)| ||||| |f|l|e|t| ||||| |f|l|e|t| |||||
-||||| |[|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|f|l|o|a|t|.|h|t|m|)| ||||| |f|l|o|a|t| ||||| |f|l|o|a|t| |||||
-||||| |[|f|l|o|a|t|-|d|i|g|i|t|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|e|c|_|f|l|.|h|t|m|)| ||||| |f|l|o|a|t|-|d|i|g|i|t|s| ||||| |f|l|o|a|t|-|d|i|g|i|t|s| |||||
-||||| |[|f|l|o|a|t|-|p|r|e|c|i|s|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|e|c|_|f|l|.|h|t|m|)| ||||| |f|l|o|a|t|-|p|r|e|c|i|s|i|o|n| ||||| |f|l|o|a|t|-|p|r|e|c|i|s|i|o|n| |||||
-||||| |[|f|l|o|a|t|-|r|a|d|i|x|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|e|c|_|f|l|.|h|t|m|)| ||||| |f|l|o|a|t|-|r|a|d|i|x| ||||| |f|l|o|a|t|-|r|a|d|i|x| |||||
-||||| |[|f|l|o|a|t|-|s|i|g|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|e|c|_|f|l|.|h|t|m|)| ||||| |f|l|o|a|t|-|s|i|g|n| ||||| |f|l|o|a|t|-|s|i|g|n| |||||
-||||| |[|f|l|o|a|t|i|n|g|-|p|o|i|n|t|-|i|n|e|x|a|c|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|f|l|o|a|_|1|.|h|t|m|)| ||||| |f|l|o|a|t|i|n|g|-|p|o|i|n|t|-|i|n|e|x|a|c|t| ||||| | |||||
-||||| |[|f|l|o|a|t|i|n|g|-|p|o|i|n|t|-|i|n|v|a|l|i|d|-|o|p|e|r|a|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|f|l|o|a|t|i|.|h|t|m|)| ||||| |f|l|o|a|t|i|n|g|-|p|o|i|n|t|-|i|n|v|a|l|i|d|-|o|p|e|r|a|t|i|o|n| ||||| | |||||
-||||| |[|f|l|o|a|t|i|n|g|-|p|o|i|n|t|-|o|v|e|r|f|l|o|w|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|f|l|o|a|_|2|.|h|t|m|)| ||||| |f|l|o|a|t|i|n|g|-|p|o|i|n|t|-|o|v|e|r|f|l|o|w| ||||| | |||||
-||||| |[|f|l|o|a|t|i|n|g|-|p|o|i|n|t|-|u|n|d|e|r|f|l|o|w|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|f|l|o|a|_|3|.|h|t|m|)| ||||| |f|l|o|a|t|i|n|g|-|p|o|i|n|t|-|u|n|d|e|r|f|l|o|w| ||||| | |||||
-||||| |[|f|l|o|a|t|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|l|o|a|t|p|.|h|t|m|)| ||||| |f|l|o|a|t|p| ||||| |f|l|o|a|t|p| |||||
-||||| |[|f|l|o|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|l|o|o|r|c|.|h|t|m|)| ||||| |f|l|o|o|r| ||||| |f|l|o|o|r| |||||
-||||| |[|f|m|a|k|u|n|b|o|u|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|m|a|k|u|n|.|h|t|m|)| ||||| |f|m|a|k|u|n|b|o|u|n|d| ||||| |f|m|a|k|u|n|b|o|u|n|d| |||||
-||||| |[|f|o|r|c|e|-|o|u|t|p|u|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|n|i|s|h|.|h|t|m|)| ||||| |f|o|r|c|e|-|o|u|t|p|u|t| ||||| |f|o|r|c|e|-|o|u|t|p|u|t| |||||
-||||| |[|f|o|r|m|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|o|r|m|a|t|.|h|t|m|)| ||||| |f|o|r|m|a|t| ||||| |f|o|r|m|a|t| |||||
-||||| |[|f|o|r|m|a|t|t|e|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|f|o|r|m|a|t|.|h|t|m|)| ||||| |f|o|r|m|a|t|t|e|r| ||||| | |||||
-||||| |[|f|o|u|r|t|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|r|s|t|c|.|h|t|m|)| ||||| |f|o|u|r|t|h| ||||| |f|o|u|r|t|h| |||||
-||||| |[|f|r|e|s|h|-|l|i|n|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|t|e|r|p|r|i|.|h|t|m|)| ||||| |f|r|e|s|h|-|l|i|n|e| ||||| |f|r|e|s|h|-|l|i|n|e| |||||
-||||| |[|f|r|o|u|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|l|o|o|r|c|.|h|t|m|)| ||||| |f|r|o|u|n|d| ||||| |f|r|o|u|n|d| |||||
-||||| |[|f|t|r|u|n|c|a|t|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|l|o|o|r|c|.|h|t|m|)| ||||| |f|t|r|u|n|c|a|t|e| ||||| |f|t|r|u|n|c|a|t|e| |||||
-||||| |[|f|t|y|p|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|d|_|f|t|y|p|e|.|h|t|m|)| ||||| |f|t|y|p|e| ||||| |f|t|y|p|e| |||||
-||||| |[|f|u|n|c|a|l|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|u|n|c|a|l|.|h|t|m|)| ||||| |f|u|n|c|a|l|l| ||||| |f|u|n|c|a|l|l| |||||
-||||| |[|f|u|n|c|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|f|n|.|h|t|m|)| ||||| |f|u|n|c|t|i|o|n| ||||| |f|u|n|c|t|i|o|n| |||||
-||||| |[|f|u|n|c|t|i|o|n|-|k|e|y|w|o|r|d|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|n|_|k|w|d|.|h|t|m|)| ||||| |f|u|n|c|t|i|o|n|-|k|e|y|w|o|r|d|s| ||||| | |||||
-||||| |[|f|u|n|c|t|i|o|n|-|l|a|m|b|d|a|-|e|x|p|r|e|s|s|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|n|_|l|a|m|.|h|t|m|)| ||||| |f|u|n|c|t|i|o|n|-|l|a|m|b|d|a|-|e|x|p|r|e|s|s|i|o|n| ||||| | |||||
-||||| |[|f|u|n|c|t|i|o|n|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|n|p|.|h|t|m|)| ||||| |f|u|n|c|t|i|o|n|p| ||||| |f|u|n|c|t|i|o|n|p| |||||
-||||| |[|g|c|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|g|c|d|.|h|t|m|)| ||||| |g|c|d| ||||| |g|c|d| |||||
-||||| |[|g|e|n|e|r|i|c|-|f|u|n|c|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|g|e|n|e|r|i|.|h|t|m|)| ||||| |g|e|n|e|r|i|c|-|f|u|n|c|t|i|o|n| ||||| | |||||
-||||| |[|g|e|n|s|y|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|g|e|n|s|y|m|.|h|t|m|)| ||||| |g|e|n|s|y|m| ||||| |g|e|n|s|y|m| |||||
-||||| |[|g|e|n|t|e|m|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|g|e|n|t|e|m|.|h|t|m|)| ||||| |g|e|n|t|e|m|p| ||||| |g|e|n|t|e|m|p| |||||
-||||| |[|g|e|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|g|e|t|.|h|t|m|)| ||||| |g|e|t| ||||| |g|e|t| |||||
-||||| |[|g|e|t|-|d|e|c|o|d|e|d|-|t|i|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|g|e|t|_|u|n|.|h|t|m|)| ||||| |g|e|t|-|d|e|c|o|d|e|d|-|t|i|m|e| ||||| |g|e|t|-|d|e|c|o|d|e|d|-|t|i|m|e| |||||
-||||| |[|g|e|t|-|d|i|s|p|a|t|c|h|-|m|a|c|r|o|-|c|h|a|r|a|c|t|e|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|e|t|_|_|1|.|h|t|m|)| ||||| |g|e|t|-|d|i|s|p|a|t|c|h|-|m|a|c|r|o|-|c|h|a|r|a|c|t|e|r| ||||| |g|e|t|-|d|i|s|p|a|t|c|h|-|m|a|c|r|o|-|c|h|a|r|a|c|t|e|r| |||||
-||||| |[|g|e|t|-|i|n|t|e|r|n|a|l|-|r|e|a|l|-|t|i|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|g|e|t|_|i|n|.|h|t|m|)| ||||| |g|e|t|-|i|n|t|e|r|n|a|l|-|r|e|a|l|-|t|i|m|e| ||||| |g|e|t|-|i|n|t|e|r|n|a|l|-|r|e|a|l|-|t|i|m|e| |||||
-||||| |[|g|e|t|-|i|n|t|e|r|n|a|l|-|r|u|n|-|t|i|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|g|e|t|_|_|1|.|h|t|m|)| ||||| |g|e|t|-|i|n|t|e|r|n|a|l|-|r|u|n|-|t|i|m|e| ||||| |g|e|t|-|i|n|t|e|r|n|a|l|-|r|u|n|-|t|i|m|e| |||||
-||||| |[|g|e|t|-|m|a|c|r|o|-|c|h|a|r|a|c|t|e|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|e|t|_|m|a|.|h|t|m|)| ||||| |g|e|t|-|m|a|c|r|o|-|c|h|a|r|a|c|t|e|r| ||||| |g|e|t|-|m|a|c|r|o|-|c|h|a|r|a|c|t|e|r| |||||
-||||| |[|g|e|t|-|o|u|t|p|u|t|-|s|t|r|e|a|m|-|s|t|r|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|g|e|t|_|o|u|.|h|t|m|)| ||||| |g|e|t|-|o|u|t|p|u|t|-|s|t|r|e|a|m|-|s|t|r|i|n|g| ||||| |g|e|t|-|o|u|t|p|u|t|-|s|t|r|e|a|m|-|s|t|r|i|n|g| |||||
-||||| |[|g|e|t|-|p|r|o|p|e|r|t|i|e|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|g|e|t|_|p|r|.|h|t|m|)| ||||| |g|e|t|-|p|r|o|p|e|r|t|i|e|s| ||||| |g|e|t|-|p|r|o|p|e|r|t|i|e|s| |||||
-||||| |[|g|e|t|-|s|e|t|f|-|e|x|p|a|n|s|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|g|e|t|_|s|e|.|h|t|m|)| ||||| |g|e|t|-|s|e|t|f|-|e|x|p|a|n|s|i|o|n| ||||| | |||||
-||||| | ||||| | ||||| |g|e|t|-|s|e|t|f|-|m|e|t|h|o|d| |||||
-||||| | ||||| | ||||| |g|e|t|-|s|e|t|f|-|m|e|t|h|o|d|-|m|u|l|t|i|p|l|e|-|v|a|l|u|e| |||||
-||||| |[|g|e|t|-|u|n|i|v|e|r|s|a|l|-|t|i|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|g|e|t|_|u|n|.|h|t|m|)| ||||| |g|e|t|-|u|n|i|v|e|r|s|a|l|-|t|i|m|e| ||||| |g|e|t|-|u|n|i|v|e|r|s|a|l|-|t|i|m|e| |||||
-||||| |[|g|e|t|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|g|e|t|f|.|h|t|m|)| ||||| |g|e|t|f| ||||| |g|e|t|f| |||||
-||||| |[|g|e|t|h|a|s|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|g|e|t|h|a|s|.|h|t|m|)| ||||| |g|e|t|h|a|s|h| ||||| |g|e|t|h|a|s|h| |||||
-||||| |[|g|o|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|g|o|.|h|t|m|)| ||||| |g|o| ||||| |g|o| |||||
-||||| |[|g|r|a|p|h|i|c|-|c|h|a|r|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|g|r|a|p|h|i|.|h|t|m|)| ||||| |g|r|a|p|h|i|c|-|c|h|a|r|-|p| ||||| |g|r|a|p|h|i|c|-|c|h|a|r|-|p| |||||
-||||| |[|h|a|n|d|l|e|r|-|b|i|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|h|a|n|d|l|e|.|h|t|m|)| ||||| |h|a|n|d|l|e|r|-|b|i|n|d| ||||| | |||||
-||||| |[|h|a|n|d|l|e|r|-|c|a|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|h|a|n|d|_|1|.|h|t|m|)| ||||| |h|a|n|d|l|e|r|-|c|a|s|e| ||||| | |||||
-||||| |[|h|a|s|h|-|t|a|b|l|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|h|a|s|h|_|t|.|h|t|m|)| ||||| |h|a|s|h|-|t|a|b|l|e| ||||| |h|a|s|h|-|t|a|b|l|e| |||||
-||||| |[|h|a|s|h|-|t|a|b|l|e|-|c|o|u|n|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|h|a|s|h|_|1|.|h|t|m|)| ||||| |h|a|s|h|-|t|a|b|l|e|-|c|o|u|n|t| ||||| |h|a|s|h|-|t|a|b|l|e|-|c|o|u|n|t| |||||
-||||| |[|h|a|s|h|-|t|a|b|l|e|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|h|a|s|h|_|t|.|h|t|m|)| ||||| |h|a|s|h|-|t|a|b|l|e|-|p| ||||| |h|a|s|h|-|t|a|b|l|e|-|p| |||||
-||||| |[|h|a|s|h|-|t|a|b|l|e|-|r|e|h|a|s|h|-|s|i|z|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|h|a|s|h|_|2|.|h|t|m|)| ||||| |h|a|s|h|-|t|a|b|l|e|-|r|e|h|a|s|h|-|s|i|z|e| ||||| | |||||
-||||| |[|h|a|s|h|-|t|a|b|l|e|-|r|e|h|a|s|h|-|t|h|r|e|s|h|o|l|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|h|a|s|h|_|3|.|h|t|m|)| ||||| |h|a|s|h|-|t|a|b|l|e|-|r|e|h|a|s|h|-|t|h|r|e|s|h|o|l|d| ||||| | |||||
-||||| |[|h|a|s|h|-|t|a|b|l|e|-|s|i|z|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|h|a|s|h|_|4|.|h|t|m|)| ||||| |h|a|s|h|-|t|a|b|l|e|-|s|i|z|e| ||||| | |||||
-||||| |[|h|a|s|h|-|t|a|b|l|e|-|t|e|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|h|a|s|h|_|5|.|h|t|m|)| ||||| |h|a|s|h|-|t|a|b|l|e|-|t|e|s|t| ||||| | |||||
-||||| |[|h|o|s|t|-|n|a|m|e|s|t|r|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|n|a|m|e|s|t|.|h|t|m|)| ||||| |h|o|s|t|-|n|a|m|e|s|t|r|i|n|g| ||||| |h|o|s|t|-|n|a|m|e|s|t|r|i|n|g| |||||
-||||| |[|i|d|e|n|t|i|t|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|i|d|e|n|t|i|.|h|t|m|)| ||||| |i|d|e|n|t|i|t|y| ||||| |i|d|e|n|t|i|t|y| |||||
-||||| |[|i|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|i|f|.|h|t|m|)| ||||| |i|f| ||||| |i|f| |||||
-||||| |[|i|g|n|o|r|a|b|l|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|d|_|i|g|n|o|r|e|.|h|t|m|)| ||||| |i|g|n|o|r|a|b|l|e| ||||| | |||||
-||||| |[|i|g|n|o|r|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|d|_|i|g|n|o|r|e|.|h|t|m|)| ||||| |i|g|n|o|r|e| ||||| |i|g|n|o|r|e| |||||
-||||| |[|i|g|n|o|r|e|-|e|r|r|o|r|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|i|g|n|o|r|e|.|h|t|m|)| ||||| |i|g|n|o|r|e|-|e|r|r|o|r|s| ||||| | |||||
-||||| |[|i|m|a|g|p|a|r|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|e|a|l|p|a|.|h|t|m|)| ||||| |i|m|a|g|p|a|r|t| ||||| |i|m|a|g|p|a|r|t| |||||
-||||| |[|i|m|p|o|r|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|i|m|p|o|r|t|.|h|t|m|)| ||||| |i|m|p|o|r|t| ||||| |i|m|p|o|r|t| |||||
-||||| |[|i|n|-|p|a|c|k|a|g|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|i|n|_|p|k|g|.|h|t|m|)| ||||| |i|n|-|p|a|c|k|a|g|e| ||||| |i|n|-|p|a|c|k|a|g|e| |||||
-||||| |[|i|n|c|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|i|n|c|f|_|.|h|t|m|)| ||||| |i|n|c|f| ||||| |i|n|c|f| |||||
-||||| |[|i|n|i|t|i|a|l|i|z|e|-|i|n|s|t|a|n|c|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|i|n|i|t|_|i|.|h|t|m|)| ||||| |i|n|i|t|i|a|l|i|z|e|-|i|n|s|t|a|n|c|e| ||||| | |||||
-||||| |[|i|n|l|i|n|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|d|_|i|n|l|i|n|e|.|h|t|m|)| ||||| |i|n|l|i|n|e| ||||| |i|n|l|i|n|e| |||||
-||||| |[|i|n|p|u|t|-|s|t|r|e|a|m|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|i|n|_|s|t|m|.|h|t|m|)| ||||| |i|n|p|u|t|-|s|t|r|e|a|m|-|p| ||||| |i|n|p|u|t|-|s|t|r|e|a|m|-|p| |||||
-||||| |[|i|n|s|p|e|c|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|i|n|s|p|e|c|.|h|t|m|)| ||||| |i|n|s|p|e|c|t| ||||| |i|n|s|p|e|c|t| |||||
-||||| | ||||| | ||||| |i|n|t|-|c|h|a|r| |||||
-||||| |[|i|n|t|e|g|e|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|i|n|t|e|g|e|.|h|t|m|)| ||||| |i|n|t|e|g|e|r| ||||| |i|n|t|e|g|e|r| |||||
-||||| |[|i|n|t|e|g|e|r|-|d|e|c|o|d|e|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|e|c|_|f|l|.|h|t|m|)| ||||| |i|n|t|e|g|e|r|-|d|e|c|o|d|e|-|f|l|o|a|t| ||||| |i|n|t|e|g|e|r|-|d|e|c|o|d|e|-|f|l|o|a|t| |||||
-||||| |[|i|n|t|e|g|e|r|-|l|e|n|g|t|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|i|n|t|e|g|e|.|h|t|m|)| ||||| |i|n|t|e|g|e|r|-|l|e|n|g|t|h| ||||| |i|n|t|e|g|e|r|-|l|e|n|g|t|h| |||||
-||||| |[|i|n|t|e|g|e|r|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|i|n|t|e|_|1|.|h|t|m|)| ||||| |i|n|t|e|g|e|r|p| ||||| |i|n|t|e|g|e|r|p| |||||
-||||| |[|i|n|t|e|r|a|c|t|i|v|e|-|s|t|r|e|a|m|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|i|n|t|e|r|a|.|h|t|m|)| ||||| |i|n|t|e|r|a|c|t|i|v|e|-|s|t|r|e|a|m|-|p| ||||| | |||||
-||||| |[|i|n|t|e|r|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|i|n|t|e|r|n|.|h|t|m|)| ||||| |i|n|t|e|r|n| ||||| |i|n|t|e|r|n| |||||
-||||| |[|i|n|t|e|r|n|a|l|-|t|i|m|e|-|u|n|i|t|s|-|p|e|r|-|s|e|c|o|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|i|n|t|e|r|n|.|h|t|m|)| ||||| |i|n|t|e|r|n|a|l|-|t|i|m|e|-|u|n|i|t|s|-|p|e|r|-|s|e|c|o|n|d| ||||| |i|n|t|e|r|n|a|l|-|t|i|m|e|-|u|n|i|t|s|-|p|e|r|-|s|e|c|o|n|d| |||||
-||||| |[|i|n|t|e|r|s|e|c|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|i|s|e|c|_|.|h|t|m|)| ||||| |i|n|t|e|r|s|e|c|t|i|o|n| ||||| |i|n|t|e|r|s|e|c|t|i|o|n| |||||
-||||| |[|i|n|v|a|l|i|d|-|m|e|t|h|o|d|-|e|r|r|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|i|n|v|a|l|i|.|h|t|m|)| ||||| |i|n|v|a|l|i|d|-|m|e|t|h|o|d|-|e|r|r|o|r| ||||| | |||||
-||||| |[|i|n|v|o|k|e|-|d|e|b|u|g|g|e|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|i|n|v|o|k|e|.|h|t|m|)| ||||| |i|n|v|o|k|e|-|d|e|b|u|g|g|e|r| ||||| | |||||
-||||| |[|i|n|v|o|k|e|-|r|e|s|t|a|r|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|i|n|v|o|_|1|.|h|t|m|)| ||||| |i|n|v|o|k|e|-|r|e|s|t|a|r|t| ||||| | |||||
-||||| |[|i|n|v|o|k|e|-|r|e|s|t|a|r|t|-|i|n|t|e|r|a|c|t|i|v|e|l|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|i|n|v|o|_|2|.|h|t|m|)| ||||| |i|n|v|o|k|e|-|r|e|s|t|a|r|t|-|i|n|t|e|r|a|c|t|i|v|e|l|y| ||||| | |||||
-||||| |[|i|s|q|r|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|q|r|t|_|.|h|t|m|)| ||||| |i|s|q|r|t| ||||| |i|s|q|r|t| |||||
-||||| |[|k|e|y|w|o|r|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|k|w|d|.|h|t|m|)| ||||| |k|e|y|w|o|r|d| ||||| |k|e|y|w|o|r|d| |||||
-||||| |[|k|e|y|w|o|r|d|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|k|w|d|p|.|h|t|m|)| ||||| |k|e|y|w|o|r|d|p| ||||| |k|e|y|w|o|r|d|p| |||||
-||||| |[|l|a|b|e|l|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|f|l|e|t|_|.|h|t|m|)| ||||| |l|a|b|e|l|s| ||||| |l|a|b|e|l|s| |||||
-||||| |[|l|a|m|b|d|a|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|l|a|m|b|d|a|.|h|t|m|)| ||||| |l|a|m|b|d|a| ||||| |l|a|m|b|d|a| |||||
-||||| |[|l|a|m|b|d|a|-|l|i|s|t|-|k|e|y|w|o|r|d|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|l|a|m|b|d|a|.|h|t|m|)| ||||| |l|a|m|b|d|a|-|l|i|s|t|-|k|e|y|w|o|r|d|s| ||||| |l|a|m|b|d|a|-|l|i|s|t|-|k|e|y|w|o|r|d|s| |||||
-||||| |[|l|a|m|b|d|a|-|p|a|r|a|m|e|t|e|r|s|-|l|i|m|i|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|l|a|m|b|_|1|.|h|t|m|)| ||||| |l|a|m|b|d|a|-|p|a|r|a|m|e|t|e|r|s|-|l|i|m|i|t| ||||| |l|a|m|b|d|a|-|p|a|r|a|m|e|t|e|r|s|-|l|i|m|i|t| |||||
-||||| |[|l|a|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|a|s|t|.|h|t|m|)| ||||| |l|a|s|t| ||||| |l|a|s|t| |||||
-||||| |[|l|c|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|c|m|.|h|t|m|)| ||||| |l|c|m| ||||| |l|c|m| |||||
-||||| |[|l|d|b|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|d|b|.|h|t|m|)| ||||| |l|d|b| ||||| |l|d|b| |||||
-||||| |[|l|d|b|-|t|e|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|d|b|_|t|e|.|h|t|m|)| ||||| |l|d|b|-|t|e|s|t| ||||| |l|d|b|-|t|e|s|t| |||||
-||||| |[|l|d|i|f|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|d|i|f|f|c|.|h|t|m|)| ||||| |l|d|i|f|f| ||||| |l|d|i|f|f| |||||
-||||| |[|l|e|a|s|t|-|n|e|g|a|t|i|v|e|-|d|o|u|b|l|e|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |l|e|a|s|t|-|n|e|g|a|t|i|v|e|-|d|o|u|b|l|e|-|f|l|o|a|t| ||||| |l|e|a|s|t|-|n|e|g|a|t|i|v|e|-|d|o|u|b|l|e|-|f|l|o|a|t| |||||
-||||| |[|l|e|a|s|t|-|n|e|g|a|t|i|v|e|-|l|o|n|g|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |l|e|a|s|t|-|n|e|g|a|t|i|v|e|-|l|o|n|g|-|f|l|o|a|t| ||||| |l|e|a|s|t|-|n|e|g|a|t|i|v|e|-|l|o|n|g|-|f|l|o|a|t| |||||
-||||| |[|l|e|a|s|t|-|n|e|g|a|t|i|v|e|-|n|o|r|m|a|l|i|z|e|d|-|d|o|u|b|l|e|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |l|e|a|s|t|-|n|e|g|a|t|i|v|e|-|n|o|r|m|a|l|i|z|e|d|-|d|o|u|b|l|e|-|f|l|o|a|t| ||||| | |||||
-||||| |[|l|e|a|s|t|-|n|e|g|a|t|i|v|e|-|n|o|r|m|a|l|i|z|e|d|-|l|o|n|g|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |l|e|a|s|t|-|n|e|g|a|t|i|v|e|-|n|o|r|m|a|l|i|z|e|d|-|l|o|n|g|-|f|l|o|a|t| ||||| | |||||
-||||| |[|l|e|a|s|t|-|n|e|g|a|t|i|v|e|-|n|o|r|m|a|l|i|z|e|d|-|s|h|o|r|t|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |l|e|a|s|t|-|n|e|g|a|t|i|v|e|-|n|o|r|m|a|l|i|z|e|d|-|s|h|o|r|t|-|f|l|o|a|t| ||||| | |||||
-||||| |[|l|e|a|s|t|-|n|e|g|a|t|i|v|e|-|n|o|r|m|a|l|i|z|e|d|-|s|i|n|g|l|e|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |l|e|a|s|t|-|n|e|g|a|t|i|v|e|-|n|o|r|m|a|l|i|z|e|d|-|s|i|n|g|l|e|-|f|l|o|a|t| ||||| | |||||
-||||| |[|l|e|a|s|t|-|n|e|g|a|t|i|v|e|-|s|h|o|r|t|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |l|e|a|s|t|-|n|e|g|a|t|i|v|e|-|s|h|o|r|t|-|f|l|o|a|t| ||||| |l|e|a|s|t|-|n|e|g|a|t|i|v|e|-|s|h|o|r|t|-|f|l|o|a|t| |||||
-||||| |[|l|e|a|s|t|-|n|e|g|a|t|i|v|e|-|s|i|n|g|l|e|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |l|e|a|s|t|-|n|e|g|a|t|i|v|e|-|s|i|n|g|l|e|-|f|l|o|a|t| ||||| |l|e|a|s|t|-|n|e|g|a|t|i|v|e|-|s|i|n|g|l|e|-|f|l|o|a|t| |||||
-||||| |[|l|e|a|s|t|-|p|o|s|i|t|i|v|e|-|d|o|u|b|l|e|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |l|e|a|s|t|-|p|o|s|i|t|i|v|e|-|d|o|u|b|l|e|-|f|l|o|a|t| ||||| |l|e|a|s|t|-|p|o|s|i|t|i|v|e|-|d|o|u|b|l|e|-|f|l|o|a|t| |||||
-||||| |[|l|e|a|s|t|-|p|o|s|i|t|i|v|e|-|l|o|n|g|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |l|e|a|s|t|-|p|o|s|i|t|i|v|e|-|l|o|n|g|-|f|l|o|a|t| ||||| |l|e|a|s|t|-|p|o|s|i|t|i|v|e|-|l|o|n|g|-|f|l|o|a|t| |||||
-||||| |[|l|e|a|s|t|-|p|o|s|i|t|i|v|e|-|n|o|r|m|a|l|i|z|e|d|-|d|o|u|b|l|e|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |l|e|a|s|t|-|p|o|s|i|t|i|v|e|-|n|o|r|m|a|l|i|z|e|d|-|d|o|u|b|l|e|-|f|l|o|a|t| ||||| | |||||
-||||| |[|l|e|a|s|t|-|p|o|s|i|t|i|v|e|-|n|o|r|m|a|l|i|z|e|d|-|l|o|n|g|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |l|e|a|s|t|-|p|o|s|i|t|i|v|e|-|n|o|r|m|a|l|i|z|e|d|-|l|o|n|g|-|f|l|o|a|t| ||||| | |||||
-||||| |[|l|e|a|s|t|-|p|o|s|i|t|i|v|e|-|n|o|r|m|a|l|i|z|e|d|-|s|h|o|r|t|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |l|e|a|s|t|-|p|o|s|i|t|i|v|e|-|n|o|r|m|a|l|i|z|e|d|-|s|h|o|r|t|-|f|l|o|a|t| ||||| | |||||
-||||| |[|l|e|a|s|t|-|p|o|s|i|t|i|v|e|-|n|o|r|m|a|l|i|z|e|d|-|s|i|n|g|l|e|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |l|e|a|s|t|-|p|o|s|i|t|i|v|e|-|n|o|r|m|a|l|i|z|e|d|-|s|i|n|g|l|e|-|f|l|o|a|t| ||||| | |||||
-||||| |[|l|e|a|s|t|-|p|o|s|i|t|i|v|e|-|s|h|o|r|t|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |l|e|a|s|t|-|p|o|s|i|t|i|v|e|-|s|h|o|r|t|-|f|l|o|a|t| ||||| |l|e|a|s|t|-|p|o|s|i|t|i|v|e|-|s|h|o|r|t|-|f|l|o|a|t| |||||
-||||| |[|l|e|a|s|t|-|p|o|s|i|t|i|v|e|-|s|i|n|g|l|e|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |l|e|a|s|t|-|p|o|s|i|t|i|v|e|-|s|i|n|g|l|e|-|f|l|o|a|t| ||||| |l|e|a|s|t|-|p|o|s|i|t|i|v|e|-|s|i|n|g|l|e|-|f|l|o|a|t| |||||
-||||| |[|l|e|n|g|t|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|e|n|g|t|h|.|h|t|m|)| ||||| |l|e|n|g|t|h| ||||| |l|e|n|g|t|h| |||||
-||||| |[|l|e|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|l|e|t|_|l|.|h|t|m|)| ||||| |l|e|t| ||||| |l|e|t| |||||
-||||| |[|l|e|t|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|l|e|t|_|l|.|h|t|m|)| ||||| |l|e|t|*| ||||| |l|e|t|*| |||||
-||||| |[|l|i|s|p|-|i|m|p|l|e|m|e|n|t|a|t|i|o|n|-|t|y|p|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|i|s|p|_|i|.|h|t|m|)| ||||| |l|i|s|p|-|i|m|p|l|e|m|e|n|t|a|t|i|o|n|-|t|y|p|e| ||||| |l|i|s|p|-|i|m|p|l|e|m|e|n|t|a|t|i|o|n|-|t|y|p|e| |||||
-||||| |[|l|i|s|p|-|i|m|p|l|e|m|e|n|t|a|t|i|o|n|-|v|e|r|s|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|i|s|p|_|i|.|h|t|m|)| ||||| |l|i|s|p|-|i|m|p|l|e|m|e|n|t|a|t|i|o|n|-|v|e|r|s|i|o|n| ||||| |l|i|s|p|-|i|m|p|l|e|m|e|n|t|a|t|i|o|n|-|v|e|r|s|i|o|n| |||||
-||||| |[|l|i|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|l|i|s|t|.|h|t|m|)| ||||| |l|i|s|t| ||||| |l|i|s|t| |||||
-||||| |[|l|i|s|t|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|i|s|t|_|.|h|t|m|)| ||||| |l|i|s|t|*| ||||| |l|i|s|t|*| |||||
-||||| |[|l|i|s|t|-|a|l|l|-|p|a|c|k|a|g|e|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|i|s|t|_|a|.|h|t|m|)| ||||| |l|i|s|t|-|a|l|l|-|p|a|c|k|a|g|e|s| ||||| |l|i|s|t|-|a|l|l|-|p|a|c|k|a|g|e|s| |||||
-||||| |[|l|i|s|t|-|l|e|n|g|t|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|i|s|t|_|l|.|h|t|m|)| ||||| |l|i|s|t|-|l|e|n|g|t|h| ||||| |l|i|s|t|-|l|e|n|g|t|h| |||||
-||||| |[|l|i|s|t|e|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|i|s|t|e|n|.|h|t|m|)| ||||| |l|i|s|t|e|n| ||||| |l|i|s|t|e|n| |||||
-||||| |[|l|i|s|t|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|i|s|t|p|.|h|t|m|)| ||||| |l|i|s|t|p| ||||| |l|i|s|t|p| |||||
-||||| |[|l|o|a|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|o|a|d|.|h|t|m|)| ||||| |l|o|a|d| ||||| |l|o|a|d| |||||
-||||| |[|l|o|a|d|-|l|o|g|i|c|a|l|-|p|a|t|h|n|a|m|e|-|t|r|a|n|s|l|a|t|i|o|n|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|d|_|l|o|g|.|h|t|m|)| ||||| |l|o|a|d|-|l|o|g|i|c|a|l|-|p|a|t|h|n|a|m|e|-|t|r|a|n|s|l|a|t|i|o|n|s| ||||| | |||||
-||||| |[|l|o|a|d|-|t|i|m|e|-|v|a|l|u|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|l|d|_|t|i|m|.|h|t|m|)| ||||| |l|o|a|d|-|t|i|m|e|-|v|a|l|u|e| ||||| | |||||
-||||| |[|l|o|c|a|l|l|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|l|o|c|a|l|l|.|h|t|m|)| ||||| |l|o|c|a|l|l|y| ||||| |l|o|c|a|l|l|y| |||||
-||||| |[|l|o|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|o|g|.|h|t|m|)| ||||| |l|o|g| ||||| |l|o|g| |||||
-||||| |[|l|o|g|a|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|o|g|a|n|d|.|h|t|m|)| ||||| |l|o|g|a|n|d| ||||| |l|o|g|a|n|d| |||||
-||||| |[|l|o|g|a|n|d|c|1|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|o|g|a|n|d|.|h|t|m|)| ||||| |l|o|g|a|n|d|c|1| ||||| |l|o|g|a|n|d|c|1| |||||
-||||| |[|l|o|g|a|n|d|c|2|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|o|g|a|n|d|.|h|t|m|)| ||||| |l|o|g|a|n|d|c|2| ||||| |l|o|g|a|n|d|c|2| |||||
-||||| |[|l|o|g|b|i|t|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|o|g|b|t|p|.|h|t|m|)| ||||| |l|o|g|b|i|t|p| ||||| |l|o|g|b|i|t|p| |||||
-||||| |[|l|o|g|c|o|u|n|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|o|g|c|o|u|.|h|t|m|)| ||||| |l|o|g|c|o|u|n|t| ||||| |l|o|g|c|o|u|n|t| |||||
-||||| |[|l|o|g|e|q|v|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|o|g|a|n|d|.|h|t|m|)| ||||| |l|o|g|e|q|v| ||||| |l|o|g|e|q|v| |||||
-||||| |[|l|o|g|i|c|a|l|-|p|a|t|h|n|a|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|l|o|g|i|c|a|.|h|t|m|)| ||||| |l|o|g|i|c|a|l|-|p|a|t|h|n|a|m|e| ||||| | |||||
-||||| |[|l|o|g|i|c|a|l|-|p|a|t|h|n|a|m|e|-|t|r|a|n|s|l|a|t|i|o|n|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|o|g|i|c|a|.|h|t|m|)| ||||| |l|o|g|i|c|a|l|-|p|a|t|h|n|a|m|e|-|t|r|a|n|s|l|a|t|i|o|n|s| ||||| | |||||
-||||| |[|l|o|g|i|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|o|g|a|n|d|.|h|t|m|)| ||||| |l|o|g|i|o|r| ||||| |l|o|g|i|o|r| |||||
-||||| |[|l|o|g|n|a|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|o|g|a|n|d|.|h|t|m|)| ||||| |l|o|g|n|a|n|d| ||||| |l|o|g|n|a|n|d| |||||
-||||| |[|l|o|g|n|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|o|g|a|n|d|.|h|t|m|)| ||||| |l|o|g|n|o|r| ||||| |l|o|g|n|o|r| |||||
-||||| |[|l|o|g|n|o|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|o|g|a|n|d|.|h|t|m|)| ||||| |l|o|g|n|o|t| ||||| |l|o|g|n|o|t| |||||
-||||| |[|l|o|g|o|r|c|1|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|o|g|a|n|d|.|h|t|m|)| ||||| |l|o|g|o|r|c|1| ||||| |l|o|g|o|r|c|1| |||||
-||||| |[|l|o|g|o|r|c|2|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|o|g|a|n|d|.|h|t|m|)| ||||| |l|o|g|o|r|c|2| ||||| |l|o|g|o|r|c|2| |||||
-||||| |[|l|o|g|t|e|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|o|g|t|e|s|.|h|t|m|)| ||||| |l|o|g|t|e|s|t| ||||| |l|o|g|t|e|s|t| |||||
-||||| |[|l|o|g|x|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|o|g|a|n|d|.|h|t|m|)| ||||| |l|o|g|x|o|r| ||||| |l|o|g|x|o|r| |||||
-||||| |[|l|o|n|g|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|h|o|r|t|_|.|h|t|m|)| ||||| |l|o|n|g|-|f|l|o|a|t| ||||| |l|o|n|g|-|f|l|o|a|t| |||||
-||||| |[|l|o|n|g|-|f|l|o|a|t|-|e|p|s|i|l|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|s|h|o|r|t|_|.|h|t|m|)| ||||| |l|o|n|g|-|f|l|o|a|t|-|e|p|s|i|l|o|n| ||||| |l|o|n|g|-|f|l|o|a|t|-|e|p|s|i|l|o|n| |||||
-||||| |[|l|o|n|g|-|f|l|o|a|t|-|n|e|g|a|t|i|v|e|-|e|p|s|i|l|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|s|h|o|r|t|_|.|h|t|m|)| ||||| |l|o|n|g|-|f|l|o|a|t|-|n|e|g|a|t|i|v|e|-|e|p|s|i|l|o|n| ||||| |l|o|n|g|-|f|l|o|a|t|-|n|e|g|a|t|i|v|e|-|e|p|s|i|l|o|n| |||||
-||||| |[|l|o|n|g|-|s|i|t|e|-|n|a|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|h|o|r|t|_|.|h|t|m|)| ||||| |l|o|n|g|-|s|i|t|e|-|n|a|m|e| ||||| |l|o|n|g|-|s|i|t|e|-|n|a|m|e| |||||
-||||| |[|l|o|o|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|l|o|o|p|.|h|t|m|)| ||||| |l|o|o|p| ||||| |l|o|o|p| |||||
-||||| |[|l|o|o|p|-|f|i|n|i|s|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|l|o|o|p|_|f|.|h|t|m|)| ||||| |l|o|o|p|-|f|i|n|i|s|h| ||||| | |||||
-||||| |[|l|o|w|e|r|-|c|a|s|e|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|u|p|p|e|r|_|.|h|t|m|)| ||||| |l|o|w|e|r|-|c|a|s|e|-|p| ||||| |l|o|w|e|r|-|c|a|s|e|-|p| |||||
-||||| |[|m|a|c|h|i|n|e|-|i|n|s|t|a|n|c|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|a|c|h|_|i|.|h|t|m|)| ||||| |m|a|c|h|i|n|e|-|i|n|s|t|a|n|c|e| ||||| |m|a|c|h|i|n|e|-|i|n|s|t|a|n|c|e| |||||
-||||| |[|m|a|c|h|i|n|e|-|t|y|p|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|a|c|h|_|t|.|h|t|m|)| ||||| |m|a|c|h|i|n|e|-|t|y|p|e| ||||| |m|a|c|h|i|n|e|-|t|y|p|e| |||||
-||||| |[|m|a|c|h|i|n|e|-|v|e|r|s|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|a|c|h|_|v|.|h|t|m|)| ||||| |m|a|c|h|i|n|e|-|v|e|r|s|i|o|n| ||||| |m|a|c|h|i|n|e|-|v|e|r|s|i|o|n| |||||
-||||| |[|m|a|c|r|o|-|f|u|n|c|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|a|c|r|o|_|.|h|t|m|)| ||||| |m|a|c|r|o|-|f|u|n|c|t|i|o|n| ||||| |m|a|c|r|o|-|f|u|n|c|t|i|o|n| |||||
-||||| |[|m|a|c|r|o|e|x|p|a|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|e|x|p|_|.|h|t|m|)| ||||| |m|a|c|r|o|e|x|p|a|n|d| ||||| |m|a|c|r|o|e|x|p|a|n|d| |||||
-||||| |[|m|a|c|r|o|e|x|p|a|n|d|-|1|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|e|x|p|_|.|h|t|m|)| ||||| |m|a|c|r|o|e|x|p|a|n|d|-|1| ||||| |m|a|c|r|o|e|x|p|a|n|d|-|1| |||||
-||||| |[|m|a|c|r|o|l|e|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|f|l|e|t|_|.|h|t|m|)| ||||| |m|a|c|r|o|l|e|t| ||||| |m|a|c|r|o|l|e|t| |||||
-||||| |[|m|a|k|e|-|a|r|r|a|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|a|r|.|h|t|m|)| ||||| |m|a|k|e|-|a|r|r|a|y| ||||| |m|a|k|e|-|a|r|r|a|y| |||||
-||||| | ||||| | ||||| |m|a|k|e|-|b|i|t|-|v|e|c|t|o|r| |||||
-||||| |[|m|a|k|e|-|b|r|o|a|d|c|a|s|t|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|b|r|o|.|h|t|m|)| ||||| |m|a|k|e|-|b|r|o|a|d|c|a|s|t|-|s|t|r|e|a|m| ||||| |m|a|k|e|-|b|r|o|a|d|c|a|s|t|-|s|t|r|e|a|m| |||||
-||||| | ||||| | ||||| |m|a|k|e|-|c|h|a|r| |||||
-||||| |[|m|a|k|e|-|c|o|n|c|a|t|e|n|a|t|e|d|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|c|o|n|.|h|t|m|)| ||||| |m|a|k|e|-|c|o|n|c|a|t|e|n|a|t|e|d|-|s|t|r|e|a|m| ||||| |m|a|k|e|-|c|o|n|c|a|t|e|n|a|t|e|d|-|s|t|r|e|a|m| |||||
-||||| |[|m|a|k|e|-|c|o|n|d|i|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|c|n|d|.|h|t|m|)| ||||| |m|a|k|e|-|c|o|n|d|i|t|i|o|n| ||||| | |||||
-||||| |[|m|a|k|e|-|d|i|s|p|a|t|c|h|-|m|a|c|r|o|-|c|h|a|r|a|c|t|e|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|d|i|s|.|h|t|m|)| ||||| |m|a|k|e|-|d|i|s|p|a|t|c|h|-|m|a|c|r|o|-|c|h|a|r|a|c|t|e|r| ||||| |m|a|k|e|-|d|i|s|p|a|t|c|h|-|m|a|c|r|o|-|c|h|a|r|a|c|t|e|r| |||||
-||||| |[|m|a|k|e|-|e|c|h|o|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|e|c|h|.|h|t|m|)| ||||| |m|a|k|e|-|e|c|h|o|-|s|t|r|e|a|m| ||||| |m|a|k|e|-|e|c|h|o|-|s|t|r|e|a|m| |||||
-||||| |[|m|a|k|e|-|h|a|s|h|-|t|a|b|l|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|h|a|s|.|h|t|m|)| ||||| |m|a|k|e|-|h|a|s|h|-|t|a|b|l|e| ||||| |m|a|k|e|-|h|a|s|h|-|t|a|b|l|e| |||||
-||||| |[|m|a|k|e|-|i|n|s|t|a|n|c|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|i|n|s|.|h|t|m|)| ||||| |m|a|k|e|-|i|n|s|t|a|n|c|e| ||||| | |||||
-||||| |[|m|a|k|e|-|i|n|s|t|a|n|c|e|s|-|o|b|s|o|l|e|t|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|i|_|1|.|h|t|m|)| ||||| |m|a|k|e|-|i|n|s|t|a|n|c|e|s|-|o|b|s|o|l|e|t|e| ||||| | |||||
-||||| |[|m|a|k|e|-|l|i|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|l|i|s|.|h|t|m|)| ||||| |m|a|k|e|-|l|i|s|t| ||||| |m|a|k|e|-|l|i|s|t| |||||
-||||| |[|m|a|k|e|-|l|o|a|d|-|f|o|r|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|l|d|_|.|h|t|m|)| ||||| |m|a|k|e|-|l|o|a|d|-|f|o|r|m| ||||| | |||||
-||||| |[|m|a|k|e|-|l|o|a|d|-|f|o|r|m|-|s|a|v|i|n|g|-|s|l|o|t|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|l|_|1|.|h|t|m|)| ||||| |m|a|k|e|-|l|o|a|d|-|f|o|r|m|-|s|a|v|i|n|g|-|s|l|o|t|s| ||||| | |||||
-||||| |[|m|a|k|e|-|m|e|t|h|o|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|c|a|l|l|_|m|.|h|t|m|)| ||||| |m|a|k|e|-|m|e|t|h|o|d| ||||| | |||||
-||||| |[|m|a|k|e|-|p|a|c|k|a|g|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|p|k|g|.|h|t|m|)| ||||| |m|a|k|e|-|p|a|c|k|a|g|e| ||||| |m|a|k|e|-|p|a|c|k|a|g|e| |||||
-||||| |[|m|a|k|e|-|p|a|t|h|n|a|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|p|n|.|h|t|m|)| ||||| |m|a|k|e|-|p|a|t|h|n|a|m|e| ||||| |m|a|k|e|-|p|a|t|h|n|a|m|e| |||||
-||||| |[|m|a|k|e|-|r|a|n|d|o|m|-|s|t|a|t|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|r|n|d|.|h|t|m|)| ||||| |m|a|k|e|-|r|a|n|d|o|m|-|s|t|a|t|e| ||||| |m|a|k|e|-|r|a|n|d|o|m|-|s|t|a|t|e| |||||
-||||| |[|m|a|k|e|-|s|e|q|u|e|n|c|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|s|e|q|.|h|t|m|)| ||||| |m|a|k|e|-|s|e|q|u|e|n|c|e| ||||| |m|a|k|e|-|s|e|q|u|e|n|c|e| |||||
-||||| |[|m|a|k|e|-|s|t|r|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|s|t|g|.|h|t|m|)| ||||| |m|a|k|e|-|s|t|r|i|n|g| ||||| |m|a|k|e|-|s|t|r|i|n|g| |||||
-||||| |[|m|a|k|e|-|s|t|r|i|n|g|-|i|n|p|u|t|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|s|_|1|.|h|t|m|)| ||||| |m|a|k|e|-|s|t|r|i|n|g|-|i|n|p|u|t|-|s|t|r|e|a|m| ||||| |m|a|k|e|-|s|t|r|i|n|g|-|i|n|p|u|t|-|s|t|r|e|a|m| |||||
-||||| |[|m|a|k|e|-|s|t|r|i|n|g|-|o|u|t|p|u|t|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|s|_|2|.|h|t|m|)| ||||| |m|a|k|e|-|s|t|r|i|n|g|-|o|u|t|p|u|t|-|s|t|r|e|a|m| ||||| |m|a|k|e|-|s|t|r|i|n|g|-|o|u|t|p|u|t|-|s|t|r|e|a|m| |||||
-||||| |[|m|a|k|e|-|s|y|m|b|o|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|s|y|m|.|h|t|m|)| ||||| |m|a|k|e|-|s|y|m|b|o|l| ||||| |m|a|k|e|-|s|y|m|b|o|l| |||||
-||||| |[|m|a|k|e|-|s|y|n|o|n|y|m|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|s|y|n|.|h|t|m|)| ||||| |m|a|k|e|-|s|y|n|o|n|y|m|-|s|t|r|e|a|m| ||||| |m|a|k|e|-|s|y|n|o|n|y|m|-|s|t|r|e|a|m| |||||
-||||| |[|m|a|k|e|-|t|w|o|-|w|a|y|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|k|_|t|w|o|.|h|t|m|)| ||||| |m|a|k|e|-|t|w|o|-|w|a|y|-|s|t|r|e|a|m| ||||| |m|a|k|e|-|t|w|o|-|w|a|y|-|s|t|r|e|a|m| |||||
-||||| |[|m|a|k|u|n|b|o|u|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|a|k|u|n|b|.|h|t|m|)| ||||| |m|a|k|u|n|b|o|u|n|d| ||||| |m|a|k|u|n|b|o|u|n|d| |||||
-||||| |[|m|a|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|a|p|.|h|t|m|)| ||||| |m|a|p| ||||| |m|a|p| |||||
-||||| |[|m|a|p|-|i|n|t|o|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|a|p|_|i|n|.|h|t|m|)| ||||| |m|a|p|-|i|n|t|o| ||||| | |||||
-||||| |[|m|a|p|c|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|a|p|c|_|.|h|t|m|)| ||||| |m|a|p|c| ||||| |m|a|p|c| |||||
-||||| |[|m|a|p|c|a|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|a|p|c|_|.|h|t|m|)| ||||| |m|a|p|c|a|n| ||||| |m|a|p|c|a|n| |||||
-||||| |[|m|a|p|c|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|a|p|c|_|.|h|t|m|)| ||||| |m|a|p|c|a|r| ||||| |m|a|p|c|a|r| |||||
-||||| |[|m|a|p|c|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|a|p|c|_|.|h|t|m|)| ||||| |m|a|p|c|o|n| ||||| |m|a|p|c|o|n| |||||
-||||| |[|m|a|p|h|a|s|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|a|p|h|a|s|.|h|t|m|)| ||||| |m|a|p|h|a|s|h| ||||| |m|a|p|h|a|s|h| |||||
-||||| |[|m|a|p|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|a|p|c|_|.|h|t|m|)| ||||| |m|a|p|l| ||||| |m|a|p|l| |||||
-||||| |[|m|a|p|l|i|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|a|p|c|_|.|h|t|m|)| ||||| |m|a|p|l|i|s|t| ||||| |m|a|p|l|i|s|t| |||||
-||||| |[|m|a|s|k|-|f|i|e|l|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|a|s|k|_|f|.|h|t|m|)| ||||| |m|a|s|k|-|f|i|e|l|d| ||||| |m|a|s|k|-|f|i|e|l|d| |||||
-||||| |[|m|a|x|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|a|x|_|m|.|h|t|m|)| ||||| |m|a|x| ||||| |m|a|x| |||||
-||||| |[|m|e|m|b|e|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|m|e|m|b|e|r|.|h|t|m|)| ||||| |m|e|m|b|e|r| ||||| |m|e|m|b|e|r| |||||
-||||| |[|m|e|m|b|e|r|-|i|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|e|m|_|m|.|h|t|m|)| ||||| |m|e|m|b|e|r|-|i|f| ||||| |m|e|m|b|e|r|-|i|f| |||||
-||||| |[|m|e|m|b|e|r|-|i|f|-|n|o|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|e|m|_|m|.|h|t|m|)| ||||| |m|e|m|b|e|r|-|i|f|-|n|o|t| ||||| |m|e|m|b|e|r|-|i|f|-|n|o|t| |||||
-||||| |[|m|e|r|g|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|e|r|g|e|.|h|t|m|)| ||||| |m|e|r|g|e| ||||| |m|e|r|g|e| |||||
-||||| |[|m|e|r|g|e|-|p|a|t|h|n|a|m|e|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|e|r|g|e|_|.|h|t|m|)| ||||| |m|e|r|g|e|-|p|a|t|h|n|a|m|e|s| ||||| |m|e|r|g|e|-|p|a|t|h|n|a|m|e|s| |||||
-||||| |[|m|e|t|h|o|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|m|e|t|h|o|d|.|h|t|m|)| ||||| |m|e|t|h|o|d| ||||| | |||||
-||||| |[|m|e|t|h|o|d|-|c|o|m|b|i|n|a|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|m|e|t|h|o|d|.|h|t|m|)| ||||| |m|e|t|h|o|d|-|c|o|m|b|i|n|a|t|i|o|n| ||||| | |||||
-||||| |[|m|e|t|h|o|d|-|c|o|m|b|i|n|a|t|i|o|n|-|e|r|r|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|e|t|h|_|1|.|h|t|m|)| ||||| |m|e|t|h|o|d|-|c|o|m|b|i|n|a|t|i|o|n|-|e|r|r|o|r| ||||| | |||||
-||||| |[|m|e|t|h|o|d|-|q|u|a|l|i|f|i|e|r|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|e|t|h|o|d|.|h|t|m|)| ||||| |m|e|t|h|o|d|-|q|u|a|l|i|f|i|e|r|s| ||||| | |||||
-||||| |[|m|i|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|a|x|_|m|.|h|t|m|)| ||||| |m|i|n| ||||| |m|i|n| |||||
-||||| |[|m|i|n|u|s|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|i|n|u|s|p|.|h|t|m|)| ||||| |m|i|n|u|s|p| ||||| |m|i|n|u|s|p| |||||
-||||| |[|m|i|s|m|a|t|c|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|i|s|m|a|t|.|h|t|m|)| ||||| |m|i|s|m|a|t|c|h| ||||| |m|i|s|m|a|t|c|h| |||||
-||||| |[|m|o|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|m|o|d|.|h|t|m|)| ||||| |m|o|d| ||||| |m|o|d| |||||
-||||| |[|m|o|s|t|-|n|e|g|a|t|i|v|e|-|d|o|u|b|l|e|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |m|o|s|t|-|n|e|g|a|t|i|v|e|-|d|o|u|b|l|e|-|f|l|o|a|t| ||||| |m|o|s|t|-|n|e|g|a|t|i|v|e|-|d|o|u|b|l|e|-|f|l|o|a|t| |||||
-||||| |[|m|o|s|t|-|n|e|g|a|t|i|v|e|-|f|i|x|n|u|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|p|.|h|t|m|)| ||||| |m|o|s|t|-|n|e|g|a|t|i|v|e|-|f|i|x|n|u|m| ||||| |m|o|s|t|-|n|e|g|a|t|i|v|e|-|f|i|x|n|u|m| |||||
-||||| |[|m|o|s|t|-|n|e|g|a|t|i|v|e|-|l|o|n|g|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |m|o|s|t|-|n|e|g|a|t|i|v|e|-|l|o|n|g|-|f|l|o|a|t| ||||| |m|o|s|t|-|n|e|g|a|t|i|v|e|-|l|o|n|g|-|f|l|o|a|t| |||||
-||||| |[|m|o|s|t|-|n|e|g|a|t|i|v|e|-|s|h|o|r|t|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |m|o|s|t|-|n|e|g|a|t|i|v|e|-|s|h|o|r|t|-|f|l|o|a|t| ||||| |m|o|s|t|-|n|e|g|a|t|i|v|e|-|s|h|o|r|t|-|f|l|o|a|t| |||||
-||||| |[|m|o|s|t|-|n|e|g|a|t|i|v|e|-|s|i|n|g|l|e|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |m|o|s|t|-|n|e|g|a|t|i|v|e|-|s|i|n|g|l|e|-|f|l|o|a|t| ||||| |m|o|s|t|-|n|e|g|a|t|i|v|e|-|s|i|n|g|l|e|-|f|l|o|a|t| |||||
-||||| |[|m|o|s|t|-|p|o|s|i|t|i|v|e|-|d|o|u|b|l|e|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |m|o|s|t|-|p|o|s|i|t|i|v|e|-|d|o|u|b|l|e|-|f|l|o|a|t| ||||| |m|o|s|t|-|p|o|s|i|t|i|v|e|-|d|o|u|b|l|e|-|f|l|o|a|t| |||||
-||||| |[|m|o|s|t|-|p|o|s|i|t|i|v|e|-|f|i|x|n|u|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|p|.|h|t|m|)| ||||| |m|o|s|t|-|p|o|s|i|t|i|v|e|-|f|i|x|n|u|m| ||||| |m|o|s|t|-|p|o|s|i|t|i|v|e|-|f|i|x|n|u|m| |||||
-||||| |[|m|o|s|t|-|p|o|s|i|t|i|v|e|-|l|o|n|g|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |m|o|s|t|-|p|o|s|i|t|i|v|e|-|l|o|n|g|-|f|l|o|a|t| ||||| |m|o|s|t|-|p|o|s|i|t|i|v|e|-|l|o|n|g|-|f|l|o|a|t| |||||
-||||| |[|m|o|s|t|-|p|o|s|i|t|i|v|e|-|s|h|o|r|t|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |m|o|s|t|-|p|o|s|i|t|i|v|e|-|s|h|o|r|t|-|f|l|o|a|t| ||||| |m|o|s|t|-|p|o|s|i|t|i|v|e|-|s|h|o|r|t|-|f|l|o|a|t| |||||
-||||| |[|m|o|s|t|-|p|o|s|i|t|i|v|e|-|s|i|n|g|l|e|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|1|.|h|t|m|)| ||||| |m|o|s|t|-|p|o|s|i|t|i|v|e|-|s|i|n|g|l|e|-|f|l|o|a|t| ||||| |m|o|s|t|-|p|o|s|i|t|i|v|e|-|s|i|n|g|l|e|-|f|l|o|a|t| |||||
-||||| |[|m|u|f|f|l|e|-|w|a|r|n|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|m|u|f|f|l|e|.|h|t|m|)| ||||| |m|u|f|f|l|e|-|w|a|r|n|i|n|g| ||||| | |||||
-||||| |[|m|u|l|t|i|p|l|e|-|v|a|l|u|e|-|b|i|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|m|u|l|t|i|p|.|h|t|m|)| ||||| |m|u|l|t|i|p|l|e|-|v|a|l|u|e|-|b|i|n|d| ||||| |m|u|l|t|i|p|l|e|-|v|a|l|u|e|-|b|i|n|d| |||||
-||||| |[|m|u|l|t|i|p|l|e|-|v|a|l|u|e|-|c|a|l|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|m|u|l|t|i|p|.|h|t|m|)| ||||| |m|u|l|t|i|p|l|e|-|v|a|l|u|e|-|c|a|l|l| ||||| |m|u|l|t|i|p|l|e|-|v|a|l|u|e|-|c|a|l|l| |||||
-||||| |[|m|u|l|t|i|p|l|e|-|v|a|l|u|e|-|l|i|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|m|u|l|t|_|1|.|h|t|m|)| ||||| |m|u|l|t|i|p|l|e|-|v|a|l|u|e|-|l|i|s|t| ||||| |m|u|l|t|i|p|l|e|-|v|a|l|u|e|-|l|i|s|t| |||||
-||||| |[|m|u|l|t|i|p|l|e|-|v|a|l|u|e|-|p|r|o|g|1|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|m|u|l|t|_|1|.|h|t|m|)| ||||| |m|u|l|t|i|p|l|e|-|v|a|l|u|e|-|p|r|o|g|1| ||||| |m|u|l|t|i|p|l|e|-|v|a|l|u|e|-|p|r|o|g|1| |||||
-||||| |[|m|u|l|t|i|p|l|e|-|v|a|l|u|e|-|s|e|t|q|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|m|u|l|t|_|2|.|h|t|m|)| ||||| |m|u|l|t|i|p|l|e|-|v|a|l|u|e|-|s|e|t|q| ||||| |m|u|l|t|i|p|l|e|-|v|a|l|u|e|-|s|e|t|q| |||||
-||||| |[|m|u|l|t|i|p|l|e|-|v|a|l|u|e|s|-|l|i|m|i|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|u|l|t|i|p|.|h|t|m|)| ||||| |m|u|l|t|i|p|l|e|-|v|a|l|u|e|s|-|l|i|m|i|t| ||||| |m|u|l|t|i|p|l|e|-|v|a|l|u|e|s|-|l|i|m|i|t| |||||
-||||| |[|n|a|m|e|-|c|h|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|n|a|m|e|_|c|.|h|t|m|)| ||||| |n|a|m|e|-|c|h|a|r| ||||| |n|a|m|e|-|c|h|a|r| |||||
-||||| |[|n|a|m|e|s|t|r|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|n|a|m|e|s|t|.|h|t|m|)| ||||| |n|a|m|e|s|t|r|i|n|g| ||||| |n|a|m|e|s|t|r|i|n|g| |||||
-||||| |[|n|b|u|t|l|a|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|u|t|l|a|s|.|h|t|m|)| ||||| |n|b|u|t|l|a|s|t| ||||| |n|b|u|t|l|a|s|t| |||||
-||||| |[|n|c|o|n|c|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|n|c|o|n|c|.|h|t|m|)| ||||| |n|c|o|n|c| ||||| |n|c|o|n|c| |||||
-||||| |[|n|e|x|t|-|m|e|t|h|o|d|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|n|e|x|t|_|m|.|h|t|m|)| ||||| |n|e|x|t|-|m|e|t|h|o|d|-|p| ||||| | |||||
-||||| |[|n|i|n|t|e|r|s|e|c|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|i|s|e|c|_|.|h|t|m|)| ||||| |n|i|n|t|e|r|s|e|c|t|i|o|n| ||||| |n|i|n|t|e|r|s|e|c|t|i|o|n| |||||
-||||| |[|n|i|n|t|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|r|s|t|c|.|h|t|m|)| ||||| |n|i|n|t|h| ||||| |n|i|n|t|h| |||||
-||||| |[|n|o|-|a|p|p|l|i|c|a|b|l|e|-|m|e|t|h|o|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|n|o|_|a|p|p|.|h|t|m|)| ||||| |n|o|-|a|p|p|l|i|c|a|b|l|e|-|m|e|t|h|o|d| ||||| | |||||
-||||| |[|n|o|-|n|e|x|t|-|m|e|t|h|o|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|n|o|_|n|e|x|.|h|t|m|)| ||||| |n|o|-|n|e|x|t|-|m|e|t|h|o|d| ||||| | |||||
-||||| |[|n|o|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|n|o|t|.|h|t|m|)| ||||| |n|o|t| ||||| |n|o|t| |||||
-||||| |[|n|o|t|a|n|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|v|e|r|y|c|.|h|t|m|)| ||||| |n|o|t|a|n|y| ||||| |n|o|t|a|n|y| |||||
-||||| |[|n|o|t|e|v|e|r|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|v|e|r|y|c|.|h|t|m|)| ||||| |n|o|t|e|v|e|r|y| ||||| |n|o|t|e|v|e|r|y| |||||
-||||| |[|n|o|t|i|n|l|i|n|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|d|_|i|n|l|i|n|e|.|h|t|m|)| ||||| |n|o|t|i|n|l|i|n|e| ||||| |n|o|t|i|n|l|i|n|e| |||||
-||||| |[|n|r|e|c|o|n|c|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|e|v|a|p|p|.|h|t|m|)| ||||| |n|r|e|c|o|n|c| ||||| |n|r|e|c|o|n|c| |||||
-||||| |[|n|r|e|v|e|r|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|e|v|e|r|s|.|h|t|m|)| ||||| |n|r|e|v|e|r|s|e| ||||| |n|r|e|v|e|r|s|e| |||||
-||||| |[|n|s|e|t|-|d|i|f|f|e|r|e|n|c|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|e|t|_|d|i|.|h|t|m|)| ||||| |n|s|e|t|-|d|i|f|f|e|r|e|n|c|e| ||||| |n|s|e|t|-|d|i|f|f|e|r|e|n|c|e| |||||
-||||| |[|n|s|e|t|-|e|x|c|l|u|s|i|v|e|-|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|e|t|_|e|x|.|h|t|m|)| ||||| |n|s|e|t|-|e|x|c|l|u|s|i|v|e|-|o|r| ||||| |n|s|e|t|-|e|x|c|l|u|s|i|v|e|-|o|r| |||||
-||||| |[|n|s|t|r|i|n|g|-|c|a|p|i|t|a|l|i|z|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|_|u|p|.|h|t|m|)| ||||| |n|s|t|r|i|n|g|-|c|a|p|i|t|a|l|i|z|e| ||||| |n|s|t|r|i|n|g|-|c|a|p|i|t|a|l|i|z|e| |||||
-||||| |[|n|s|t|r|i|n|g|-|d|o|w|n|c|a|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|_|u|p|.|h|t|m|)| ||||| |n|s|t|r|i|n|g|-|d|o|w|n|c|a|s|e| ||||| |n|s|t|r|i|n|g|-|d|o|w|n|c|a|s|e| |||||
-||||| |[|n|s|t|r|i|n|g|-|u|p|c|a|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|_|u|p|.|h|t|m|)| ||||| |n|s|t|r|i|n|g|-|u|p|c|a|s|e| ||||| |n|s|t|r|i|n|g|-|u|p|c|a|s|e| |||||
-||||| |[|n|s|u|b|l|i|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|u|b|l|i|s|.|h|t|m|)| ||||| |n|s|u|b|l|i|s| ||||| |n|s|u|b|l|i|s| |||||
-||||| |[|n|s|u|b|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|u|b|s|t|c|.|h|t|m|)| ||||| |n|s|u|b|s|t| ||||| |n|s|u|b|s|t| |||||
-||||| |[|n|s|u|b|s|t|-|i|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|u|b|s|t|c|.|h|t|m|)| ||||| |n|s|u|b|s|t|-|i|f| ||||| |n|s|u|b|s|t|-|i|f| |||||
-||||| |[|n|s|u|b|s|t|-|i|f|-|n|o|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|u|b|s|t|c|.|h|t|m|)| ||||| |n|s|u|b|s|t|-|i|f|-|n|o|t| ||||| |n|s|u|b|s|t|-|i|f|-|n|o|t| |||||
-||||| |[|n|s|u|b|s|t|i|t|u|t|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|b|s|_|s|.|h|t|m|)| ||||| |n|s|u|b|s|t|i|t|u|t|e| ||||| |n|s|u|b|s|t|i|t|u|t|e| |||||
-||||| |[|n|s|u|b|s|t|i|t|u|t|e|-|i|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|b|s|_|s|.|h|t|m|)| ||||| |n|s|u|b|s|t|i|t|u|t|e|-|i|f| ||||| |n|s|u|b|s|t|i|t|u|t|e|-|i|f| |||||
-||||| |[|n|s|u|b|s|t|i|t|u|t|e|-|i|f|-|n|o|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|b|s|_|s|.|h|t|m|)| ||||| |n|s|u|b|s|t|i|t|u|t|e|-|i|f|-|n|o|t| ||||| |n|s|u|b|s|t|i|t|u|t|e|-|i|f|-|n|o|t| |||||
-||||| |[|n|t|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|n|t|h|.|h|t|m|)| ||||| |n|t|h| ||||| |n|t|h| |||||
-||||| |[|n|t|h|-|v|a|l|u|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|n|t|h|_|v|a|.|h|t|m|)| ||||| |n|t|h|-|v|a|l|u|e| ||||| | |||||
-||||| |[|n|t|h|c|d|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|n|t|h|c|d|r|.|h|t|m|)| ||||| |n|t|h|c|d|r| ||||| |n|t|h|c|d|r| |||||
-||||| |[|n|u|l|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|n|u|l|l|.|h|t|m|)| ||||| |n|u|l|l| ||||| |n|u|l|l| |||||
-||||| |[|n|u|m|b|e|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|n|u|m|b|e|r|.|h|t|m|)| ||||| |n|u|m|b|e|r| ||||| |n|u|m|b|e|r| |||||
-||||| |[|n|u|m|b|e|r|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|n|u|m|p|.|h|t|m|)| ||||| |n|u|m|b|e|r|p| ||||| |n|u|m|b|e|r|p| |||||
-||||| |[|n|u|m|e|r|a|t|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|n|u|m|e|r|a|.|h|t|m|)| ||||| |n|u|m|e|r|a|t|o|r| ||||| |n|u|m|e|r|a|t|o|r| |||||
-||||| |[|n|u|n|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|u|n|i|o|n|c|.|h|t|m|)| ||||| |n|u|n|i|o|n| ||||| |n|u|n|i|o|n| |||||
-||||| |[|o|d|d|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|v|e|n|p|c|.|h|t|m|)| ||||| |o|d|d|p| ||||| |o|d|d|p| |||||
-||||| |[|o|p|e|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|o|p|e|n|.|h|t|m|)| ||||| |o|p|e|n| ||||| |o|p|e|n| |||||
-||||| |[|o|p|e|n|-|s|t|r|e|a|m|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|o|p|e|n|_|s|.|h|t|m|)| ||||| |o|p|e|n|-|s|t|r|e|a|m|-|p| ||||| | |||||
-||||| |[|o|p|t|i|m|i|z|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|d|_|o|p|t|i|m|i|.|h|t|m|)| ||||| |o|p|t|i|m|i|z|e| ||||| |o|p|t|i|m|i|z|e| |||||
-||||| |[|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|o|r|.|h|t|m|)| ||||| |o|r| ||||| |o|r| |||||
-||||| |[|o|t|h|e|r|w|i|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|c|a|s|e|_|.|h|t|m|)| ||||| |o|t|h|e|r|w|i|s|e| ||||| |o|t|h|e|r|w|i|s|e| |||||
-||||| |[|o|u|t|p|u|t|-|s|t|r|e|a|m|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|i|n|_|s|t|m|.|h|t|m|)| ||||| |o|u|t|p|u|t|-|s|t|r|e|a|m|-|p| ||||| |o|u|t|p|u|t|-|s|t|r|e|a|m|-|p| |||||
-||||| |[|p|a|c|k|a|g|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|p|k|g|.|h|t|m|)| ||||| |p|a|c|k|a|g|e| ||||| |p|a|c|k|a|g|e| |||||
-||||| |[|p|a|c|k|a|g|e|-|e|r|r|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|p|k|g|_|e|r|.|h|t|m|)| ||||| |p|a|c|k|a|g|e|-|e|r|r|o|r| ||||| | |||||
-||||| |[|p|a|c|k|a|g|e|-|e|r|r|o|r|-|p|a|c|k|a|g|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|k|g|_|e|r|.|h|t|m|)| ||||| |p|a|c|k|a|g|e|-|e|r|r|o|r|-|p|a|c|k|a|g|e| ||||| | |||||
-||||| |[|p|a|c|k|a|g|e|-|n|a|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|k|g|_|n|a|.|h|t|m|)| ||||| |p|a|c|k|a|g|e|-|n|a|m|e| ||||| |p|a|c|k|a|g|e|-|n|a|m|e| |||||
-||||| |[|p|a|c|k|a|g|e|-|n|i|c|k|n|a|m|e|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|k|g|_|n|i|.|h|t|m|)| ||||| |p|a|c|k|a|g|e|-|n|i|c|k|n|a|m|e|s| ||||| |p|a|c|k|a|g|e|-|n|i|c|k|n|a|m|e|s| |||||
-||||| |[|p|a|c|k|a|g|e|-|s|h|a|d|o|w|i|n|g|-|s|y|m|b|o|l|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|k|g|_|s|h|.|h|t|m|)| ||||| |p|a|c|k|a|g|e|-|s|h|a|d|o|w|i|n|g|-|s|y|m|b|o|l|s| ||||| |p|a|c|k|a|g|e|-|s|h|a|d|o|w|i|n|g|-|s|y|m|b|o|l|s| |||||
-||||| |[|p|a|c|k|a|g|e|-|u|s|e|-|l|i|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|k|g|_|u|s|.|h|t|m|)| ||||| |p|a|c|k|a|g|e|-|u|s|e|-|l|i|s|t| ||||| |p|a|c|k|a|g|e|-|u|s|e|-|l|i|s|t| |||||
-||||| |[|p|a|c|k|a|g|e|-|u|s|e|d|-|b|y|-|l|i|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|k|g|_|_|1|.|h|t|m|)| ||||| |p|a|c|k|a|g|e|-|u|s|e|d|-|b|y|-|l|i|s|t| ||||| |p|a|c|k|a|g|e|-|u|s|e|d|-|b|y|-|l|i|s|t| |||||
-||||| |[|p|a|c|k|a|g|e|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|k|g|p|.|h|t|m|)| ||||| |p|a|c|k|a|g|e|p| ||||| |p|a|c|k|a|g|e|p| |||||
-||||| |[|p|a|i|r|l|i|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|a|i|r|l|i|.|h|t|m|)| ||||| |p|a|i|r|l|i|s| ||||| |p|a|i|r|l|i|s| |||||
-||||| |[|p|a|r|s|e|-|e|r|r|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|p|a|r|s|e|_|.|h|t|m|)| ||||| |p|a|r|s|e|-|e|r|r|o|r| ||||| | |||||
-||||| |[|p|a|r|s|e|-|i|n|t|e|g|e|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|a|r|s|e|_|.|h|t|m|)| ||||| |p|a|r|s|e|-|i|n|t|e|g|e|r| ||||| |p|a|r|s|e|-|i|n|t|e|g|e|r| |||||
-||||| |[|p|a|r|s|e|-|n|a|m|e|s|t|r|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|a|r|s|_|1|.|h|t|m|)| ||||| |p|a|r|s|e|-|n|a|m|e|s|t|r|i|n|g| ||||| |p|a|r|s|e|-|n|a|m|e|s|t|r|i|n|g| |||||
-||||| |[|p|a|t|h|n|a|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|p|n|.|h|t|m|)| ||||| |p|a|t|h|n|a|m|e| ||||| |p|a|t|h|n|a|m|e| |||||
-||||| |[|p|a|t|h|n|a|m|e|-|d|e|v|i|c|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|n|_|h|o|s|.|h|t|m|)| ||||| |p|a|t|h|n|a|m|e|-|d|e|v|i|c|e| ||||| |p|a|t|h|n|a|m|e|-|d|e|v|i|c|e| |||||
-||||| |[|p|a|t|h|n|a|m|e|-|d|i|r|e|c|t|o|r|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|n|_|h|o|s|.|h|t|m|)| ||||| |p|a|t|h|n|a|m|e|-|d|i|r|e|c|t|o|r|y| ||||| |p|a|t|h|n|a|m|e|-|d|i|r|e|c|t|o|r|y| |||||
-||||| |[|p|a|t|h|n|a|m|e|-|h|o|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|n|_|h|o|s|.|h|t|m|)| ||||| |p|a|t|h|n|a|m|e|-|h|o|s|t| ||||| |p|a|t|h|n|a|m|e|-|h|o|s|t| |||||
-||||| |[|p|a|t|h|n|a|m|e|-|m|a|t|c|h|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|n|_|m|a|t|.|h|t|m|)| ||||| |p|a|t|h|n|a|m|e|-|m|a|t|c|h|-|p| ||||| | |||||
-||||| |[|p|a|t|h|n|a|m|e|-|n|a|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|n|_|h|o|s|.|h|t|m|)| ||||| |p|a|t|h|n|a|m|e|-|n|a|m|e| ||||| |p|a|t|h|n|a|m|e|-|n|a|m|e| |||||
-||||| |[|p|a|t|h|n|a|m|e|-|t|y|p|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|n|_|h|o|s|.|h|t|m|)| ||||| |p|a|t|h|n|a|m|e|-|t|y|p|e| ||||| |p|a|t|h|n|a|m|e|-|t|y|p|e| |||||
-||||| |[|p|a|t|h|n|a|m|e|-|v|e|r|s|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|n|_|h|o|s|.|h|t|m|)| ||||| |p|a|t|h|n|a|m|e|-|v|e|r|s|i|o|n| ||||| |p|a|t|h|n|a|m|e|-|v|e|r|s|i|o|n| |||||
-||||| |[|p|a|t|h|n|a|m|e|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|n|p|.|h|t|m|)| ||||| |p|a|t|h|n|a|m|e|p| ||||| |p|a|t|h|n|a|m|e|p| |||||
-||||| |[|p|e|e|k|-|c|h|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|e|e|k|_|c|.|h|t|m|)| ||||| |p|e|e|k|-|c|h|a|r| ||||| |p|e|e|k|-|c|h|a|r| |||||
-||||| |[|p|h|a|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|h|a|s|e|.|h|t|m|)| ||||| |p|h|a|s|e| ||||| |p|h|a|s|e| |||||
-||||| |[|p|i|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|p|i|.|h|t|m|)| ||||| |p|i| ||||| |p|i| |||||
-||||| |[|p|l|u|s|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|i|n|u|s|p|.|h|t|m|)| ||||| |p|l|u|s|p| ||||| |p|l|u|s|p| |||||
-||||| |[|p|o|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|p|o|p|.|h|t|m|)| ||||| |p|o|p| ||||| |p|o|p| |||||
-||||| |[|p|o|s|i|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|o|s|_|p|.|h|t|m|)| ||||| |p|o|s|i|t|i|o|n| ||||| |p|o|s|i|t|i|o|n| |||||
-||||| |[|p|o|s|i|t|i|o|n|-|i|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|o|s|_|p|.|h|t|m|)| ||||| |p|o|s|i|t|i|o|n|-|i|f| ||||| |p|o|s|i|t|i|o|n|-|i|f| |||||
-||||| |[|p|o|s|i|t|i|o|n|-|i|f|-|n|o|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|o|s|_|p|.|h|t|m|)| ||||| |p|o|s|i|t|i|o|n|-|i|f|-|n|o|t| ||||| |p|o|s|i|t|i|o|n|-|i|f|-|n|o|t| |||||
-||||| |[|p|p|r|i|n|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|w|r|_|p|r|.|h|t|m|)| ||||| |p|p|r|i|n|t| ||||| |p|p|r|i|n|t| |||||
-||||| |[|p|p|r|i|n|t|-|d|i|s|p|a|t|c|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|p|r|_|d|i|.|h|t|m|)| ||||| |p|p|r|i|n|t|-|d|i|s|p|a|t|c|h| ||||| | |||||
-||||| |[|p|p|r|i|n|t|-|e|x|i|t|-|i|f|-|l|i|s|t|-|e|x|h|a|u|s|t|e|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|p|p|r|_|e|x|.|h|t|m|)| ||||| |p|p|r|i|n|t|-|e|x|i|t|-|i|f|-|l|i|s|t|-|e|x|h|a|u|s|t|e|d| ||||| | |||||
-||||| |[|p|p|r|i|n|t|-|f|i|l|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|p|r|_|f|i|.|h|t|m|)| ||||| |p|p|r|i|n|t|-|f|i|l|l| ||||| | |||||
-||||| |[|p|p|r|i|n|t|-|i|n|d|e|n|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|p|r|_|i|n|.|h|t|m|)| ||||| |p|p|r|i|n|t|-|i|n|d|e|n|t| ||||| | |||||
-||||| |[|p|p|r|i|n|t|-|l|i|n|e|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|p|r|_|f|i|.|h|t|m|)| ||||| |p|p|r|i|n|t|-|l|i|n|e|a|r| ||||| | |||||
-||||| |[|p|p|r|i|n|t|-|l|o|g|i|c|a|l|-|b|l|o|c|k|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|p|p|r|_|l|o|.|h|t|m|)| ||||| |p|p|r|i|n|t|-|l|o|g|i|c|a|l|-|b|l|o|c|k| ||||| | |||||
-||||| |[|p|p|r|i|n|t|-|n|e|w|l|i|n|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|p|r|_|n|l|.|h|t|m|)| ||||| |p|p|r|i|n|t|-|n|e|w|l|i|n|e| ||||| | |||||
-||||| |[|p|p|r|i|n|t|-|p|o|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|p|p|r|_|p|o|.|h|t|m|)| ||||| |p|p|r|i|n|t|-|p|o|p| ||||| | |||||
-||||| |[|p|p|r|i|n|t|-|t|a|b|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|p|r|_|t|a|.|h|t|m|)| ||||| |p|p|r|i|n|t|-|t|a|b| ||||| | |||||
-||||| |[|p|p|r|i|n|t|-|t|a|b|u|l|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|p|r|_|f|i|.|h|t|m|)| ||||| |p|p|r|i|n|t|-|t|a|b|u|l|a|r| ||||| | |||||
-||||| |[|p|r|i|n|1|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|w|r|_|p|r|.|h|t|m|)| ||||| |p|r|i|n|1| ||||| |p|r|i|n|1| |||||
-||||| |[|p|r|i|n|1|-|t|o|-|s|t|r|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|w|r|_|t|o|_|.|h|t|m|)| ||||| |p|r|i|n|1|-|t|o|-|s|t|r|i|n|g| ||||| |p|r|i|n|1|-|t|o|-|s|t|r|i|n|g| |||||
-||||| |[|p|r|i|n|c|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|w|r|_|p|r|.|h|t|m|)| ||||| |p|r|i|n|c| ||||| |p|r|i|n|c| |||||
-||||| |[|p|r|i|n|c|-|t|o|-|s|t|r|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|w|r|_|t|o|_|.|h|t|m|)| ||||| |p|r|i|n|c|-|t|o|-|s|t|r|i|n|g| ||||| |p|r|i|n|c|-|t|o|-|s|t|r|i|n|g| |||||
-||||| |[|p|r|i|n|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|w|r|_|p|r|.|h|t|m|)| ||||| |p|r|i|n|t| ||||| |p|r|i|n|t| |||||
-||||| |[|p|r|i|n|t|-|n|o|t|-|r|e|a|d|a|b|l|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|p|r|_|n|o|t|.|h|t|m|)| ||||| |p|r|i|n|t|-|n|o|t|-|r|e|a|d|a|b|l|e| ||||| | |||||
-||||| |[|p|r|i|n|t|-|n|o|t|-|r|e|a|d|a|b|l|e|-|o|b|j|e|c|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|r|_|n|o|t|.|h|t|m|)| ||||| |p|r|i|n|t|-|n|o|t|-|r|e|a|d|a|b|l|e|-|o|b|j|e|c|t| ||||| | |||||
-||||| |[|p|r|i|n|t|-|o|b|j|e|c|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|r|_|o|b|j|.|h|t|m|)| ||||| |p|r|i|n|t|-|o|b|j|e|c|t| ||||| | |||||
-||||| |[|p|r|i|n|t|-|u|n|r|e|a|d|a|b|l|e|-|o|b|j|e|c|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|p|r|_|u|n|r|.|h|t|m|)| ||||| |p|r|i|n|t|-|u|n|r|e|a|d|a|b|l|e|-|o|b|j|e|c|t| ||||| | |||||
-||||| |[|p|r|o|b|e|-|f|i|l|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|r|o|b|e|_|.|h|t|m|)| ||||| |p|r|o|b|e|-|f|i|l|e| ||||| |p|r|o|b|e|-|f|i|l|e| |||||
-||||| |[|p|r|o|c|l|a|i|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|r|o|c|l|a|.|h|t|m|)| ||||| |p|r|o|c|l|a|i|m| ||||| |p|r|o|c|l|a|i|m| |||||
-||||| |[|p|r|o|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|p|r|o|g|_|.|h|t|m|)| ||||| |p|r|o|g| ||||| |p|r|o|g| |||||
-||||| |[|p|r|o|g|*|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|p|r|o|g|_|.|h|t|m|)| ||||| |p|r|o|g|*| ||||| |p|r|o|g|*| |||||
-||||| |[|p|r|o|g|1|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|p|r|o|g|1|c|.|h|t|m|)| ||||| |p|r|o|g|1| ||||| |p|r|o|g|1| |||||
-||||| |[|p|r|o|g|2|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|p|r|o|g|1|c|.|h|t|m|)| ||||| |p|r|o|g|2| ||||| |p|r|o|g|2| |||||
-||||| |[|p|r|o|g|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|p|r|o|g|n|.|h|t|m|)| ||||| |p|r|o|g|n| ||||| |p|r|o|g|n| |||||
-||||| |[|p|r|o|g|r|a|m|-|e|r|r|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|p|r|o|g|r|a|.|h|t|m|)| ||||| |p|r|o|g|r|a|m|-|e|r|r|o|r| ||||| | |||||
-||||| |[|p|r|o|g|v|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|p|r|o|g|v|.|h|t|m|)| ||||| |p|r|o|g|v| ||||| |p|r|o|g|v| |||||
-||||| |[|p|r|o|v|i|d|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|r|o|v|i|d|.|h|t|m|)| ||||| |p|r|o|v|i|d|e| ||||| |p|r|o|v|i|d|e| |||||
-||||| |[|p|s|e|t|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|s|e|t|f|_|.|h|t|m|)| ||||| |p|s|e|t|f| ||||| |p|s|e|t|f| |||||
-||||| |[|p|s|e|t|q|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|p|s|e|t|q|.|h|t|m|)| ||||| |p|s|e|t|q| ||||| |p|s|e|t|q| |||||
-||||| |[|p|u|s|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|p|u|s|h|.|h|t|m|)| ||||| |p|u|s|h| ||||| |p|u|s|h| |||||
-||||| |[|p|u|s|h|n|e|w|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|p|s|h|n|e|w|.|h|t|m|)| ||||| |p|u|s|h|n|e|w| ||||| |p|u|s|h|n|e|w| |||||
-||||| |[|q|u|o|t|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|q|u|o|t|e|.|h|t|m|)| ||||| |q|u|o|t|e| ||||| |q|u|o|t|e| |||||
-||||| |[|r|a|n|d|o|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|a|n|d|o|m|.|h|t|m|)| ||||| |r|a|n|d|o|m| ||||| |r|a|n|d|o|m| |||||
-||||| |[|r|a|n|d|o|m|-|s|t|a|t|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|r|n|d|_|s|t|.|h|t|m|)| ||||| |r|a|n|d|o|m|-|s|t|a|t|e| ||||| |r|a|n|d|o|m|-|s|t|a|t|e| |||||
-||||| |[|r|a|n|d|o|m|-|s|t|a|t|e|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|n|d|_|s|t|.|h|t|m|)| ||||| |r|a|n|d|o|m|-|s|t|a|t|e|-|p| ||||| |r|a|n|d|o|m|-|s|t|a|t|e|-|p| |||||
-||||| |[|r|a|s|s|o|c|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|a|s|s|o|c|.|h|t|m|)| ||||| |r|a|s|s|o|c| ||||| |r|a|s|s|o|c| |||||
-||||| |[|r|a|s|s|o|c|-|i|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|a|s|s|o|c|.|h|t|m|)| ||||| |r|a|s|s|o|c|-|i|f| ||||| |r|a|s|s|o|c|-|i|f| |||||
-||||| |[|r|a|s|s|o|c|-|i|f|-|n|o|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|a|s|s|o|c|.|h|t|m|)| ||||| |r|a|s|s|o|c|-|i|f|-|n|o|t| ||||| |r|a|s|s|o|c|-|i|f|-|n|o|t| |||||
-||||| |[|r|a|t|i|o|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|r|a|t|i|o|.|h|t|m|)| ||||| |r|a|t|i|o| ||||| |r|a|t|i|o| |||||
-||||| |[|r|a|t|i|o|n|a|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|r|a|t|i|o|n|.|h|t|m|)| ||||| |r|a|t|i|o|n|a|l| ||||| |r|a|t|i|o|n|a|l| |||||
-||||| |[|r|a|t|i|o|n|a|l|i|z|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|a|t|i|o|n|.|h|t|m|)| ||||| |r|a|t|i|o|n|a|l|i|z|e| ||||| |r|a|t|i|o|n|a|l|i|z|e| |||||
-||||| |[|r|a|t|i|o|n|a|l|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|a|t|i|_|1|.|h|t|m|)| ||||| |r|a|t|i|o|n|a|l|p| ||||| |r|a|t|i|o|n|a|l|p| |||||
-||||| |[|r|e|a|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|d|_|r|d|.|h|t|m|)| ||||| |r|e|a|d| ||||| |r|e|a|d| |||||
-||||| |[|r|e|a|d|-|b|y|t|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|d|_|b|y|.|h|t|m|)| ||||| |r|e|a|d|-|b|y|t|e| ||||| |r|e|a|d|-|b|y|t|e| |||||
-||||| |[|r|e|a|d|-|c|h|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|d|_|c|h|a|.|h|t|m|)| ||||| |r|e|a|d|-|c|h|a|r| ||||| |r|e|a|d|-|c|h|a|r| |||||
-||||| |[|r|e|a|d|-|c|h|a|r|-|n|o|-|h|a|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|d|_|c|_|1|.|h|t|m|)| ||||| |r|e|a|d|-|c|h|a|r|-|n|o|-|h|a|n|g| ||||| |r|e|a|d|-|c|h|a|r|-|n|o|-|h|a|n|g| |||||
-||||| |[|r|e|a|d|-|d|e|l|i|m|i|t|e|d|-|l|i|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|d|_|d|e|l|.|h|t|m|)| ||||| |r|e|a|d|-|d|e|l|i|m|i|t|e|d|-|l|i|s|t| ||||| |r|e|a|d|-|d|e|l|i|m|i|t|e|d|-|l|i|s|t| |||||
-||||| |[|r|e|a|d|-|f|r|o|m|-|s|t|r|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|d|_|f|r|o|.|h|t|m|)| ||||| |r|e|a|d|-|f|r|o|m|-|s|t|r|i|n|g| ||||| |r|e|a|d|-|f|r|o|m|-|s|t|r|i|n|g| |||||
-||||| |[|r|e|a|d|-|l|i|n|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|d|_|l|i|n|.|h|t|m|)| ||||| |r|e|a|d|-|l|i|n|e| ||||| |r|e|a|d|-|l|i|n|e| |||||
-||||| |[|r|e|a|d|-|p|r|e|s|e|r|v|i|n|g|-|w|h|i|t|e|s|p|a|c|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|d|_|r|d|.|h|t|m|)| ||||| |r|e|a|d|-|p|r|e|s|e|r|v|i|n|g|-|w|h|i|t|e|s|p|a|c|e| ||||| |r|e|a|d|-|p|r|e|s|e|r|v|i|n|g|-|w|h|i|t|e|s|p|a|c|e| |||||
-||||| |[|r|e|a|d|-|s|e|q|u|e|n|c|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|d|_|s|e|q|.|h|t|m|)| ||||| |r|e|a|d|-|s|e|q|u|e|n|c|e| ||||| | |||||
-||||| |[|r|e|a|d|e|r|-|e|r|r|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|r|d|e|r|_|e|.|h|t|m|)| ||||| |r|e|a|d|e|r|-|e|r|r|o|r| ||||| | |||||
-||||| |[|r|e|a|d|t|a|b|l|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|r|d|t|a|b|l|.|h|t|m|)| ||||| |r|e|a|d|t|a|b|l|e| ||||| |r|e|a|d|t|a|b|l|e| |||||
-||||| |[|r|e|a|d|t|a|b|l|e|-|c|a|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|d|t|a|b|l|.|h|t|m|)| ||||| |r|e|a|d|t|a|b|l|e|-|c|a|s|e| ||||| | |||||
-||||| |[|r|e|a|d|t|a|b|l|e|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|d|t|a|_|1|.|h|t|m|)| ||||| |r|e|a|d|t|a|b|l|e|p| ||||| |r|e|a|d|t|a|b|l|e|p| |||||
-||||| |[|r|e|a|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|r|e|a|l|.|h|t|m|)| ||||| |r|e|a|l| ||||| | |||||
-||||| |[|r|e|a|l|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|e|a|l|p|.|h|t|m|)| ||||| |r|e|a|l|p| ||||| | |||||
-||||| |[|r|e|a|l|p|a|r|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|e|a|l|p|a|.|h|t|m|)| ||||| |r|e|a|l|p|a|r|t| ||||| |r|e|a|l|p|a|r|t| |||||
-||||| |[|r|e|d|u|c|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|e|d|u|c|e|.|h|t|m|)| ||||| |r|e|d|u|c|e| ||||| |r|e|d|u|c|e| |||||
-||||| |[|r|e|i|n|i|t|i|a|l|i|z|e|-|i|n|s|t|a|n|c|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|e|i|n|i|t|.|h|t|m|)| ||||| |r|e|i|n|i|t|i|a|l|i|z|e|-|i|n|s|t|a|n|c|e| ||||| | |||||
-||||| |[|r|e|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|m|o|d|_|r|.|h|t|m|)| ||||| |r|e|m| ||||| |r|e|m| |||||
-||||| |[|r|e|m|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|r|e|m|f|.|h|t|m|)| ||||| |r|e|m|f| ||||| |r|e|m|f| |||||
-||||| |[|r|e|m|h|a|s|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|e|m|h|a|s|.|h|t|m|)| ||||| |r|e|m|h|a|s|h| ||||| |r|e|m|h|a|s|h| |||||
-||||| |[|r|e|m|o|v|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|m|_|r|m|.|h|t|m|)| ||||| |r|e|m|o|v|e| ||||| |r|e|m|o|v|e| |||||
-||||| |[|r|e|m|o|v|e|-|d|u|p|l|i|c|a|t|e|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|m|_|d|u|p|.|h|t|m|)| ||||| |r|e|m|o|v|e|-|d|u|p|l|i|c|a|t|e|s| ||||| |r|e|m|o|v|e|-|d|u|p|l|i|c|a|t|e|s| |||||
-||||| |[|r|e|m|o|v|e|-|i|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|m|_|r|m|.|h|t|m|)| ||||| |r|e|m|o|v|e|-|i|f| ||||| |r|e|m|o|v|e|-|i|f| |||||
-||||| |[|r|e|m|o|v|e|-|i|f|-|n|o|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|m|_|r|m|.|h|t|m|)| ||||| |r|e|m|o|v|e|-|i|f|-|n|o|t| ||||| |r|e|m|o|v|e|-|i|f|-|n|o|t| |||||
-||||| |[|r|e|m|o|v|e|-|m|e|t|h|o|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|m|_|m|e|t|.|h|t|m|)| ||||| |r|e|m|o|v|e|-|m|e|t|h|o|d| ||||| | |||||
-||||| |[|r|e|m|p|r|o|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|e|m|p|r|o|.|h|t|m|)| ||||| |r|e|m|p|r|o|p| ||||| |r|e|m|p|r|o|p| |||||
-||||| |[|r|e|n|a|m|e|-|f|i|l|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|n|_|f|i|l|.|h|t|m|)| ||||| |r|e|n|a|m|e|-|f|i|l|e| ||||| |r|e|n|a|m|e|-|f|i|l|e| |||||
-||||| |[|r|e|n|a|m|e|-|p|a|c|k|a|g|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|n|_|p|k|g|.|h|t|m|)| ||||| |r|e|n|a|m|e|-|p|a|c|k|a|g|e| ||||| |r|e|n|a|m|e|-|p|a|c|k|a|g|e| |||||
-||||| |[|r|e|p|l|a|c|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|e|p|l|a|c|.|h|t|m|)| ||||| |r|e|p|l|a|c|e| ||||| |r|e|p|l|a|c|e| |||||
-||||| |[|r|e|q|u|i|r|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|p|r|o|v|i|d|.|h|t|m|)| ||||| |r|e|q|u|i|r|e| ||||| |r|e|q|u|i|r|e| |||||
-||||| |[|r|e|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|e|s|t|.|h|t|m|)| ||||| |r|e|s|t| ||||| |r|e|s|t| |||||
-||||| |[|r|e|s|t|a|r|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|r|s|t|.|h|t|m|)| ||||| |r|e|s|t|a|r|t| ||||| | |||||
-||||| |[|r|e|s|t|a|r|t|-|b|i|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|r|s|t|_|b|i|.|h|t|m|)| ||||| |r|e|s|t|a|r|t|-|b|i|n|d| ||||| | |||||
-||||| |[|r|e|s|t|a|r|t|-|c|a|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|r|s|t|_|c|a|.|h|t|m|)| ||||| |r|e|s|t|a|r|t|-|c|a|s|e| ||||| | |||||
-||||| |[|r|e|s|t|a|r|t|-|n|a|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|s|t|_|n|a|.|h|t|m|)| ||||| |r|e|s|t|a|r|t|-|n|a|m|e| ||||| | |||||
-||||| |[|r|e|t|u|r|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|r|e|t|u|r|n|.|h|t|m|)| ||||| |r|e|t|u|r|n| ||||| |r|e|t|u|r|n| |||||
-||||| |[|r|e|t|u|r|n|-|f|r|o|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|r|e|t|_|f|r|.|h|t|m|)| ||||| |r|e|t|u|r|n|-|f|r|o|m| ||||| |r|e|t|u|r|n|-|f|r|o|m| |||||
-||||| |[|r|e|v|a|p|p|e|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|e|v|a|p|p|.|h|t|m|)| ||||| |r|e|v|a|p|p|e|n|d| ||||| |r|e|v|a|p|p|e|n|d| |||||
-||||| |[|r|e|v|e|r|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|e|v|e|r|s|.|h|t|m|)| ||||| |r|e|v|e|r|s|e| ||||| |r|e|v|e|r|s|e| |||||
-||||| |[|r|o|o|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|o|o|m|.|h|t|m|)| ||||| |r|o|o|m| ||||| |r|o|o|m| |||||
-||||| |[|r|o|t|a|t|e|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|r|o|t|a|t|e|.|h|t|m|)| ||||| |r|o|t|a|t|e|f| ||||| |r|o|t|a|t|e|f| |||||
-||||| |[|r|o|u|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|l|o|o|r|c|.|h|t|m|)| ||||| |r|o|u|n|d| ||||| |r|o|u|n|d| |||||
-||||| |[|r|o|w|-|m|a|j|o|r|-|a|r|e|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|o|w|_|m|a|.|h|t|m|)| ||||| |r|o|w|-|m|a|j|o|r|-|a|r|e|f| ||||| | |||||
-||||| |[|r|p|l|a|c|a|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|p|l|a|c|a|.|h|t|m|)| ||||| |r|p|l|a|c|a| ||||| |r|p|l|a|c|a| |||||
-||||| | ||||| | ||||| |r|p|l|a|c|b|i|t| |||||
-||||| |[|r|p|l|a|c|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|r|p|l|a|c|a|.|h|t|m|)| ||||| |r|p|l|a|c|d| ||||| |r|p|l|a|c|d| |||||
-||||| |[|s|a|f|e|t|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|d|_|o|p|t|i|m|i|.|h|t|m|)| ||||| |s|a|f|e|t|y| ||||| |s|a|f|e|t|y| |||||
-||||| |[|s|a|t|i|s|f|i|e|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|a|t|i|s|f|.|h|t|m|)| ||||| |s|a|t|i|s|f|i|e|s| ||||| |s|a|t|i|s|f|i|e|s| |||||
-||||| |[|s|b|i|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|b|t|_|s|b|.|h|t|m|)| ||||| |s|b|i|t| ||||| |s|b|i|t| |||||
-||||| |[|s|c|a|l|e|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|e|c|_|f|l|.|h|t|m|)| ||||| |s|c|a|l|e|-|f|l|o|a|t| ||||| |s|c|a|l|e|-|f|l|o|a|t| |||||
-||||| |[|s|c|h|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|c|h|a|r|_|.|h|t|m|)| ||||| |s|c|h|a|r| ||||| |s|c|h|a|r| |||||
-||||| |[|s|e|a|r|c|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|e|a|r|c|h|.|h|t|m|)| ||||| |s|e|a|r|c|h| ||||| |s|e|a|r|c|h| |||||
-||||| |[|s|e|c|o|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|r|s|t|c|.|h|t|m|)| ||||| |s|e|c|o|n|d| ||||| |s|e|c|o|n|d| |||||
-||||| |[|s|e|q|u|e|n|c|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|e|q|.|h|t|m|)| ||||| |s|e|q|u|e|n|c|e| ||||| |s|e|q|u|e|n|c|e| |||||
-||||| |[|s|e|r|i|o|u|s|-|c|o|n|d|i|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|s|e|r|i|o|u|.|h|t|m|)| ||||| |s|e|r|i|o|u|s|-|c|o|n|d|i|t|i|o|n| ||||| | |||||
-||||| |[|s|e|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|e|t|.|h|t|m|)| ||||| |s|e|t| ||||| |s|e|t| |||||
-||||| | ||||| | ||||| |s|e|t|-|c|h|a|r|-|b|i|t| |||||
-||||| |[|s|e|t|-|d|i|f|f|e|r|e|n|c|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|e|t|_|d|i|.|h|t|m|)| ||||| |s|e|t|-|d|i|f|f|e|r|e|n|c|e| ||||| |s|e|t|-|d|i|f|f|e|r|e|n|c|e| |||||
-||||| |[|s|e|t|-|d|i|s|p|a|t|c|h|-|m|a|c|r|o|-|c|h|a|r|a|c|t|e|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|e|t|_|_|1|.|h|t|m|)| ||||| |s|e|t|-|d|i|s|p|a|t|c|h|-|m|a|c|r|o|-|c|h|a|r|a|c|t|e|r| ||||| |s|e|t|-|d|i|s|p|a|t|c|h|-|m|a|c|r|o|-|c|h|a|r|a|c|t|e|r| |||||
-||||| |[|s|e|t|-|e|x|c|l|u|s|i|v|e|-|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|e|t|_|e|x|.|h|t|m|)| ||||| |s|e|t|-|e|x|c|l|u|s|i|v|e|-|o|r| ||||| |s|e|t|-|e|x|c|l|u|s|i|v|e|-|o|r| |||||
-||||| |[|s|e|t|-|m|a|c|r|o|-|c|h|a|r|a|c|t|e|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|e|t|_|m|a|.|h|t|m|)| ||||| |s|e|t|-|m|a|c|r|o|-|c|h|a|r|a|c|t|e|r| ||||| |s|e|t|-|m|a|c|r|o|-|c|h|a|r|a|c|t|e|r| |||||
-||||| |[|s|e|t|-|p|p|r|i|n|t|-|d|i|s|p|a|t|c|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|e|t|_|p|p|.|h|t|m|)| ||||| |s|e|t|-|p|p|r|i|n|t|-|d|i|s|p|a|t|c|h| ||||| | |||||
-||||| |[|s|e|t|-|s|y|n|t|a|x|-|f|r|o|m|-|c|h|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|e|t|_|s|y|.|h|t|m|)| ||||| |s|e|t|-|s|y|n|t|a|x|-|f|r|o|m|-|c|h|a|r| ||||| |s|e|t|-|s|y|n|t|a|x|-|f|r|o|m|-|c|h|a|r| |||||
-||||| |[|s|e|t|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|s|e|t|f|.|h|t|m|)| ||||| |s|e|t|f| ||||| |s|e|t|f| |||||
-||||| |[|s|e|t|q|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|s|e|t|q|.|h|t|m|)| ||||| |s|e|t|q| ||||| |s|e|t|q| |||||
-||||| |[|s|e|v|e|n|t|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|r|s|t|c|.|h|t|m|)| ||||| |s|e|v|e|n|t|h| ||||| |s|e|v|e|n|t|h| |||||
-||||| |[|s|h|a|d|o|w|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|h|a|d|o|w|.|h|t|m|)| ||||| |s|h|a|d|o|w| ||||| |s|h|a|d|o|w| |||||
-||||| |[|s|h|a|d|o|w|i|n|g|-|i|m|p|o|r|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|h|d|w|_|i|.|h|t|m|)| ||||| |s|h|a|d|o|w|i|n|g|-|i|m|p|o|r|t| ||||| |s|h|a|d|o|w|i|n|g|-|i|m|p|o|r|t| |||||
-||||| |[|s|h|a|r|e|d|-|i|n|i|t|i|a|l|i|z|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|h|a|r|e|d|.|h|t|m|)| ||||| |s|h|a|r|e|d|-|i|n|i|t|i|a|l|i|z|e| ||||| | |||||
-||||| |[|s|h|i|f|t|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|s|h|i|f|t|f|.|h|t|m|)| ||||| |s|h|i|f|t|f| ||||| |s|h|i|f|t|f| |||||
-||||| |[|s|h|o|r|t|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|h|o|r|t|_|.|h|t|m|)| ||||| |s|h|o|r|t|-|f|l|o|a|t| ||||| |s|h|o|r|t|-|f|l|o|a|t| |||||
-||||| |[|s|h|o|r|t|-|f|l|o|a|t|-|e|p|s|i|l|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|s|h|o|r|t|_|.|h|t|m|)| ||||| |s|h|o|r|t|-|f|l|o|a|t|-|e|p|s|i|l|o|n| ||||| |s|h|o|r|t|-|f|l|o|a|t|-|e|p|s|i|l|o|n| |||||
-||||| |[|s|h|o|r|t|-|f|l|o|a|t|-|n|e|g|a|t|i|v|e|-|e|p|s|i|l|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|s|h|o|r|t|_|.|h|t|m|)| ||||| |s|h|o|r|t|-|f|l|o|a|t|-|n|e|g|a|t|i|v|e|-|e|p|s|i|l|o|n| ||||| |s|h|o|r|t|-|f|l|o|a|t|-|n|e|g|a|t|i|v|e|-|e|p|s|i|l|o|n| |||||
-||||| |[|s|h|o|r|t|-|s|i|t|e|-|n|a|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|h|o|r|t|_|.|h|t|m|)| ||||| |s|h|o|r|t|-|s|i|t|e|-|n|a|m|e| ||||| |s|h|o|r|t|-|s|i|t|e|-|n|a|m|e| |||||
-||||| |[|s|i|g|n|a|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|i|g|n|a|l|.|h|t|m|)| ||||| |s|i|g|n|a|l| ||||| | |||||
-||||| |[|s|i|g|n|e|d|-|b|y|t|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|g|n|_|b|y|.|h|t|m|)| ||||| |s|i|g|n|e|d|-|b|y|t|e| ||||| |s|i|g|n|e|d|-|b|y|t|e| |||||
-||||| |[|s|i|g|n|u|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|i|g|n|u|m|.|h|t|m|)| ||||| |s|i|g|n|u|m| ||||| |s|i|g|n|u|m| |||||
-||||| |[|s|i|m|p|l|e|-|a|r|r|a|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|m|p|_|a|r|.|h|t|m|)| ||||| |s|i|m|p|l|e|-|a|r|r|a|y| ||||| |s|i|m|p|l|e|-|a|r|r|a|y| |||||
-||||| |[|s|i|m|p|l|e|-|b|a|s|e|-|s|t|r|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|m|p|_|b|a|.|h|t|m|)| ||||| |s|i|m|p|l|e|-|b|a|s|e|-|s|t|r|i|n|g| ||||| | |||||
-||||| |[|s|i|m|p|l|e|-|b|i|t|-|v|e|c|t|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|m|p|_|b|t|.|h|t|m|)| ||||| |s|i|m|p|l|e|-|b|i|t|-|v|e|c|t|o|r| ||||| |s|i|m|p|l|e|-|b|i|t|-|v|e|c|t|o|r| |||||
-||||| |[|s|i|m|p|l|e|-|b|i|t|-|v|e|c|t|o|r|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|m|p|_|b|t|.|h|t|m|)| ||||| |s|i|m|p|l|e|-|b|i|t|-|v|e|c|t|o|r|-|p| ||||| |s|i|m|p|l|e|-|b|i|t|-|v|e|c|t|o|r|-|p| |||||
-||||| |[|s|i|m|p|l|e|-|c|o|n|d|i|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|s|m|p|_|c|n|.|h|t|m|)| ||||| |s|i|m|p|l|e|-|c|o|n|d|i|t|i|o|n| ||||| | |||||
-||||| |[|s|i|m|p|l|e|-|c|o|n|d|i|t|i|o|n|-|f|o|r|m|a|t|-|a|r|g|u|m|e|n|t|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|m|p|_|c|n|.|h|t|m|)| ||||| |s|i|m|p|l|e|-|c|o|n|d|i|t|i|o|n|-|f|o|r|m|a|t|-|a|r|g|u|m|e|n|t|s| ||||| | |||||
-||||| |[|s|i|m|p|l|e|-|c|o|n|d|i|t|i|o|n|-|f|o|r|m|a|t|-|c|o|n|t|r|o|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|m|p|_|c|n|.|h|t|m|)| ||||| |s|i|m|p|l|e|-|c|o|n|d|i|t|i|o|n|-|f|o|r|m|a|t|-|c|o|n|t|r|o|l| ||||| | |||||
-||||| |[|s|i|m|p|l|e|-|e|r|r|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|s|m|p|_|e|r|.|h|t|m|)| ||||| |s|i|m|p|l|e|-|e|r|r|o|r| ||||| | |||||
-||||| |[|s|i|m|p|l|e|-|s|t|r|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|m|p|_|s|t|.|h|t|m|)| ||||| |s|i|m|p|l|e|-|s|t|r|i|n|g| ||||| | |||||
-||||| |[|s|i|m|p|l|e|-|s|t|r|i|n|g|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|m|p|_|s|t|.|h|t|m|)| ||||| |s|i|m|p|l|e|-|s|t|r|i|n|g|-|p| ||||| |s|i|m|p|l|e|-|s|t|r|i|n|g|-|p| |||||
-||||| |[|s|i|m|p|l|e|-|t|y|p|e|-|e|r|r|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|s|m|p|_|t|p|.|h|t|m|)| ||||| |s|i|m|p|l|e|-|t|y|p|e|-|e|r|r|o|r| ||||| | |||||
-||||| |[|s|i|m|p|l|e|-|v|e|c|t|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|m|p|_|v|e|.|h|t|m|)| ||||| |s|i|m|p|l|e|-|v|e|c|t|o|r| ||||| |s|i|m|p|l|e|-|v|e|c|t|o|r| |||||
-||||| |[|s|i|m|p|l|e|-|v|e|c|t|o|r|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|m|p|_|v|e|.|h|t|m|)| ||||| |s|i|m|p|l|e|-|v|e|c|t|o|r|-|p| ||||| |s|i|m|p|l|e|-|v|e|c|t|o|r|-|p| |||||
-||||| |[|s|i|m|p|l|e|-|w|a|r|n|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|s|m|p|_|w|a|.|h|t|m|)| ||||| |s|i|m|p|l|e|-|w|a|r|n|i|n|g| ||||| | |||||
-||||| |[|s|i|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|i|n|_|c|.|h|t|m|)| ||||| |s|i|n| ||||| |s|i|n| |||||
-||||| |[|s|i|n|g|l|e|-|f|l|o|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|h|o|r|t|_|.|h|t|m|)| ||||| |s|i|n|g|l|e|-|f|l|o|a|t| ||||| |s|i|n|g|l|e|-|f|l|o|a|t| |||||
-||||| |[|s|i|n|g|l|e|-|f|l|o|a|t|-|e|p|s|i|l|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|s|h|o|r|t|_|.|h|t|m|)| ||||| |s|i|n|g|l|e|-|f|l|o|a|t|-|e|p|s|i|l|o|n| ||||| |s|i|n|g|l|e|-|f|l|o|a|t|-|e|p|s|i|l|o|n| |||||
-||||| |[|s|i|n|g|l|e|-|f|l|o|a|t|-|n|e|g|a|t|i|v|e|-|e|p|s|i|l|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|s|h|o|r|t|_|.|h|t|m|)| ||||| |s|i|n|g|l|e|-|f|l|o|a|t|-|n|e|g|a|t|i|v|e|-|e|p|s|i|l|o|n| ||||| |s|i|n|g|l|e|-|f|l|o|a|t|-|n|e|g|a|t|i|v|e|-|e|p|s|i|l|o|n| |||||
-||||| |[|s|i|n|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|i|n|h|_|.|h|t|m|)| ||||| |s|i|n|h| ||||| |s|i|n|h| |||||
-||||| |[|s|i|x|t|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|r|s|t|c|.|h|t|m|)| ||||| |s|i|x|t|h| ||||| |s|i|x|t|h| |||||
-||||| |[|s|l|e|e|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|l|e|e|p|.|h|t|m|)| ||||| |s|l|e|e|p| ||||| |s|l|e|e|p| |||||
-||||| |[|s|l|o|t|-|b|o|u|n|d|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|l|t|_|b|o|.|h|t|m|)| ||||| |s|l|o|t|-|b|o|u|n|d|p| ||||| | |||||
-||||| |[|s|l|o|t|-|e|x|i|s|t|s|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|l|t|_|e|x|.|h|t|m|)| ||||| |s|l|o|t|-|e|x|i|s|t|s|-|p| ||||| | |||||
-||||| |[|s|l|o|t|-|m|a|k|u|n|b|o|u|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|l|t|_|m|a|.|h|t|m|)| ||||| |s|l|o|t|-|m|a|k|u|n|b|o|u|n|d| ||||| | |||||
-||||| |[|s|l|o|t|-|m|i|s|s|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|l|t|_|m|i|.|h|t|m|)| ||||| |s|l|o|t|-|m|i|s|s|i|n|g| ||||| | |||||
-||||| |[|s|l|o|t|-|u|n|b|o|u|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|l|t|_|u|n|.|h|t|m|)| ||||| |s|l|o|t|-|u|n|b|o|u|n|d| ||||| | |||||
-||||| |[|s|l|o|t|-|v|a|l|u|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|l|t|_|v|a|.|h|t|m|)| ||||| |s|l|o|t|-|v|a|l|u|e| ||||| | |||||
-||||| |[|s|o|f|t|w|a|r|e|-|t|y|p|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|w|_|t|p|c|.|h|t|m|)| ||||| |s|o|f|t|w|a|r|e|-|t|y|p|e| ||||| |s|o|f|t|w|a|r|e|-|t|y|p|e| |||||
-||||| |[|s|o|f|t|w|a|r|e|-|v|e|r|s|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|w|_|t|p|c|.|h|t|m|)| ||||| |s|o|f|t|w|a|r|e|-|v|e|r|s|i|o|n| ||||| |s|o|f|t|w|a|r|e|-|v|e|r|s|i|o|n| |||||
-||||| |[|s|o|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|v|e|r|y|c|.|h|t|m|)| ||||| |s|o|m|e| ||||| |s|o|m|e| |||||
-||||| |[|s|o|r|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|o|r|t|_|.|h|t|m|)| ||||| |s|o|r|t| ||||| |s|o|r|t| |||||
-||||| |[|s|p|a|c|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|d|_|o|p|t|i|m|i|.|h|t|m|)| ||||| |s|p|a|c|e| ||||| |s|p|a|c|e| |||||
-||||| |[|s|p|e|c|i|a|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|d|_|s|p|e|c|i|a|.|h|t|m|)| ||||| |s|p|e|c|i|a|l| ||||| |s|p|e|c|i|a|l| |||||
-||||| | ||||| | ||||| |s|p|e|c|i|a|l|-|f|o|r|m|-|p| |||||
-||||| |[|s|p|e|c|i|a|l|-|o|p|e|r|a|t|o|r|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|p|e|c|i|a|.|h|t|m|)| ||||| |s|p|e|c|i|a|l|-|o|p|e|r|a|t|o|r|-|p| ||||| | |||||
-||||| |[|s|p|e|e|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|d|_|o|p|t|i|m|i|.|h|t|m|)| ||||| |s|p|e|e|d| ||||| |s|p|e|e|d| |||||
-||||| |[|s|q|r|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|q|r|t|_|.|h|t|m|)| ||||| |s|q|r|t| ||||| |s|q|r|t| |||||
-||||| |[|s|t|a|b|l|e|-|s|o|r|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|o|r|t|_|.|h|t|m|)| ||||| |s|t|a|b|l|e|-|s|o|r|t| ||||| |s|t|a|b|l|e|-|s|o|r|t| |||||
-||||| |[|s|t|a|n|d|a|r|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|0|7|_|f|f|b|.|h|t|m|)| ||||| |s|t|a|n|d|a|r|d| ||||| | |||||
-||||| |[|s|t|a|n|d|a|r|d|-|c|h|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|t|d|_|c|h|.|h|t|m|)| ||||| |s|t|a|n|d|a|r|d|-|c|h|a|r| ||||| |s|t|a|n|d|a|r|d|-|c|h|a|r| |||||
-||||| |[|s|t|a|n|d|a|r|d|-|c|h|a|r|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|d|_|c|h|.|h|t|m|)| ||||| |s|t|a|n|d|a|r|d|-|c|h|a|r|-|p| ||||| |s|t|a|n|d|a|r|d|-|c|h|a|r|-|p| |||||
-||||| |[|s|t|a|n|d|a|r|d|-|c|l|a|s|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|t|d|_|c|l|.|h|t|m|)| ||||| |s|t|a|n|d|a|r|d|-|c|l|a|s|s| ||||| | |||||
-||||| |[|s|t|a|n|d|a|r|d|-|g|e|n|e|r|i|c|-|f|u|n|c|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|t|d|_|g|e|.|h|t|m|)| ||||| |s|t|a|n|d|a|r|d|-|g|e|n|e|r|i|c|-|f|u|n|c|t|i|o|n| ||||| | |||||
-||||| |[|s|t|a|n|d|a|r|d|-|m|e|t|h|o|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|t|d|_|m|e|.|h|t|m|)| ||||| |s|t|a|n|d|a|r|d|-|m|e|t|h|o|d| ||||| | |||||
-||||| |[|s|t|a|n|d|a|r|d|-|o|b|j|e|c|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|t|d|_|o|b|.|h|t|m|)| ||||| |s|t|a|n|d|a|r|d|-|o|b|j|e|c|t| ||||| | |||||
-||||| |[|s|t|e|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|s|t|e|p|.|h|t|m|)| ||||| |s|t|e|p| ||||| |s|t|e|p| |||||
-||||| |[|s|t|o|r|a|g|e|-|c|o|n|d|i|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|s|t|o|r|a|g|.|h|t|m|)| ||||| |s|t|o|r|a|g|e|-|c|o|n|d|i|t|i|o|n| ||||| | |||||
-||||| |[|s|t|o|r|e|-|v|a|l|u|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|s|t|o|r|e|_|.|h|t|m|)| ||||| |s|t|o|r|e|-|v|a|l|u|e| ||||| | |||||
-||||| |[|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|t|r|e|a|m|.|h|t|m|)| ||||| |s|t|r|e|a|m| ||||| |s|t|r|e|a|m| |||||
-||||| |[|s|t|r|e|a|m|-|e|l|e|m|e|n|t|-|t|y|p|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|m|_|e|l|.|h|t|m|)| ||||| |s|t|r|e|a|m|-|e|l|e|m|e|n|t|-|t|y|p|e| ||||| |s|t|r|e|a|m|-|e|l|e|m|e|n|t|-|t|y|p|e| |||||
-||||| |[|s|t|r|e|a|m|-|e|r|r|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|s|t|m|_|e|r|.|h|t|m|)| ||||| |s|t|r|e|a|m|-|e|r|r|o|r| ||||| | |||||
-||||| |[|s|t|r|e|a|m|-|e|r|r|o|r|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|m|_|e|r|.|h|t|m|)| ||||| |s|t|r|e|a|m|-|e|r|r|o|r|-|s|t|r|e|a|m| ||||| | |||||
-||||| |[|s|t|r|e|a|m|-|e|x|t|e|r|n|a|l|-|f|o|r|m|a|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|m|_|e|x|.|h|t|m|)| ||||| |s|t|r|e|a|m|-|e|x|t|e|r|n|a|l|-|f|o|r|m|a|t| ||||| | |||||
-||||| |[|s|t|r|e|a|m|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|m|p|.|h|t|m|)| ||||| |s|t|r|e|a|m|p| ||||| |s|t|r|e|a|m|p| |||||
-||||| |[|s|t|r|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|s|t|r|i|n|g|.|h|t|m|)| ||||| |s|t|r|i|n|g| ||||| |s|t|r|i|n|g| |||||
-||||| |[|s|t|r|i|n|g|-|c|a|p|i|t|a|l|i|z|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|_|u|p|.|h|t|m|)| ||||| |s|t|r|i|n|g|-|c|a|p|i|t|a|l|i|z|e| ||||| |s|t|r|i|n|g|-|c|a|p|i|t|a|l|i|z|e| |||||
-||||| | ||||| | ||||| |s|t|r|i|n|g|-|c|h|a|r|-|p| |||||
-||||| |[|s|t|r|i|n|g|-|d|o|w|n|c|a|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|_|u|p|.|h|t|m|)| ||||| |s|t|r|i|n|g|-|d|o|w|n|c|a|s|e| ||||| |s|t|r|i|n|g|-|d|o|w|n|c|a|s|e| |||||
-||||| |[|s|t|r|i|n|g|-|e|q|u|a|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|e|q|_|.|h|t|m|)| ||||| |s|t|r|i|n|g|-|e|q|u|a|l| ||||| |s|t|r|i|n|g|-|e|q|u|a|l| |||||
-||||| |[|s|t|r|i|n|g|-|g|r|e|a|t|e|r|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|e|q|_|.|h|t|m|)| ||||| |s|t|r|i|n|g|-|g|r|e|a|t|e|r|p| ||||| |s|t|r|i|n|g|-|g|r|e|a|t|e|r|p| |||||
-||||| |[|s|t|r|i|n|g|-|l|e|f|t|-|t|r|i|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|_|t|r|.|h|t|m|)| ||||| |s|t|r|i|n|g|-|l|e|f|t|-|t|r|i|m| ||||| |s|t|r|i|n|g|-|l|e|f|t|-|t|r|i|m| |||||
-||||| |[|s|t|r|i|n|g|-|l|e|s|s|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|e|q|_|.|h|t|m|)| ||||| |s|t|r|i|n|g|-|l|e|s|s|p| ||||| |s|t|r|i|n|g|-|l|e|s|s|p| |||||
-||||| |[|s|t|r|i|n|g|-|n|o|t|-|e|q|u|a|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|e|q|_|.|h|t|m|)| ||||| |s|t|r|i|n|g|-|n|o|t|-|e|q|u|a|l| ||||| |s|t|r|i|n|g|-|n|o|t|-|e|q|u|a|l| |||||
-||||| |[|s|t|r|i|n|g|-|n|o|t|-|g|r|e|a|t|e|r|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|e|q|_|.|h|t|m|)| ||||| |s|t|r|i|n|g|-|n|o|t|-|g|r|e|a|t|e|r|p| ||||| |s|t|r|i|n|g|-|n|o|t|-|g|r|e|a|t|e|r|p| |||||
-||||| |[|s|t|r|i|n|g|-|n|o|t|-|l|e|s|s|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|e|q|_|.|h|t|m|)| ||||| |s|t|r|i|n|g|-|n|o|t|-|l|e|s|s|p| ||||| |s|t|r|i|n|g|-|n|o|t|-|l|e|s|s|p| |||||
-||||| |[|s|t|r|i|n|g|-|r|i|g|h|t|-|t|r|i|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|_|t|r|.|h|t|m|)| ||||| |s|t|r|i|n|g|-|r|i|g|h|t|-|t|r|i|m| ||||| |s|t|r|i|n|g|-|r|i|g|h|t|-|t|r|i|m| |||||
-||||| |[|s|t|r|i|n|g|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|t|g|_|s|t|.|h|t|m|)| ||||| |s|t|r|i|n|g|-|s|t|r|e|a|m| ||||| | |||||
-||||| |[|s|t|r|i|n|g|-|t|r|i|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|_|t|r|.|h|t|m|)| ||||| |s|t|r|i|n|g|-|t|r|i|m| ||||| |s|t|r|i|n|g|-|t|r|i|m| |||||
-||||| |[|s|t|r|i|n|g|-|u|p|c|a|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|_|u|p|.|h|t|m|)| ||||| |s|t|r|i|n|g|-|u|p|c|a|s|e| ||||| |s|t|r|i|n|g|-|u|p|c|a|s|e| |||||
-||||| |[|s|t|r|i|n|g|/|=|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|e|q|_|.|h|t|m|)| ||||| |s|t|r|i|n|g|/|=| ||||| |s|t|r|i|n|g|/|=| |||||
-||||| |[|s|t|r|i|n|g|<|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|e|q|_|.|h|t|m|)| ||||| |s|t|r|i|n|g|<| ||||| |s|t|r|i|n|g|<| |||||
-||||| |[|s|t|r|i|n|g|<|=|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|e|q|_|.|h|t|m|)| ||||| |s|t|r|i|n|g|<|=| ||||| |s|t|r|i|n|g|<|=| |||||
-||||| |[|s|t|r|i|n|g|=|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|e|q|_|.|h|t|m|)| ||||| |s|t|r|i|n|g|=| ||||| |s|t|r|i|n|g|=| |||||
-||||| |[|s|t|r|i|n|g|>|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|e|q|_|.|h|t|m|)| ||||| |s|t|r|i|n|g|>| ||||| |s|t|r|i|n|g|>| |||||
-||||| |[|s|t|r|i|n|g|>|=|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|e|q|_|.|h|t|m|)| ||||| |s|t|r|i|n|g|>|=| ||||| |s|t|r|i|n|g|>|=| |||||
-||||| |[|s|t|r|i|n|g|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|t|g|p|.|h|t|m|)| ||||| |s|t|r|i|n|g|p| ||||| |s|t|r|i|n|g|p| |||||
-||||| |[|s|t|r|u|c|t|u|r|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|o|c|u|m|e|.|h|t|m|)| ||||| |s|t|r|u|c|t|u|r|e| ||||| |s|t|r|u|c|t|u|r|e| |||||
-||||| |[|s|t|r|u|c|t|u|r|e|-|c|l|a|s|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|t|u|_|c|l|.|h|t|m|)| ||||| |s|t|r|u|c|t|u|r|e|-|c|l|a|s|s| ||||| | |||||
-||||| |[|s|t|r|u|c|t|u|r|e|-|o|b|j|e|c|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|t|u|_|o|b|.|h|t|m|)| ||||| |s|t|r|u|c|t|u|r|e|-|o|b|j|e|c|t| ||||| | |||||
-||||| |[|s|t|y|l|e|-|w|a|r|n|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|s|t|y|l|e|_|.|h|t|m|)| ||||| |s|t|y|l|e|-|w|a|r|n|i|n|g| ||||| | |||||
-||||| |[|s|u|b|l|i|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|u|b|l|i|s|.|h|t|m|)| ||||| |s|u|b|l|i|s| ||||| |s|u|b|l|i|s| |||||
-||||| |[|s|u|b|s|e|q|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|u|b|s|e|q|.|h|t|m|)| ||||| |s|u|b|s|e|q| ||||| |s|u|b|s|e|q| |||||
-||||| |[|s|u|b|s|e|t|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|u|b|s|e|t|.|h|t|m|)| ||||| |s|u|b|s|e|t|p| ||||| |s|u|b|s|e|t|p| |||||
-||||| |[|s|u|b|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|u|b|s|t|c|.|h|t|m|)| ||||| |s|u|b|s|t| ||||| |s|u|b|s|t| |||||
-||||| |[|s|u|b|s|t|-|i|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|u|b|s|t|c|.|h|t|m|)| ||||| |s|u|b|s|t|-|i|f| ||||| |s|u|b|s|t|-|i|f| |||||
-||||| |[|s|u|b|s|t|-|i|f|-|n|o|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|u|b|s|t|c|.|h|t|m|)| ||||| |s|u|b|s|t|-|i|f|-|n|o|t| ||||| |s|u|b|s|t|-|i|f|-|n|o|t| |||||
-||||| |[|s|u|b|s|t|i|t|u|t|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|b|s|_|s|.|h|t|m|)| ||||| |s|u|b|s|t|i|t|u|t|e| ||||| |s|u|b|s|t|i|t|u|t|e| |||||
-||||| |[|s|u|b|s|t|i|t|u|t|e|-|i|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|b|s|_|s|.|h|t|m|)| ||||| |s|u|b|s|t|i|t|u|t|e|-|i|f| ||||| |s|u|b|s|t|i|t|u|t|e|-|i|f| |||||
-||||| |[|s|u|b|s|t|i|t|u|t|e|-|i|f|-|n|o|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|b|s|_|s|.|h|t|m|)| ||||| |s|u|b|s|t|i|t|u|t|e|-|i|f|-|n|o|t| ||||| |s|u|b|s|t|i|t|u|t|e|-|i|f|-|n|o|t| |||||
-||||| |[|s|u|b|t|y|p|e|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|u|b|t|p|p|.|h|t|m|)| ||||| |s|u|b|t|y|p|e|p| ||||| |s|u|b|t|y|p|e|p| |||||
-||||| |[|s|v|r|e|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|v|r|e|f|.|h|t|m|)| ||||| |s|v|r|e|f| ||||| |s|v|r|e|f| |||||
-||||| |[|s|x|h|a|s|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|x|h|a|s|h|.|h|t|m|)| ||||| |s|x|h|a|s|h| ||||| |s|x|h|a|s|h| |||||
-||||| |[|s|y|m|b|o|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|y|m|b|o|l|.|h|t|m|)| ||||| |s|y|m|b|o|l| ||||| |s|y|m|b|o|l| |||||
-||||| |[|s|y|m|b|o|l|-|f|u|n|c|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|y|m|b|_|1|.|h|t|m|)| ||||| |s|y|m|b|o|l|-|f|u|n|c|t|i|o|n| ||||| |s|y|m|b|o|l|-|f|u|n|c|t|i|o|n| |||||
-||||| |[|s|y|m|b|o|l|-|m|a|c|r|o|l|e|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|s|y|m|b|o|l|.|h|t|m|)| ||||| |s|y|m|b|o|l|-|m|a|c|r|o|l|e|t| ||||| | |||||
-||||| |[|s|y|m|b|o|l|-|n|a|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|y|m|b|_|2|.|h|t|m|)| ||||| |s|y|m|b|o|l|-|n|a|m|e| ||||| |s|y|m|b|o|l|-|n|a|m|e| |||||
-||||| |[|s|y|m|b|o|l|-|p|a|c|k|a|g|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|y|m|b|_|3|.|h|t|m|)| ||||| |s|y|m|b|o|l|-|p|a|c|k|a|g|e| ||||| |s|y|m|b|o|l|-|p|a|c|k|a|g|e| |||||
-||||| |[|s|y|m|b|o|l|-|p|l|i|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|y|m|b|_|4|.|h|t|m|)| ||||| |s|y|m|b|o|l|-|p|l|i|s|t| ||||| |s|y|m|b|o|l|-|p|l|i|s|t| |||||
-||||| |[|s|y|m|b|o|l|-|v|a|l|u|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|y|m|b|_|5|.|h|t|m|)| ||||| |s|y|m|b|o|l|-|v|a|l|u|e| ||||| |s|y|m|b|o|l|-|v|a|l|u|e| |||||
-||||| |[|s|y|m|b|o|l|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|y|m|b|o|l|.|h|t|m|)| ||||| |s|y|m|b|o|l|p| ||||| |s|y|m|b|o|l|p| |||||
-||||| |[|s|y|n|o|n|y|m|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|s|y|n|_|s|t|.|h|t|m|)| ||||| |s|y|n|o|n|y|m|-|s|t|r|e|a|m| ||||| | |||||
-||||| |[|s|y|n|o|n|y|m|-|s|t|r|e|a|m|-|s|y|m|b|o|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|y|n|_|s|t|.|h|t|m|)| ||||| |s|y|n|o|n|y|m|-|s|t|r|e|a|m|-|s|y|m|b|o|l| ||||| | |||||
-||||| |[|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|t|.|h|t|m|)| ||||| |t| ||||| |t| |||||
-||||| |[|t|a|g|b|o|d|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|t|a|g|b|o|d|.|h|t|m|)| ||||| |t|a|g|b|o|d|y| ||||| |t|a|g|b|o|d|y| |||||
-||||| |[|t|a|i|l|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|l|d|i|f|f|c|.|h|t|m|)| ||||| |t|a|i|l|p| ||||| |t|a|i|l|p| |||||
-||||| |[|t|a|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|i|n|_|c|.|h|t|m|)| ||||| |t|a|n| ||||| |t|a|n| |||||
-||||| |[|t|a|n|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|i|n|h|_|.|h|t|m|)| ||||| |t|a|n|h| ||||| |t|a|n|h| |||||
-||||| |[|t|e|n|t|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|r|s|t|c|.|h|t|m|)| ||||| |t|e|n|t|h| ||||| |t|e|n|t|h| |||||
-||||| |[|t|e|r|p|r|i|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|t|e|r|p|r|i|.|h|t|m|)| ||||| |t|e|r|p|r|i| ||||| |t|e|r|p|r|i| |||||
-||||| |[|t|h|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|t|h|e|.|h|t|m|)| ||||| |t|h|e| ||||| |t|h|e| |||||
-||||| |[|t|h|i|r|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|i|r|s|t|c|.|h|t|m|)| ||||| |t|h|i|r|d| ||||| |t|h|i|r|d| |||||
-||||| |[|t|h|r|o|w|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|t|h|r|o|w|.|h|t|m|)| ||||| |t|h|r|o|w| ||||| |t|h|r|o|w| |||||
-||||| |[|t|i|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|t|i|m|e|.|h|t|m|)| ||||| |t|i|m|e| ||||| |t|i|m|e| |||||
-||||| |[|t|r|a|c|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|t|r|a|c|e|c|.|h|t|m|)| ||||| |t|r|a|c|e| ||||| |t|r|a|c|e| |||||
-||||| |[|t|r|a|n|s|l|a|t|e|-|l|o|g|i|c|a|l|-|p|a|t|h|n|a|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|t|r|_|l|o|g|.|h|t|m|)| ||||| |t|r|a|n|s|l|a|t|e|-|l|o|g|i|c|a|l|-|p|a|t|h|n|a|m|e| ||||| | |||||
-||||| |[|t|r|a|n|s|l|a|t|e|-|p|a|t|h|n|a|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|t|r|_|p|n|.|h|t|m|)| ||||| |t|r|a|n|s|l|a|t|e|-|p|a|t|h|n|a|m|e| ||||| | |||||
-||||| |[|t|r|e|e|-|e|q|u|a|l|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|t|r|e|e|_|e|.|h|t|m|)| ||||| |t|r|e|e|-|e|q|u|a|l| ||||| |t|r|e|e|-|e|q|u|a|l| |||||
-||||| |[|t|r|u|e|n|a|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|t|n|.|h|t|m|)| ||||| |t|r|u|e|n|a|m|e| ||||| |t|r|u|e|n|a|m|e| |||||
-||||| |[|t|r|u|n|c|a|t|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|f|l|o|o|r|c|.|h|t|m|)| ||||| |t|r|u|n|c|a|t|e| ||||| |t|r|u|n|c|a|t|e| |||||
-||||| |[|t|w|o|-|w|a|y|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|t|w|o|_|w|a|.|h|t|m|)| ||||| |t|w|o|-|w|a|y|-|s|t|r|e|a|m| ||||| | |||||
-||||| |[|t|w|o|-|w|a|y|-|s|t|r|e|a|m|-|i|n|p|u|t|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|t|w|o|_|w|a|.|h|t|m|)| ||||| |t|w|o|-|w|a|y|-|s|t|r|e|a|m|-|i|n|p|u|t|-|s|t|r|e|a|m| ||||| | |||||
-||||| |[|t|w|o|-|w|a|y|-|s|t|r|e|a|m|-|o|u|t|p|u|t|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|t|w|o|_|w|a|.|h|t|m|)| ||||| |t|w|o|-|w|a|y|-|s|t|r|e|a|m|-|o|u|t|p|u|t|-|s|t|r|e|a|m| ||||| | |||||
-||||| |[|t|y|p|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|t|y|p|e|.|h|t|m|)| ||||| |t|y|p|e| ||||| |t|y|p|e| |||||
-||||| |[|t|y|p|e|-|e|r|r|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|t|p|_|e|r|r|.|h|t|m|)| ||||| |t|y|p|e|-|e|r|r|o|r| ||||| | |||||
-||||| |[|t|y|p|e|-|e|r|r|o|r|-|d|a|t|u|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|t|p|_|e|r|r|.|h|t|m|)| ||||| |t|y|p|e|-|e|r|r|o|r|-|d|a|t|u|m| ||||| | |||||
-||||| |[|t|y|p|e|-|e|r|r|o|r|-|e|x|p|e|c|t|e|d|-|t|y|p|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|t|p|_|e|r|r|.|h|t|m|)| ||||| |t|y|p|e|-|e|r|r|o|r|-|e|x|p|e|c|t|e|d|-|t|y|p|e| ||||| | |||||
-||||| |[|t|y|p|e|-|o|f|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|t|p|_|o|f|.|h|t|m|)| ||||| |t|y|p|e|-|o|f| ||||| |t|y|p|e|-|o|f| |||||
-||||| |[|t|y|p|e|c|a|s|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|t|p|c|a|s|e|.|h|t|m|)| ||||| |t|y|p|e|c|a|s|e| ||||| |t|y|p|e|c|a|s|e| |||||
-||||| |[|t|y|p|e|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|t|y|p|e|p|.|h|t|m|)| ||||| |t|y|p|e|p| ||||| |t|y|p|e|p| |||||
-||||| |[|u|n|b|o|u|n|d|-|s|l|o|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|u|n|b|o|u|n|.|h|t|m|)| ||||| |u|n|b|o|u|n|d|-|s|l|o|t| ||||| | |||||
-||||| |[|u|n|b|o|u|n|d|-|s|l|o|t|-|i|n|s|t|a|n|c|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|u|n|b|o|u|n|.|h|t|m|)| ||||| |u|n|b|o|u|n|d|-|s|l|o|t|-|i|n|s|t|a|n|c|e| ||||| | |||||
-||||| |[|u|n|b|o|u|n|d|-|v|a|r|i|a|b|l|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|u|n|b|o|_|1|.|h|t|m|)| ||||| |u|n|b|o|u|n|d|-|v|a|r|i|a|b|l|e| ||||| | |||||
-||||| |[|u|n|d|e|f|i|n|e|d|-|f|u|n|c|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|u|n|d|e|f|i|.|h|t|m|)| ||||| |u|n|d|e|f|i|n|e|d|-|f|u|n|c|t|i|o|n| ||||| | |||||
-||||| |[|u|n|e|x|p|o|r|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|u|n|e|x|p|o|.|h|t|m|)| ||||| |u|n|e|x|p|o|r|t| ||||| |u|n|e|x|p|o|r|t| |||||
-||||| |[|u|n|i|n|t|e|r|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|u|n|i|n|t|e|.|h|t|m|)| ||||| |u|n|i|n|t|e|r|n| ||||| |u|n|i|n|t|e|r|n| |||||
-||||| |[|u|n|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|u|n|i|o|n|c|.|h|t|m|)| ||||| |u|n|i|o|n| ||||| |u|n|i|o|n| |||||
-||||| |[|u|n|l|e|s|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|w|h|e|n|_|.|h|t|m|)| ||||| |u|n|l|e|s|s| ||||| |u|n|l|e|s|s| |||||
-||||| |[|u|n|r|e|a|d|-|c|h|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|u|n|r|d|_|c|.|h|t|m|)| ||||| |u|n|r|e|a|d|-|c|h|a|r| ||||| |u|n|r|e|a|d|-|c|h|a|r| |||||
-||||| |[|u|n|s|i|g|n|e|d|-|b|y|t|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|t|_|u|n|s|g|n|_|.|h|t|m|)| ||||| |u|n|s|i|g|n|e|d|-|b|y|t|e| ||||| |u|n|s|i|g|n|e|d|-|b|y|t|e| |||||
-||||| |[|u|n|t|r|a|c|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|t|r|a|c|e|c|.|h|t|m|)| ||||| |u|n|t|r|a|c|e| ||||| |u|n|t|r|a|c|e| |||||
-||||| |[|u|n|u|s|e|-|p|a|c|k|a|g|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|u|n|u|s|e|_|.|h|t|m|)| ||||| |u|n|u|s|e|-|p|a|c|k|a|g|e| ||||| |u|n|u|s|e|-|p|a|c|k|a|g|e| |||||
-||||| |[|u|n|w|i|n|d|-|p|r|o|t|e|c|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|u|n|w|i|n|d|.|h|t|m|)| ||||| |u|n|w|i|n|d|-|p|r|o|t|e|c|t| ||||| |u|n|w|i|n|d|-|p|r|o|t|e|c|t| |||||
-||||| |[|u|p|d|a|t|e|-|i|n|s|t|a|n|c|e|-|f|o|r|-|d|i|f|f|e|r|e|n|t|-|c|l|a|s|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|u|p|d|a|t|e|.|h|t|m|)| ||||| |u|p|d|a|t|e|-|i|n|s|t|a|n|c|e|-|f|o|r|-|d|i|f|f|e|r|e|n|t|-|c|l|a|s|s| ||||| | |||||
-||||| |[|u|p|d|a|t|e|-|i|n|s|t|a|n|c|e|-|f|o|r|-|r|e|d|e|f|i|n|e|d|-|c|l|a|s|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|u|p|d|a|_|1|.|h|t|m|)| ||||| |u|p|d|a|t|e|-|i|n|s|t|a|n|c|e|-|f|o|r|-|r|e|d|e|f|i|n|e|d|-|c|l|a|s|s| ||||| | |||||
-||||| |[|u|p|g|r|a|d|e|d|-|a|r|r|a|y|-|e|l|e|m|e|n|t|-|t|y|p|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|u|p|g|r|_|1|.|h|t|m|)| ||||| |u|p|g|r|a|d|e|d|-|a|r|r|a|y|-|e|l|e|m|e|n|t|-|t|y|p|e| ||||| | |||||
-||||| |[|u|p|g|r|a|d|e|d|-|c|o|m|p|l|e|x|-|p|a|r|t|-|t|y|p|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|u|p|g|r|a|d|.|h|t|m|)| ||||| |u|p|g|r|a|d|e|d|-|c|o|m|p|l|e|x|-|p|a|r|t|-|t|y|p|e| ||||| | |||||
-||||| |[|u|p|p|e|r|-|c|a|s|e|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|u|p|p|e|r|_|.|h|t|m|)| ||||| |u|p|p|e|r|-|c|a|s|e|-|p| ||||| |u|p|p|e|r|-|c|a|s|e|-|p| |||||
-||||| |[|u|s|e|-|p|a|c|k|a|g|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|u|s|e|_|p|k|.|h|t|m|)| ||||| |u|s|e|-|p|a|c|k|a|g|e| ||||| |u|s|e|-|p|a|c|k|a|g|e| |||||
-||||| |[|u|s|e|-|v|a|l|u|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|u|s|e|_|v|a|.|h|t|m|)| ||||| |u|s|e|-|v|a|l|u|e| ||||| | |||||
-||||| |[|u|s|e|r|-|h|o|m|e|d|i|r|-|p|a|t|h|n|a|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|u|s|e|r|_|h|.|h|t|m|)| ||||| |u|s|e|r|-|h|o|m|e|d|i|r|-|p|a|t|h|n|a|m|e| ||||| |u|s|e|r|-|h|o|m|e|d|i|r|-|p|a|t|h|n|a|m|e| |||||
-||||| |[|v|a|l|u|e|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|v|a|l|u|e|s|.|h|t|m|)| ||||| |v|a|l|u|e|s| ||||| |v|a|l|u|e|s| |||||
-||||| |[|v|a|l|u|e|s|-|l|i|s|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|v|a|l|s|_|l|.|h|t|m|)| ||||| |v|a|l|u|e|s|-|l|i|s|t| ||||| |v|a|l|u|e|s|-|l|i|s|t| |||||
-||||| |[|v|a|r|i|a|b|l|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|d|o|c|u|m|e|.|h|t|m|)| ||||| |v|a|r|i|a|b|l|e| ||||| |v|a|r|i|a|b|l|e| |||||
-||||| |[|v|e|c|t|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|v|e|c|t|o|r|.|h|t|m|)| ||||| |v|e|c|t|o|r| ||||| |v|e|c|t|o|r| |||||
-||||| |[|v|e|c|t|o|r|-|p|o|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|v|e|c|_|p|o|.|h|t|m|)| ||||| |v|e|c|t|o|r|-|p|o|p| ||||| |v|e|c|t|o|r|-|p|o|p| |||||
-||||| |[|v|e|c|t|o|r|-|p|u|s|h|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|v|e|c|_|p|s|.|h|t|m|)| ||||| |v|e|c|t|o|r|-|p|u|s|h| ||||| |v|e|c|t|o|r|-|p|u|s|h| |||||
-||||| |[|v|e|c|t|o|r|-|p|u|s|h|-|e|x|t|e|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|v|e|c|_|p|s|.|h|t|m|)| ||||| |v|e|c|t|o|r|-|p|u|s|h|-|e|x|t|e|n|d| ||||| |v|e|c|t|o|r|-|p|u|s|h|-|e|x|t|e|n|d| |||||
-||||| |[|v|e|c|t|o|r|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|v|e|c|p|.|h|t|m|)| ||||| |v|e|c|t|o|r|p| ||||| |v|e|c|t|o|r|p| |||||
-||||| |[|w|a|r|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|w|a|r|n|.|h|t|m|)| ||||| |w|a|r|n| ||||| |w|a|r|n| |||||
-||||| |[|w|a|r|n|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|e|_|w|a|r|n|i|n|.|h|t|m|)| ||||| |w|a|r|n|i|n|g| ||||| | |||||
-||||| |[|w|h|e|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|w|h|e|n|_|.|h|t|m|)| ||||| |w|h|e|n| ||||| |w|h|e|n| |||||
-||||| |[|w|i|l|d|-|p|a|t|h|n|a|m|e|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|w|i|l|d|_|p|.|h|t|m|)| ||||| |w|i|l|d|-|p|a|t|h|n|a|m|e|-|p| ||||| | |||||
-||||| |[|w|i|t|h|-|a|c|c|e|s|s|o|r|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|w|_|a|c|c|e|.|h|t|m|)| ||||| |w|i|t|h|-|a|c|c|e|s|s|o|r|s| ||||| | |||||
-||||| |[|w|i|t|h|-|c|o|m|p|i|l|a|t|i|o|n|-|u|n|i|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|w|_|c|o|m|p|.|h|t|m|)| ||||| |w|i|t|h|-|c|o|m|p|i|l|a|t|i|o|n|-|u|n|i|t| ||||| | |||||
-||||| |[|w|i|t|h|-|c|o|n|d|i|t|i|o|n|-|r|e|s|t|a|r|t|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|w|_|c|n|d|_|.|h|t|m|)| ||||| |w|i|t|h|-|c|o|n|d|i|t|i|o|n|-|r|e|s|t|a|r|t|s| ||||| | |||||
-||||| |[|w|i|t|h|-|h|a|s|h|-|t|a|b|l|e|-|i|t|e|r|a|t|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|w|_|h|a|s|h|.|h|t|m|)| ||||| |w|i|t|h|-|h|a|s|h|-|t|a|b|l|e|-|i|t|e|r|a|t|o|r| ||||| | |||||
-||||| |[|w|i|t|h|-|i|n|p|u|t|-|f|r|o|m|-|s|t|r|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|w|_|i|n|_|f|.|h|t|m|)| ||||| |w|i|t|h|-|i|n|p|u|t|-|f|r|o|m|-|s|t|r|i|n|g| ||||| |w|i|t|h|-|i|n|p|u|t|-|f|r|o|m|-|s|t|r|i|n|g| |||||
-||||| |[|w|i|t|h|-|o|p|e|n|-|f|i|l|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|w|_|o|p|e|n|.|h|t|m|)| ||||| |w|i|t|h|-|o|p|e|n|-|f|i|l|e| ||||| |w|i|t|h|-|o|p|e|n|-|f|i|l|e| |||||
-||||| |[|w|i|t|h|-|o|p|e|n|-|s|t|r|e|a|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|w|_|o|p|_|1|.|h|t|m|)| ||||| |w|i|t|h|-|o|p|e|n|-|s|t|r|e|a|m| ||||| |w|i|t|h|-|o|p|e|n|-|s|t|r|e|a|m| |||||
-||||| |[|w|i|t|h|-|o|u|t|p|u|t|-|t|o|-|s|t|r|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|w|_|o|u|t|_|.|h|t|m|)| ||||| |w|i|t|h|-|o|u|t|p|u|t|-|t|o|-|s|t|r|i|n|g| ||||| |w|i|t|h|-|o|u|t|p|u|t|-|t|o|-|s|t|r|i|n|g| |||||
-||||| |[|w|i|t|h|-|p|a|c|k|a|g|e|-|i|t|e|r|a|t|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|w|_|p|k|g|_|.|h|t|m|)| ||||| |w|i|t|h|-|p|a|c|k|a|g|e|-|i|t|e|r|a|t|o|r| ||||| | |||||
-||||| |[|w|i|t|h|-|s|i|m|p|l|e|-|r|e|s|t|a|r|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|w|_|s|m|p|_|.|h|t|m|)| ||||| |w|i|t|h|-|s|i|m|p|l|e|-|r|e|s|t|a|r|t| ||||| | |||||
-||||| |[|w|i|t|h|-|s|l|o|t|s|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|w|_|s|l|t|s|.|h|t|m|)| ||||| |w|i|t|h|-|s|l|o|t|s| ||||| | |||||
-||||| |[|w|i|t|h|-|s|t|a|n|d|a|r|d|-|i|o|-|s|y|n|t|a|x|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|m|_|w|_|s|t|d|_|.|h|t|m|)| ||||| |w|i|t|h|-|s|t|a|n|d|a|r|d|-|i|o|-|s|y|n|t|a|x| ||||| | |||||
-||||| |[|w|r|i|t|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|w|r|_|p|r|.|h|t|m|)| ||||| |w|r|i|t|e| ||||| |w|r|i|t|e| |||||
-||||| |[|w|r|i|t|e|-|b|y|t|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|w|r|_|b|y|.|h|t|m|)| ||||| |w|r|i|t|e|-|b|y|t|e| ||||| |w|r|i|t|e|-|b|y|t|e| |||||
-||||| |[|w|r|i|t|e|-|c|h|a|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|w|r|_|c|h|a|.|h|t|m|)| ||||| |w|r|i|t|e|-|c|h|a|r| ||||| |w|r|i|t|e|-|c|h|a|r| |||||
-||||| |[|w|r|i|t|e|-|l|i|n|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|w|r|_|s|t|g|.|h|t|m|)| ||||| |w|r|i|t|e|-|l|i|n|e| ||||| |w|r|i|t|e|-|l|i|n|e| |||||
-||||| |[|w|r|i|t|e|-|s|e|q|u|e|n|c|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|w|r|_|s|e|q|.|h|t|m|)| ||||| |w|r|i|t|e|-|s|e|q|u|e|n|c|e| ||||| | |||||
-||||| |[|w|r|i|t|e|-|s|t|r|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|w|r|_|s|t|g|.|h|t|m|)| ||||| |w|r|i|t|e|-|s|t|r|i|n|g| ||||| |w|r|i|t|e|-|s|t|r|i|n|g| |||||
-||||| |[|w|r|i|t|e|-|t|o|-|s|t|r|i|n|g|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|w|r|_|t|o|_|.|h|t|m|)| ||||| |w|r|i|t|e|-|t|o|-|s|t|r|i|n|g| ||||| |w|r|i|t|e|-|t|o|-|s|t|r|i|n|g| |||||
-||||| |[|y|-|o|r|-|n|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|y|_|o|r|_|n|.|h|t|m|)| ||||| |y|-|o|r|-|n|-|p| ||||| |y|-|o|r|-|n|-|p| |||||
-||||| |[|y|e|s|-|o|r|-|n|o|-|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|y|_|o|r|_|n|.|h|t|m|)| ||||| |y|e|s|-|o|r|-|n|o|-|p| ||||| |y|e|s|-|o|r|-|n|o|-|p| |||||
-||||| |[|z|e|r|o|p|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|z|e|r|o|p|.|h|t|m|)| ||||| |z|e|r|o|p| ||||| |z|e|r|o|p| |||||
-|
+| ANSI-CL | CLtL2 | CLtL1 |
+| [&allow-other-keys](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) | &allow-other-keys | &allow-other-keys |
+| [&aux](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) | &aux | &aux |
+| [&body](http://www.lispworks.com/reference/HyperSpec/Body/03_dd.htm) | &body | &body |
+| [&environment](http://www.lispworks.com/reference/HyperSpec/Body/03_dd.htm) | &environment | &environment |
+| [&key](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) | &key | &key |
+| [&optional](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) | &optional | &optional |
+| [&rest](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) | &rest | &rest |
+| [&whole](http://www.lispworks.com/reference/HyperSpec/Body/03_dd.htm) | &whole | &whole |
+| [*](http://www.lispworks.com/reference/HyperSpec/Body/a_st.htm) | * | * |
+| [*](http://www.lispworks.com/reference/HyperSpec/Body/a_st.htm) | * | * |
+| [**](http://www.lispworks.com/reference/HyperSpec/Body/v__stst_.htm) | ** | ** |
+| [***](http://www.lispworks.com/reference/HyperSpec/Body/v__stst_.htm) | *** | *** |
+|  |  | *applyhook* |
+| [*break-on-signals*](http://www.lispworks.com/reference/HyperSpec/Body/v_break_.htm) | *break-on-signals* |  |
+|  |  | *break-on-warnings* |
+| [*compile-file-pathname*](http://www.lispworks.com/reference/HyperSpec/Body/v_cmp_fi.htm) | *compile-file-pathname* |  |
+| [*compile-file-truename*](http://www.lispworks.com/reference/HyperSpec/Body/v_cmp_fi.htm) | *compile-file-truename* |  |
+| [*compile-print*](http://www.lispworks.com/reference/HyperSpec/Body/v_cmp_pr.htm) | *compile-print* |  |
+| [*compile-verbose*](http://www.lispworks.com/reference/HyperSpec/Body/v_cmp_pr.htm) | *compile-verbose* |  |
+| [*debug-io*](http://www.lispworks.com/reference/HyperSpec/Body/v_debug_.htm) | *debug-io* | *debug-io* |
+| [*debugger-hook*](http://www.lispworks.com/reference/HyperSpec/Body/v_debugg.htm) | *debugger-hook* |  |
+| [*default-pathname-defaults*](http://www.lispworks.com/reference/HyperSpec/Body/v_defaul.htm) | *default-pathname-defaults* | *default-pathname-defaults* |
+| [*error-output*](http://www.lispworks.com/reference/HyperSpec/Body/v_debug_.htm) | *error-output* | *error-output* |
+|  |  | *evalhook* |
+| [*features*](http://www.lispworks.com/reference/HyperSpec/Body/v_featur.htm) | *features* | *features* |
+| [*gensym-counter*](http://www.lispworks.com/reference/HyperSpec/Body/v_gensym.htm) | *gensym-counter* |  |
+| [*load-pathname*](http://www.lispworks.com/reference/HyperSpec/Body/v_ld_pns.htm) | *load-pathname* |  |
+| [*load-print*](http://www.lispworks.com/reference/HyperSpec/Body/v_ld_prs.htm) | *load-print* |  |
+| [*load-truename*](http://www.lispworks.com/reference/HyperSpec/Body/v_ld_pns.htm) | *load-truename* |  |
+| [*load-verbose*](http://www.lispworks.com/reference/HyperSpec/Body/v_ld_prs.htm) | *load-verbose* | *load-verbose* |
+| [*macroexpand-hook*](http://www.lispworks.com/reference/HyperSpec/Body/v_mexp_h.htm) | *macroexpand-hook* | *macroexpand-hook* |
+| [*modules*](http://www.lispworks.com/reference/HyperSpec/Body/v_module.htm) | *modules* | *modules* |
+| [*package*](http://www.lispworks.com/reference/HyperSpec/Body/v_pkg.htm) | *package* | *package* |
+| [*print-array*](http://www.lispworks.com/reference/HyperSpec/Body/v_pr_ar.htm) | *print-array* | *print-array* |
+| [*print-base*](http://www.lispworks.com/reference/HyperSpec/Body/v_pr_bas.htm) | *print-base* | *print-base* |
+| [*print-case*](http://www.lispworks.com/reference/HyperSpec/Body/v_pr_cas.htm) | *print-case* | *print-case* |
+| [*print-circle*](http://www.lispworks.com/reference/HyperSpec/Body/v_pr_cir.htm) | *print-circle* | *print-circle* |
+| [*print-escape*](http://www.lispworks.com/reference/HyperSpec/Body/v_pr_esc.htm) | *print-escape* | *print-escape* |
+| [*print-gensym*](http://www.lispworks.com/reference/HyperSpec/Body/v_pr_gen.htm) | *print-gensym* | *print-gensym* |
+| [*print-length*](http://www.lispworks.com/reference/HyperSpec/Body/v_pr_lev.htm) | *print-length* | *print-length* |
+| [*print-level*](http://www.lispworks.com/reference/HyperSpec/Body/v_pr_lev.htm) | *print-level* | *print-level* |
+| [*print-lines*](http://www.lispworks.com/reference/HyperSpec/Body/v_pr_lin.htm) | *print-lines* |  |
+| [*print-miser-width*](http://www.lispworks.com/reference/HyperSpec/Body/v_pr_mis.htm) | *print-miser-width* |  |
+| [*print-pprint-dispatch*](http://www.lispworks.com/reference/HyperSpec/Body/v_pr_ppr.htm) | *print-pprint-dispatch* |  |
+| [*print-pretty*](http://www.lispworks.com/reference/HyperSpec/Body/v_pr_pre.htm) | *print-pretty* | *print-pretty* |
+| [*print-radix*](http://www.lispworks.com/reference/HyperSpec/Body/v_pr_bas.htm) | *print-radix* | *print-radix* |
+| [*print-readably*](http://www.lispworks.com/reference/HyperSpec/Body/v_pr_rda.htm) | *print-readably* |  |
+| [*print-right-margin*](http://www.lispworks.com/reference/HyperSpec/Body/v_pr_rig.htm) | *print-right-margin* |  |
+| [*query-io*](http://www.lispworks.com/reference/HyperSpec/Body/v_debug_.htm) | *query-io* | *query-io* |
+| [*random-state*](http://www.lispworks.com/reference/HyperSpec/Body/v_rnd_st.htm) | *random-state* | *random-state* |
+| [*read-base*](http://www.lispworks.com/reference/HyperSpec/Body/v_rd_bas.htm) | *read-base* | *read-base* |
+| [*read-default-float-format*](http://www.lispworks.com/reference/HyperSpec/Body/v_rd_def.htm) | *read-default-float-format* | *read-default-float-format* |
+| [*read-eval*](http://www.lispworks.com/reference/HyperSpec/Body/v_rd_eva.htm) | *read-eval* |  |
+| [*read-suppress*](http://www.lispworks.com/reference/HyperSpec/Body/v_rd_sup.htm) | *read-suppress* | *read-suppress* |
+| [*readtable*](http://www.lispworks.com/reference/HyperSpec/Body/v_rdtabl.htm) | *readtable* | *readtable* |
+| [*standard-input*](http://www.lispworks.com/reference/HyperSpec/Body/v_debug_.htm) | *standard-input* | *standard-input* |
+| [*standard-output*](http://www.lispworks.com/reference/HyperSpec/Body/v_debug_.htm) | *standard-output* | *standard-output* |
+| [*terminal-io*](http://www.lispworks.com/reference/HyperSpec/Body/v_termin.htm) | *terminal-io* | *terminal-io* |
+| [*trace-output*](http://www.lispworks.com/reference/HyperSpec/Body/v_debug_.htm) | *trace-output* | *trace-output* |
+| [+](http://www.lispworks.com/reference/HyperSpec/Body/a_pl.htm) | + | + |
+| [+](http://www.lispworks.com/reference/HyperSpec/Body/a_pl.htm) | + | + |
+| [++](http://www.lispworks.com/reference/HyperSpec/Body/v_pl_plp.htm) | ++ | ++ |
+| [+++](http://www.lispworks.com/reference/HyperSpec/Body/v_pl_plp.htm) | +++ | +++ |
+| [-](http://www.lispworks.com/reference/HyperSpec/Body/a__.htm) | - | - |
+| [-](http://www.lispworks.com/reference/HyperSpec/Body/a__.htm) | - | - |
+| [/](http://www.lispworks.com/reference/HyperSpec/Body/a_sl.htm) | / | / |
+| [/](http://www.lispworks.com/reference/HyperSpec/Body/a_sl.htm) | / | / |
+| [//](http://www.lispworks.com/reference/HyperSpec/Body/v_sl_sls.htm) | // | // |
+| [///](http://www.lispworks.com/reference/HyperSpec/Body/v_sl_sls.htm) | /// | /// |
+| [/=](http://www.lispworks.com/reference/HyperSpec/Body/f_eq_sle.htm) | /= | /= |
+| [1+](http://www.lispworks.com/reference/HyperSpec/Body/f_1pl_1_.htm) | 1+ | 1+ |
+| [1-](http://www.lispworks.com/reference/HyperSpec/Body/f_1pl_1_.htm) | 1- | 1- |
+| [<](http://www.lispworks.com/reference/HyperSpec/Body/f_eq_sle.htm) | < | < |
+| [<=](http://www.lispworks.com/reference/HyperSpec/Body/f_eq_sle.htm) | <= | <= |
+| [=](http://www.lispworks.com/reference/HyperSpec/Body/f_eq_sle.htm) | = | = |
+| [>](http://www.lispworks.com/reference/HyperSpec/Body/f_eq_sle.htm) | > | > |
+| [>=](http://www.lispworks.com/reference/HyperSpec/Body/f_eq_sle.htm) | >= | >= |
+| [abort](http://www.lispworks.com/reference/HyperSpec/Body/a_abort.htm) | abort |  |
+| [abs](http://www.lispworks.com/reference/HyperSpec/Body/f_abs.htm) | abs | abs |
+| [acons](http://www.lispworks.com/reference/HyperSpec/Body/f_acons.htm) | acons | acons |
+| [acos](http://www.lispworks.com/reference/HyperSpec/Body/f_asin_.htm) | acos | acos |
+| [acosh](http://www.lispworks.com/reference/HyperSpec/Body/f_sinh_.htm) | acosh | acosh |
+| [add-method](http://www.lispworks.com/reference/HyperSpec/Body/f_add_me.htm) | add-method |  |
+| [adjoin](http://www.lispworks.com/reference/HyperSpec/Body/f_adjoin.htm) | adjoin | adjoin |
+| [adjust-array](http://www.lispworks.com/reference/HyperSpec/Body/f_adjust.htm) | adjust-array | adjust-array |
+| [adjustable-array-p](http://www.lispworks.com/reference/HyperSpec/Body/f_adju_1.htm) | adjustable-array-p | adjustable-array-p |
+| [allocate-instance](http://www.lispworks.com/reference/HyperSpec/Body/f_alloca.htm) |  |  |
+| [alpha-char-p](http://www.lispworks.com/reference/HyperSpec/Body/f_alpha_.htm) | alpha-char-p | alpha-char-p |
+| [alphanumericp](http://www.lispworks.com/reference/HyperSpec/Body/f_alphan.htm) | alphanumericp | alphanumericp |
+| [and](http://www.lispworks.com/reference/HyperSpec/Body/a_and.htm) | and | and |
+| [append](http://www.lispworks.com/reference/HyperSpec/Body/f_append.htm) | append | append |
+| [apply](http://www.lispworks.com/reference/HyperSpec/Body/f_apply.htm) | apply | apply |
+|  |  | applyhook |
+| [apropos](http://www.lispworks.com/reference/HyperSpec/Body/f_apropo.htm) | apropos | apropos |
+| [apropos-list](http://www.lispworks.com/reference/HyperSpec/Body/f_apropo.htm) | apropos-list | apropos-list |
+| [aref](http://www.lispworks.com/reference/HyperSpec/Body/f_aref.htm) | aref | aref |
+| [arithmetic-error](http://www.lispworks.com/reference/HyperSpec/Body/e_arithm.htm) | arithmetic-error |  |
+| [arithmetic-error-operands](http://www.lispworks.com/reference/HyperSpec/Body/f_arithm.htm) | arithmetic-error-operands |  |
+| [arithmetic-error-operation](http://www.lispworks.com/reference/HyperSpec/Body/f_arithm.htm) | arithmetic-error-operation |  |
+| [array](http://www.lispworks.com/reference/HyperSpec/Body/t_array.htm) | array | array |
+| [array-dimension](http://www.lispworks.com/reference/HyperSpec/Body/f_ar_dim.htm) | array-dimension | array-dimension |
+| [array-dimension-limit](http://www.lispworks.com/reference/HyperSpec/Body/v_ar_dim.htm) | array-dimension-limit | array-dimension-limit |
+| [array-dimensions](http://www.lispworks.com/reference/HyperSpec/Body/f_ar_d_1.htm) | array-dimensions | array-dimensions |
+| [array-displacement](http://www.lispworks.com/reference/HyperSpec/Body/f_ar_dis.htm) | array-displacement |  |
+| [array-element-type](http://www.lispworks.com/reference/HyperSpec/Body/f_ar_ele.htm) | array-element-type | array-element-type |
+| [array-has-fill-pointer-p](http://www.lispworks.com/reference/HyperSpec/Body/f_ar_has.htm) | array-has-fill-pointer-p | array-has-fill-pointer-p |
+| [array-in-bounds-p](http://www.lispworks.com/reference/HyperSpec/Body/f_ar_in_.htm) | array-in-bounds-p | array-in-bounds-p |
+| [array-rank](http://www.lispworks.com/reference/HyperSpec/Body/f_ar_ran.htm) | array-rank | array-rank |
+| [array-rank-limit](http://www.lispworks.com/reference/HyperSpec/Body/v_ar_ran.htm) | array-rank-limit | array-rank-limit |
+| [array-row-major-index](http://www.lispworks.com/reference/HyperSpec/Body/f_ar_row.htm) | array-row-major-index | array-row-major-index |
+| [array-total-size](http://www.lispworks.com/reference/HyperSpec/Body/f_ar_tot.htm) | array-total-size | array-total-size |
+| [array-total-size-limit](http://www.lispworks.com/reference/HyperSpec/Body/v_ar_tot.htm) | array-total-size-limit | array-total-size-limit |
+| [arrayp](http://www.lispworks.com/reference/HyperSpec/Body/f_arrayp.htm) | arrayp | arrayp |
+| [ash](http://www.lispworks.com/reference/HyperSpec/Body/f_ash.htm) | ash | ash |
+| [asin](http://www.lispworks.com/reference/HyperSpec/Body/f_asin_.htm) | asin | asin |
+| [asinh](http://www.lispworks.com/reference/HyperSpec/Body/f_sinh_.htm) | asinh | asinh |
+| [assert](http://www.lispworks.com/reference/HyperSpec/Body/m_assert.htm) | assert | assert |
+| [assoc](http://www.lispworks.com/reference/HyperSpec/Body/f_assocc.htm) | assoc | assoc |
+| [assoc-if](http://www.lispworks.com/reference/HyperSpec/Body/f_assocc.htm) | assoc-if | assoc-if |
+| [assoc-if-not](http://www.lispworks.com/reference/HyperSpec/Body/f_assocc.htm) | assoc-if-not | assoc-if-not |
+| [atan](http://www.lispworks.com/reference/HyperSpec/Body/f_asin_.htm) | atan | atan |
+| [atanh](http://www.lispworks.com/reference/HyperSpec/Body/f_sinh_.htm) | atanh | atanh |
+| [atom](http://www.lispworks.com/reference/HyperSpec/Body/a_atom.htm) | atom | atom |
+| [base-char](http://www.lispworks.com/reference/HyperSpec/Body/t_base_c.htm) | base-char |  |
+| [base-string](http://www.lispworks.com/reference/HyperSpec/Body/t_base_s.htm) | base-string |  |
+| [bignum](http://www.lispworks.com/reference/HyperSpec/Body/t_bignum.htm) | bignum |  |
+| [bit](http://www.lispworks.com/reference/HyperSpec/Body/a_bit.htm) | bit | bit |
+| [bit](http://www.lispworks.com/reference/HyperSpec/Body/a_bit.htm) | bit | bit |
+| [bit-and](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-and | bit-and |
+| [bit-and](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-and | bit-and |
+| [bit-andc1](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-andc1 | bit-andc1 |
+| [bit-andc1](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-andc1 | bit-andc1 |
+| [bit-andc2](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-andc2 | bit-andc2 |
+| [bit-andc2](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-andc2 | bit-andc2 |
+| [bit-eqv](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-eqv | bit-eqv |
+| [bit-eqv](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-eqv | bit-eqv |
+| [bit-ior](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-ior | bit-ior |
+| [bit-ior](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-ior | bit-ior |
+| [bit-nand](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-nand | bit-nand |
+| [bit-nand](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-nand | bit-nand |
+| [bit-nor](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-nor | bit-nor |
+| [bit-nor](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-nor | bit-nor |
+| [bit-not](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-not | bit-not |
+| [bit-not](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-not | bit-not |
+| [bit-orc1](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-orc1 | bit-orc1 |
+| [bit-orc1](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-orc1 | bit-orc1 |
+| [bit-orc2](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-orc2 | bit-orc2 |
+| [bit-orc2](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-orc2 | bit-orc2 |
+| [bit-vector](http://www.lispworks.com/reference/HyperSpec/Body/t_bt_vec.htm) | bit-vector | bit-vector |
+| [bit-vector-p](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_vec.htm) | bit-vector-p | bit-vector-p |
+| [bit-xor](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-xor | bit-xor |
+| [bit-xor](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_and.htm) | bit-xor | bit-xor |
+| [block](http://www.lispworks.com/reference/HyperSpec/Body/s_block.htm) | block | block |
+| [boole](http://www.lispworks.com/reference/HyperSpec/Body/f_boole.htm) | boole | boole |
+| [boole-1](http://www.lispworks.com/reference/HyperSpec/Body/v_b_1_b.htm) | boole-1 | boole-1 |
+| [boole-2](http://www.lispworks.com/reference/HyperSpec/Body/v_b_1_b.htm) | boole-2 | boole-2 |
+| [boole-and](http://www.lispworks.com/reference/HyperSpec/Body/v_b_1_b.htm) | boole-and | boole-and |
+| [boole-andc1](http://www.lispworks.com/reference/HyperSpec/Body/v_b_1_b.htm) | boole-andc1 | boole-andc1 |
+| [boole-andc2](http://www.lispworks.com/reference/HyperSpec/Body/v_b_1_b.htm) | boole-andc2 | boole-andc2 |
+| [boole-c1](http://www.lispworks.com/reference/HyperSpec/Body/v_b_1_b.htm) | boole-c1 | boole-c1 |
+| [boole-c2](http://www.lispworks.com/reference/HyperSpec/Body/v_b_1_b.htm) | boole-c2 | boole-c2 |
+| [boole-clr](http://www.lispworks.com/reference/HyperSpec/Body/v_b_1_b.htm) | boole-clr | boole-clr |
+| [boole-eqv](http://www.lispworks.com/reference/HyperSpec/Body/v_b_1_b.htm) | boole-eqv | boole-eqv |
+| [boole-ior](http://www.lispworks.com/reference/HyperSpec/Body/v_b_1_b.htm) | boole-ior | boole-ior |
+| [boole-nand](http://www.lispworks.com/reference/HyperSpec/Body/v_b_1_b.htm) | boole-nand | boole-nand |
+| [boole-nor](http://www.lispworks.com/reference/HyperSpec/Body/v_b_1_b.htm) | boole-nor | boole-nor |
+| [boole-orc1](http://www.lispworks.com/reference/HyperSpec/Body/v_b_1_b.htm) | boole-orc1 | boole-orc1 |
+| [boole-orc2](http://www.lispworks.com/reference/HyperSpec/Body/v_b_1_b.htm) | boole-orc2 | boole-orc2 |
+| [boole-set](http://www.lispworks.com/reference/HyperSpec/Body/v_b_1_b.htm) | boole-set | boole-set |
+| [boole-xor](http://www.lispworks.com/reference/HyperSpec/Body/v_b_1_b.htm) | boole-xor | boole-xor |
+| [boolean](http://www.lispworks.com/reference/HyperSpec/Body/t_ban.htm) | boolean |  |
+| [both-case-p](http://www.lispworks.com/reference/HyperSpec/Body/f_upper_.htm) | both-case-p | both-case-p |
+| [boundp](http://www.lispworks.com/reference/HyperSpec/Body/f_boundp.htm) | boundp | boundp |
+| [break](http://www.lispworks.com/reference/HyperSpec/Body/f_break.htm) | break | break |
+| [broadcast-stream](http://www.lispworks.com/reference/HyperSpec/Body/t_broadc.htm) | broadcast-stream |  |
+| [broadcast-stream-streams](http://www.lispworks.com/reference/HyperSpec/Body/f_broadc.htm) | broadcast-stream-streams |  |
+| [built-in-class](http://www.lispworks.com/reference/HyperSpec/Body/t_built_.htm) | built-in-class |  |
+| [butlast](http://www.lispworks.com/reference/HyperSpec/Body/f_butlas.htm) | butlast | butlast |
+| [byte](http://www.lispworks.com/reference/HyperSpec/Body/f_by_by.htm) | byte | byte |
+| [byte-position](http://www.lispworks.com/reference/HyperSpec/Body/f_by_by.htm) | byte-position | byte-position |
+| [byte-size](http://www.lispworks.com/reference/HyperSpec/Body/f_by_by.htm) | byte-size | byte-size |
+| [caaaar](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | caaaar | caaaar |
+| [caaadr](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | caaadr | caaadr |
+| [caaar](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | caaar | caaar |
+| [caadar](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | caadar | caadar |
+| [caaddr](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | caaddr | caaddr |
+| [caadr](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | caadr | caadr |
+| [caar](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | caar | caar |
+| [cadaar](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | cadaar | cadaar |
+| [cadadr](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | cadadr | cadadr |
+| [cadar](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | cadar | cadar |
+| [caddar](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | caddar | caddar |
+| [cadddr](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | cadddr | cadddr |
+| [caddr](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | caddr | caddr |
+| [cadr](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | cadr | cadr |
+| [call-arguments-limit](http://www.lispworks.com/reference/HyperSpec/Body/v_call_a.htm) | call-arguments-limit | call-arguments-limit |
+| [call-method](http://www.lispworks.com/reference/HyperSpec/Body/m_call_m.htm) | call-method |  |
+| [call-next-method](http://www.lispworks.com/reference/HyperSpec/Body/f_call_n.htm) | call-next-method |  |
+| [car](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | car | car |
+| [case](http://www.lispworks.com/reference/HyperSpec/Body/m_case_.htm) | case | case |
+| [catch](http://www.lispworks.com/reference/HyperSpec/Body/s_catch.htm) | catch | catch |
+| [ccase](http://www.lispworks.com/reference/HyperSpec/Body/m_case_.htm) | ccase | ccase |
+| [cdaaar](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | cdaaar | cdaaar |
+| [cdaadr](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | cdaadr | cdaadr |
+| [cdaar](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | cdaar | cdaar |
+| [cdadar](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | cdadar | cdadar |
+| [cdaddr](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | cdaddr | cdaddr |
+| [cdadr](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | cdadr | cdadr |
+| [cdar](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | cdar | cdar |
+| [cddaar](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | cddaar | cddaar |
+| [cddadr](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | cddadr | cddadr |
+| [cddar](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | cddar | cddar |
+| [cdddar](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | cdddar | cdddar |
+| [cddddr](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | cddddr | cddddr |
+| [cdddr](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | cdddr | cdddr |
+| [cddr](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | cddr | cddr |
+| [cdr](http://www.lispworks.com/reference/HyperSpec/Body/f_car_c.htm) | cdr | cdr |
+| [ceiling](http://www.lispworks.com/reference/HyperSpec/Body/f_floorc.htm) | ceiling | ceiling |
+| [cell-error](http://www.lispworks.com/reference/HyperSpec/Body/e_cell_e.htm) | cell-error |  |
+| [cell-error-name](http://www.lispworks.com/reference/HyperSpec/Body/f_cell_e.htm) | cell-error-name |  |
+| [cerror](http://www.lispworks.com/reference/HyperSpec/Body/f_cerror.htm) | cerror | cerror |
+| [change-class](http://www.lispworks.com/reference/HyperSpec/Body/f_chg_cl.htm) | change-class |  |
+| [char](http://www.lispworks.com/reference/HyperSpec/Body/f_char_.htm) | char | char |
+|  |  | char-bit |
+|  |  | char-bits |
+|  |  | char-bits-limit |
+| [char-code](http://www.lispworks.com/reference/HyperSpec/Body/f_char_c.htm) | char-code | char-code |
+| [char-code-limit](http://www.lispworks.com/reference/HyperSpec/Body/v_char_c.htm) | char-code-limit | char-code-limit |
+|  |  | char-control-bit |
+| [char-downcase](http://www.lispworks.com/reference/HyperSpec/Body/f_char_u.htm) | char-downcase | char-downcase |
+| [char-equal](http://www.lispworks.com/reference/HyperSpec/Body/f_chareq.htm) | char-equal | char-equal |
+|  |  | char-font |
+|  |  | char-font-limit |
+| [char-greaterp](http://www.lispworks.com/reference/HyperSpec/Body/f_chareq.htm) | char-greaterp | char-greaterp |
+|  |  | char-hyper-bit |
+| [char-int](http://www.lispworks.com/reference/HyperSpec/Body/f_char_i.htm) | char-int | char-int |
+| [char-lessp](http://www.lispworks.com/reference/HyperSpec/Body/f_chareq.htm) | char-lessp | char-lessp |
+|  |  | char-meta-bit |
+| [char-name](http://www.lispworks.com/reference/HyperSpec/Body/f_char_n.htm) | char-name | char-name |
+| [char-not-equal](http://www.lispworks.com/reference/HyperSpec/Body/f_chareq.htm) | char-not-equal | char-not-equal |
+| [char-not-greaterp](http://www.lispworks.com/reference/HyperSpec/Body/f_chareq.htm) | char-not-greaterp | char-not-greaterp |
+| [char-not-lessp](http://www.lispworks.com/reference/HyperSpec/Body/f_chareq.htm) | char-not-lessp | char-not-lessp |
+|  |  | char-super-bit |
+| [char-upcase](http://www.lispworks.com/reference/HyperSpec/Body/f_char_u.htm) | char-upcase | char-upcase |
+| [char/=](http://www.lispworks.com/reference/HyperSpec/Body/f_chareq.htm) | char/= | char/= |
+| [char<](http://www.lispworks.com/reference/HyperSpec/Body/f_chareq.htm) | char< | char< |
+| [char<=](http://www.lispworks.com/reference/HyperSpec/Body/f_chareq.htm) | char<= | char<= |
+| [char=](http://www.lispworks.com/reference/HyperSpec/Body/f_chareq.htm) | char= | char= |
+| [char>](http://www.lispworks.com/reference/HyperSpec/Body/f_chareq.htm) | char> | char> |
+| [char>=](http://www.lispworks.com/reference/HyperSpec/Body/f_chareq.htm) | char>= | char>= |
+| [character](http://www.lispworks.com/reference/HyperSpec/Body/a_ch.htm) | character | character |
+| [characterp](http://www.lispworks.com/reference/HyperSpec/Body/f_chp.htm) | characterp | characterp |
+| [check-type](http://www.lispworks.com/reference/HyperSpec/Body/m_check_.htm) | check-type | check-type |
+| [cis](http://www.lispworks.com/reference/HyperSpec/Body/f_cis.htm) | cis | cis |
+| [class](http://www.lispworks.com/reference/HyperSpec/Body/t_class.htm) | class |  |
+| [class-name](http://www.lispworks.com/reference/HyperSpec/Body/f_class_.htm) | class-name |  |
+| [class-of](http://www.lispworks.com/reference/HyperSpec/Body/f_clas_1.htm) | class-of |  |
+| [clear-input](http://www.lispworks.com/reference/HyperSpec/Body/f_clear_.htm) | clear-input | clear-input |
+| [clear-output](http://www.lispworks.com/reference/HyperSpec/Body/f_finish.htm) | clear-output | clear-output |
+| [close](http://www.lispworks.com/reference/HyperSpec/Body/f_close.htm) | close | close |
+| [clrhash](http://www.lispworks.com/reference/HyperSpec/Body/f_clrhas.htm) | clrhash | clrhash |
+| [code-char](http://www.lispworks.com/reference/HyperSpec/Body/f_code_c.htm) | code-char | code-char |
+| [coerce](http://www.lispworks.com/reference/HyperSpec/Body/f_coerce.htm) | coerce | coerce |
+|  |  | commonp |
+| [compilation-speed](http://www.lispworks.com/reference/HyperSpec/Body/d_optimi.htm) | compilation-speed | compilation-speed |
+| [compile](http://www.lispworks.com/reference/HyperSpec/Body/f_cmp.htm) | compile | compile |
+| [compile-file](http://www.lispworks.com/reference/HyperSpec/Body/f_cmp_fi.htm) | compile-file | compile-file |
+| [compile-file-pathname](http://www.lispworks.com/reference/HyperSpec/Body/f_cmp__1.htm) | compile-file-pathname |  |
+| [compiled-function](http://www.lispworks.com/reference/HyperSpec/Body/t_cmpd_f.htm) | compiled-function | compiled-function |
+| [compiled-function-p](http://www.lispworks.com/reference/HyperSpec/Body/f_cmpd_f.htm) | compiled-function-p | compiled-function-p |
+|  |  | compiler-let |
+| [compiler-macro](http://www.lispworks.com/reference/HyperSpec/Body/f_docume.htm) | compiler-macro |  |
+| [compiler-macro-function](http://www.lispworks.com/reference/HyperSpec/Body/f_cmp_ma.htm) | compiler-macro-function |  |
+| [complement](http://www.lispworks.com/reference/HyperSpec/Body/f_comple.htm) | complement |  |
+| [complex](http://www.lispworks.com/reference/HyperSpec/Body/a_comple.htm) | complex | complex |
+| [complexp](http://www.lispworks.com/reference/HyperSpec/Body/f_comp_3.htm) | complexp | complexp |
+| [compute-applicable-methods](http://www.lispworks.com/reference/HyperSpec/Body/f_comput.htm) | compute-applicable-methods |  |
+| [compute-restarts](http://www.lispworks.com/reference/HyperSpec/Body/f_comp_1.htm) | compute-restarts |  |
+| [concatenate](http://www.lispworks.com/reference/HyperSpec/Body/f_concat.htm) | concatenate | concatenate |
+| [concatenated-stream](http://www.lispworks.com/reference/HyperSpec/Body/t_concat.htm) | concatenated-stream |  |
+| [concatenated-stream-streams](http://www.lispworks.com/reference/HyperSpec/Body/f_conc_1.htm) | concatenated-stream-streams |  |
+| [cond](http://www.lispworks.com/reference/HyperSpec/Body/m_cond.htm) | cond | cond |
+| [condition](http://www.lispworks.com/reference/HyperSpec/Body/e_cnd.htm) | condition |  |
+| [conjugate](http://www.lispworks.com/reference/HyperSpec/Body/f_conjug.htm) | conjugate | conjugate |
+| [cons](http://www.lispworks.com/reference/HyperSpec/Body/a_cons.htm) | cons | cons |
+| [consp](http://www.lispworks.com/reference/HyperSpec/Body/f_consp.htm) | consp | consp |
+| [constantly](http://www.lispworks.com/reference/HyperSpec/Body/f_cons_1.htm) | constantly |  |
+| [constantp](http://www.lispworks.com/reference/HyperSpec/Body/f_consta.htm) | constantp | constantp |
+| [continue](http://www.lispworks.com/reference/HyperSpec/Body/a_contin.htm) | continue |  |
+| [control-error](http://www.lispworks.com/reference/HyperSpec/Body/e_contro.htm) | control-error |  |
+| [copy-alist](http://www.lispworks.com/reference/HyperSpec/Body/f_cp_ali.htm) | copy-alist | copy-alist |
+| [copy-list](http://www.lispworks.com/reference/HyperSpec/Body/f_cp_lis.htm) | copy-list | copy-list |
+| [copy-pprint-dispatch](http://www.lispworks.com/reference/HyperSpec/Body/f_cp_ppr.htm) | copy-pprint-dispatch |  |
+| [copy-readtable](http://www.lispworks.com/reference/HyperSpec/Body/f_cp_rdt.htm) | copy-readtable | copy-readtable |
+| [copy-seq](http://www.lispworks.com/reference/HyperSpec/Body/f_cp_seq.htm) | copy-seq | copy-seq |
+| [copy-structure](http://www.lispworks.com/reference/HyperSpec/Body/f_cp_stu.htm) | copy-structure |  |
+| [copy-symbol](http://www.lispworks.com/reference/HyperSpec/Body/f_cp_sym.htm) | copy-symbol | copy-symbol |
+| [copy-tree](http://www.lispworks.com/reference/HyperSpec/Body/f_cp_tre.htm) | copy-tree | copy-tree |
+| [cos](http://www.lispworks.com/reference/HyperSpec/Body/f_sin_c.htm) | cos | cos |
+| [cosh](http://www.lispworks.com/reference/HyperSpec/Body/f_sinh_.htm) | cosh | cosh |
+| [count](http://www.lispworks.com/reference/HyperSpec/Body/f_countc.htm) | count | count |
+| [count-if](http://www.lispworks.com/reference/HyperSpec/Body/f_countc.htm) | count-if | count-if |
+| [count-if-not](http://www.lispworks.com/reference/HyperSpec/Body/f_countc.htm) | count-if-not | count-if-not |
+| [ctypecase](http://www.lispworks.com/reference/HyperSpec/Body/m_tpcase.htm) | ctypecase | ctypecase |
+| [debug](http://www.lispworks.com/reference/HyperSpec/Body/d_optimi.htm) | debug | debug |
+| [decf](http://www.lispworks.com/reference/HyperSpec/Body/m_incf_.htm) | decf | decf |
+| [declaim](http://www.lispworks.com/reference/HyperSpec/Body/m_declai.htm) | declaim |  |
+| [declaration](http://www.lispworks.com/reference/HyperSpec/Body/d_declar.htm) | declaration | declaration |
+| [declare](http://www.lispworks.com/reference/HyperSpec/Body/s_declar.htm) | declare | declare |
+| [decode-float](http://www.lispworks.com/reference/HyperSpec/Body/f_dec_fl.htm) | decode-float | decode-float |
+| [decode-universal-time](http://www.lispworks.com/reference/HyperSpec/Body/f_dec_un.htm) | decode-universal-time | decode-universal-time |
+| [defclass](http://www.lispworks.com/reference/HyperSpec/Body/m_defcla.htm) | defclass |  |
+| [defconstant](http://www.lispworks.com/reference/HyperSpec/Body/m_defcon.htm) | defconstant | defconstant |
+| [defgeneric](http://www.lispworks.com/reference/HyperSpec/Body/m_defgen.htm) | defgeneric |  |
+| [define-compiler-macro](http://www.lispworks.com/reference/HyperSpec/Body/m_define.htm) | define-compiler-macro |  |
+| [define-condition](http://www.lispworks.com/reference/HyperSpec/Body/m_defi_5.htm) | define-condition |  |
+| [define-method-combination](http://www.lispworks.com/reference/HyperSpec/Body/m_defi_4.htm) | define-method-combination |  |
+| [define-modify-macro](http://www.lispworks.com/reference/HyperSpec/Body/m_defi_2.htm) | define-modify-macro | define-modify-macro |
+| [define-setf-expander](http://www.lispworks.com/reference/HyperSpec/Body/m_defi_3.htm) | define-setf-expander |  |
+|  |  | define-setf-method |
+| [define-symbol-macro](http://www.lispworks.com/reference/HyperSpec/Body/m_defi_1.htm) | define-symbol-macro |  |
+| [defmacro](http://www.lispworks.com/reference/HyperSpec/Body/m_defmac.htm) | defmacro | defmacro |
+| [defmethod](http://www.lispworks.com/reference/HyperSpec/Body/m_defmet.htm) | defmethod |  |
+| [defpackage](http://www.lispworks.com/reference/HyperSpec/Body/m_defpkg.htm) | defpackage |  |
+| [defparameter](http://www.lispworks.com/reference/HyperSpec/Body/m_defpar.htm) | defparameter | defparameter |
+| [defsetf](http://www.lispworks.com/reference/HyperSpec/Body/m_defset.htm) | defsetf | defsetf |
+| [defstruct](http://www.lispworks.com/reference/HyperSpec/Body/m_defstr.htm) | defstruct | defstruct |
+| [deftype](http://www.lispworks.com/reference/HyperSpec/Body/m_deftp.htm) | deftype | deftype |
+| [defun](http://www.lispworks.com/reference/HyperSpec/Body/m_defun.htm) | defun | defun |
+| [defvar](http://www.lispworks.com/reference/HyperSpec/Body/m_defpar.htm) | defvar | defvar |
+| [delete](http://www.lispworks.com/reference/HyperSpec/Body/f_rm_rm.htm) | delete | delete |
+| [delete-duplicates](http://www.lispworks.com/reference/HyperSpec/Body/f_rm_dup.htm) | delete-duplicates | delete-duplicates |
+| [delete-file](http://www.lispworks.com/reference/HyperSpec/Body/f_del_fi.htm) | delete-file | delete-file |
+| [delete-if](http://www.lispworks.com/reference/HyperSpec/Body/f_rm_rm.htm) | delete-if | delete-if |
+| [delete-if-not](http://www.lispworks.com/reference/HyperSpec/Body/f_rm_rm.htm) | delete-if-not | delete-if-not |
+| [delete-package](http://www.lispworks.com/reference/HyperSpec/Body/f_del_pk.htm) | delete-package |  |
+| [denominator](http://www.lispworks.com/reference/HyperSpec/Body/f_numera.htm) | denominator | denominator |
+| [deposit-field](http://www.lispworks.com/reference/HyperSpec/Body/f_deposi.htm) | deposit-field | deposit-field |
+| [describe](http://www.lispworks.com/reference/HyperSpec/Body/f_descri.htm) | describe | describe |
+| [describe-object](http://www.lispworks.com/reference/HyperSpec/Body/f_desc_1.htm) | describe-object |  |
+| [destructuring-bind](http://www.lispworks.com/reference/HyperSpec/Body/m_destru.htm) | destructuring-bind |  |
+| [digit-char](http://www.lispworks.com/reference/HyperSpec/Body/f_digit_.htm) | digit-char | digit-char |
+| [digit-char-p](http://www.lispworks.com/reference/HyperSpec/Body/f_digi_1.htm) | digit-char-p | digit-char-p |
+| [directory](http://www.lispworks.com/reference/HyperSpec/Body/f_dir.htm) | directory | directory |
+| [directory-namestring](http://www.lispworks.com/reference/HyperSpec/Body/f_namest.htm) | directory-namestring | directory-namestring |
+| [disassemble](http://www.lispworks.com/reference/HyperSpec/Body/f_disass.htm) | disassemble | disassemble |
+| [division-by-zero](http://www.lispworks.com/reference/HyperSpec/Body/e_divisi.htm) | division-by-zero |  |
+| [do](http://www.lispworks.com/reference/HyperSpec/Body/m_do_do.htm) | do | do |
+| [do*](http://www.lispworks.com/reference/HyperSpec/Body/m_do_do.htm) | do* | do* |
+| [do-all-symbols](http://www.lispworks.com/reference/HyperSpec/Body/m_do_sym.htm) | do-all-symbols | do-all-symbols |
+| [do-external-symbols](http://www.lispworks.com/reference/HyperSpec/Body/m_do_sym.htm) | do-external-symbols | do-external-symbols |
+| [do-symbols](http://www.lispworks.com/reference/HyperSpec/Body/m_do_sym.htm) | do-symbols | do-symbols |
+| [documentation](http://www.lispworks.com/reference/HyperSpec/Body/f_docume.htm) | documentation | documentation |
+| [dolist](http://www.lispworks.com/reference/HyperSpec/Body/m_dolist.htm) | dolist | dolist |
+| [dotimes](http://www.lispworks.com/reference/HyperSpec/Body/m_dotime.htm) | dotimes | dotimes |
+| [double-float](http://www.lispworks.com/reference/HyperSpec/Body/t_short_.htm) | double-float | double-float |
+| [double-float-epsilon](http://www.lispworks.com/reference/HyperSpec/Body/v_short_.htm) | double-float-epsilon | double-float-epsilon |
+| [double-float-negative-epsilon](http://www.lispworks.com/reference/HyperSpec/Body/v_short_.htm) | double-float-negative-epsilon | double-float-negative-epsilon |
+| [dpb](http://www.lispworks.com/reference/HyperSpec/Body/f_dpb.htm) | dpb | dpb |
+| [dribble](http://www.lispworks.com/reference/HyperSpec/Body/f_dribbl.htm) | dribble | dribble |
+| [dynamic-extent](http://www.lispworks.com/reference/HyperSpec/Body/d_dynami.htm) | dynamic-extent |  |
+| [ecase](http://www.lispworks.com/reference/HyperSpec/Body/m_case_.htm) | ecase | ecase |
+| [echo-stream](http://www.lispworks.com/reference/HyperSpec/Body/t_echo_s.htm) | echo-stream |  |
+| [echo-stream-input-stream](http://www.lispworks.com/reference/HyperSpec/Body/f_echo_s.htm) | echo-stream-input-stream |  |
+| [echo-stream-output-stream](http://www.lispworks.com/reference/HyperSpec/Body/f_echo_s.htm) | echo-stream-output-stream |  |
+| [ed](http://www.lispworks.com/reference/HyperSpec/Body/f_ed.htm) | ed | ed |
+| [eighth](http://www.lispworks.com/reference/HyperSpec/Body/f_firstc.htm) | eighth | eighth |
+| [elt](http://www.lispworks.com/reference/HyperSpec/Body/f_elt.htm) | elt | elt |
+| [encode-universal-time](http://www.lispworks.com/reference/HyperSpec/Body/f_encode.htm) | encode-universal-time | encode-universal-time |
+| [end-of-file](http://www.lispworks.com/reference/HyperSpec/Body/e_end_of.htm) | end-of-file |  |
+| [endp](http://www.lispworks.com/reference/HyperSpec/Body/f_endp.htm) | endp | endp |
+| [enough-namestring](http://www.lispworks.com/reference/HyperSpec/Body/f_namest.htm) | enough-namestring | enough-namestring |
+| [ensure-directories-exist](http://www.lispworks.com/reference/HyperSpec/Body/f_ensu_1.htm) | ensure-directories-exist |  |
+| [ensure-generic-function](http://www.lispworks.com/reference/HyperSpec/Body/f_ensure.htm) | ensure-generic-function |  |
+| [eq](http://www.lispworks.com/reference/HyperSpec/Body/f_eq.htm) | eq | eq |
+| [eql](http://www.lispworks.com/reference/HyperSpec/Body/a_eql.htm) | eql | eql |
+| [equal](http://www.lispworks.com/reference/HyperSpec/Body/f_equal.htm) | equal | equal |
+| [equalp](http://www.lispworks.com/reference/HyperSpec/Body/f_equalp.htm) | equalp | equalp |
+| [error](http://www.lispworks.com/reference/HyperSpec/Body/a_error.htm) | error | error |
+| [etypecase](http://www.lispworks.com/reference/HyperSpec/Body/m_tpcase.htm) | etypecase | etypecase |
+| [eval](http://www.lispworks.com/reference/HyperSpec/Body/f_eval.htm) | eval | eval |
+| [eval-when](http://www.lispworks.com/reference/HyperSpec/Body/s_eval_w.htm) | eval-when | eval-when |
+|  |  | evalhook |
+| [evenp](http://www.lispworks.com/reference/HyperSpec/Body/f_evenpc.htm) | evenp | evenp |
+| [every](http://www.lispworks.com/reference/HyperSpec/Body/f_everyc.htm) | every | every |
+| [exp](http://www.lispworks.com/reference/HyperSpec/Body/f_exp_e.htm) | exp | exp |
+| [export](http://www.lispworks.com/reference/HyperSpec/Body/f_export.htm) | export | export |
+| [expt](http://www.lispworks.com/reference/HyperSpec/Body/f_exp_e.htm) | expt | expt |
+| [extended-char](http://www.lispworks.com/reference/HyperSpec/Body/t_extend.htm) | extended-char |  |
+| [fboundp](http://www.lispworks.com/reference/HyperSpec/Body/f_fbound.htm) | fboundp | fboundp |
+| [fceiling](http://www.lispworks.com/reference/HyperSpec/Body/f_floorc.htm) | fceiling | fceiling |
+| [fdefinition](http://www.lispworks.com/reference/HyperSpec/Body/f_fdefin.htm) | fdefinition |  |
+| [ffloor](http://www.lispworks.com/reference/HyperSpec/Body/f_floorc.htm) | ffloor | ffloor |
+| [fifth](http://www.lispworks.com/reference/HyperSpec/Body/f_firstc.htm) | fifth | fifth |
+| [file-author](http://www.lispworks.com/reference/HyperSpec/Body/f_file_a.htm) | file-author | file-author |
+| [file-error](http://www.lispworks.com/reference/HyperSpec/Body/e_file_e.htm) | file-error |  |
+| [file-error-pathname](http://www.lispworks.com/reference/HyperSpec/Body/f_file_e.htm) | file-error-pathname |  |
+| [file-length](http://www.lispworks.com/reference/HyperSpec/Body/f_file_l.htm) | file-length | file-length |
+| [file-namestring](http://www.lispworks.com/reference/HyperSpec/Body/f_namest.htm) | file-namestring | file-namestring |
+| [file-position](http://www.lispworks.com/reference/HyperSpec/Body/f_file_p.htm) | file-position | file-position |
+| [file-stream](http://www.lispworks.com/reference/HyperSpec/Body/t_file_s.htm) | file-stream |  |
+| [file-string-length](http://www.lispworks.com/reference/HyperSpec/Body/f_file_s.htm) | file-string-length |  |
+| [file-write-date](http://www.lispworks.com/reference/HyperSpec/Body/f_file_w.htm) | file-write-date | file-write-date |
+| [fill](http://www.lispworks.com/reference/HyperSpec/Body/f_fill.htm) | fill | fill |
+| [fill-pointer](http://www.lispworks.com/reference/HyperSpec/Body/f_fill_p.htm) | fill-pointer | fill-pointer |
+| [find](http://www.lispworks.com/reference/HyperSpec/Body/f_find_.htm) | find | find |
+| [find-all-symbols](http://www.lispworks.com/reference/HyperSpec/Body/f_find_a.htm) | find-all-symbols | find-all-symbols |
+| [find-class](http://www.lispworks.com/reference/HyperSpec/Body/f_find_c.htm) | find-class |  |
+| [find-if](http://www.lispworks.com/reference/HyperSpec/Body/f_find_.htm) | find-if | find-if |
+| [find-if-not](http://www.lispworks.com/reference/HyperSpec/Body/f_find_.htm) | find-if-not | find-if-not |
+| [find-method](http://www.lispworks.com/reference/HyperSpec/Body/f_find_m.htm) | find-method |  |
+| [find-package](http://www.lispworks.com/reference/HyperSpec/Body/f_find_p.htm) | find-package | find-package |
+| [find-restart](http://www.lispworks.com/reference/HyperSpec/Body/f_find_r.htm) | find-restart |  |
+| [find-symbol](http://www.lispworks.com/reference/HyperSpec/Body/f_find_s.htm) | find-symbol | find-symbol |
+| [finish-output](http://www.lispworks.com/reference/HyperSpec/Body/f_finish.htm) | finish-output | finish-output |
+| [first](http://www.lispworks.com/reference/HyperSpec/Body/f_firstc.htm) | first | first |
+| [fixnum](http://www.lispworks.com/reference/HyperSpec/Body/t_fixnum.htm) | fixnum | fixnum |
+| [flet](http://www.lispworks.com/reference/HyperSpec/Body/s_flet_.htm) | flet | flet |
+| [float](http://www.lispworks.com/reference/HyperSpec/Body/a_float.htm) | float | float |
+| [float-digits](http://www.lispworks.com/reference/HyperSpec/Body/f_dec_fl.htm) | float-digits | float-digits |
+| [float-precision](http://www.lispworks.com/reference/HyperSpec/Body/f_dec_fl.htm) | float-precision | float-precision |
+| [float-radix](http://www.lispworks.com/reference/HyperSpec/Body/f_dec_fl.htm) | float-radix | float-radix |
+| [float-sign](http://www.lispworks.com/reference/HyperSpec/Body/f_dec_fl.htm) | float-sign | float-sign |
+| [floating-point-inexact](http://www.lispworks.com/reference/HyperSpec/Body/e_floa_1.htm) | floating-point-inexact |  |
+| [floating-point-invalid-operation](http://www.lispworks.com/reference/HyperSpec/Body/e_floati.htm) | floating-point-invalid-operation |  |
+| [floating-point-overflow](http://www.lispworks.com/reference/HyperSpec/Body/e_floa_2.htm) | floating-point-overflow |  |
+| [floating-point-underflow](http://www.lispworks.com/reference/HyperSpec/Body/e_floa_3.htm) | floating-point-underflow |  |
+| [floatp](http://www.lispworks.com/reference/HyperSpec/Body/f_floatp.htm) | floatp | floatp |
+| [floor](http://www.lispworks.com/reference/HyperSpec/Body/f_floorc.htm) | floor | floor |
+| [fmakunbound](http://www.lispworks.com/reference/HyperSpec/Body/f_fmakun.htm) | fmakunbound | fmakunbound |
+| [force-output](http://www.lispworks.com/reference/HyperSpec/Body/f_finish.htm) | force-output | force-output |
+| [format](http://www.lispworks.com/reference/HyperSpec/Body/f_format.htm) | format | format |
+| [formatter](http://www.lispworks.com/reference/HyperSpec/Body/m_format.htm) | formatter |  |
+| [fourth](http://www.lispworks.com/reference/HyperSpec/Body/f_firstc.htm) | fourth | fourth |
+| [fresh-line](http://www.lispworks.com/reference/HyperSpec/Body/f_terpri.htm) | fresh-line | fresh-line |
+| [fround](http://www.lispworks.com/reference/HyperSpec/Body/f_floorc.htm) | fround | fround |
+| [ftruncate](http://www.lispworks.com/reference/HyperSpec/Body/f_floorc.htm) | ftruncate | ftruncate |
+| [ftype](http://www.lispworks.com/reference/HyperSpec/Body/d_ftype.htm) | ftype | ftype |
+| [funcall](http://www.lispworks.com/reference/HyperSpec/Body/f_funcal.htm) | funcall | funcall |
+| [function](http://www.lispworks.com/reference/HyperSpec/Body/a_fn.htm) | function | function |
+| [function-keywords](http://www.lispworks.com/reference/HyperSpec/Body/f_fn_kwd.htm) | function-keywords |  |
+| [function-lambda-expression](http://www.lispworks.com/reference/HyperSpec/Body/f_fn_lam.htm) | function-lambda-expression |  |
+| [functionp](http://www.lispworks.com/reference/HyperSpec/Body/f_fnp.htm) | functionp | functionp |
+| [gcd](http://www.lispworks.com/reference/HyperSpec/Body/f_gcd.htm) | gcd | gcd |
+| [generic-function](http://www.lispworks.com/reference/HyperSpec/Body/t_generi.htm) | generic-function |  |
+| [gensym](http://www.lispworks.com/reference/HyperSpec/Body/f_gensym.htm) | gensym | gensym |
+| [gentemp](http://www.lispworks.com/reference/HyperSpec/Body/f_gentem.htm) | gentemp | gentemp |
+| [get](http://www.lispworks.com/reference/HyperSpec/Body/f_get.htm) | get | get |
+| [get-decoded-time](http://www.lispworks.com/reference/HyperSpec/Body/f_get_un.htm) | get-decoded-time | get-decoded-time |
+| [get-dispatch-macro-character](http://www.lispworks.com/reference/HyperSpec/Body/f_set__1.htm) | get-dispatch-macro-character | get-dispatch-macro-character |
+| [get-internal-real-time](http://www.lispworks.com/reference/HyperSpec/Body/f_get_in.htm) | get-internal-real-time | get-internal-real-time |
+| [get-internal-run-time](http://www.lispworks.com/reference/HyperSpec/Body/f_get__1.htm) | get-internal-run-time | get-internal-run-time |
+| [get-macro-character](http://www.lispworks.com/reference/HyperSpec/Body/f_set_ma.htm) | get-macro-character | get-macro-character |
+| [get-output-stream-string](http://www.lispworks.com/reference/HyperSpec/Body/f_get_ou.htm) | get-output-stream-string | get-output-stream-string |
+| [get-properties](http://www.lispworks.com/reference/HyperSpec/Body/f_get_pr.htm) | get-properties | get-properties |
+| [get-setf-expansion](http://www.lispworks.com/reference/HyperSpec/Body/f_get_se.htm) | get-setf-expansion |  |
+|  |  | get-setf-method |
+|  |  | get-setf-method-multiple-value |
+| [get-universal-time](http://www.lispworks.com/reference/HyperSpec/Body/f_get_un.htm) | get-universal-time | get-universal-time |
+| [getf](http://www.lispworks.com/reference/HyperSpec/Body/f_getf.htm) | getf | getf |
+| [gethash](http://www.lispworks.com/reference/HyperSpec/Body/f_gethas.htm) | gethash | gethash |
+| [go](http://www.lispworks.com/reference/HyperSpec/Body/s_go.htm) | go | go |
+| [graphic-char-p](http://www.lispworks.com/reference/HyperSpec/Body/f_graphi.htm) | graphic-char-p | graphic-char-p |
+| [handler-bind](http://www.lispworks.com/reference/HyperSpec/Body/m_handle.htm) | handler-bind |  |
+| [handler-case](http://www.lispworks.com/reference/HyperSpec/Body/m_hand_1.htm) | handler-case |  |
+| [hash-table](http://www.lispworks.com/reference/HyperSpec/Body/t_hash_t.htm) | hash-table | hash-table |
+| [hash-table-count](http://www.lispworks.com/reference/HyperSpec/Body/f_hash_1.htm) | hash-table-count | hash-table-count |
+| [hash-table-p](http://www.lispworks.com/reference/HyperSpec/Body/f_hash_t.htm) | hash-table-p | hash-table-p |
+| [hash-table-rehash-size](http://www.lispworks.com/reference/HyperSpec/Body/f_hash_2.htm) | hash-table-rehash-size |  |
+| [hash-table-rehash-threshold](http://www.lispworks.com/reference/HyperSpec/Body/f_hash_3.htm) | hash-table-rehash-threshold |  |
+| [hash-table-size](http://www.lispworks.com/reference/HyperSpec/Body/f_hash_4.htm) | hash-table-size |  |
+| [hash-table-test](http://www.lispworks.com/reference/HyperSpec/Body/f_hash_5.htm) | hash-table-test |  |
+| [host-namestring](http://www.lispworks.com/reference/HyperSpec/Body/f_namest.htm) | host-namestring | host-namestring |
+| [identity](http://www.lispworks.com/reference/HyperSpec/Body/f_identi.htm) | identity | identity |
+| [if](http://www.lispworks.com/reference/HyperSpec/Body/s_if.htm) | if | if |
+| [ignorable](http://www.lispworks.com/reference/HyperSpec/Body/d_ignore.htm) | ignorable |  |
+| [ignore](http://www.lispworks.com/reference/HyperSpec/Body/d_ignore.htm) | ignore | ignore |
+| [ignore-errors](http://www.lispworks.com/reference/HyperSpec/Body/m_ignore.htm) | ignore-errors |  |
+| [imagpart](http://www.lispworks.com/reference/HyperSpec/Body/f_realpa.htm) | imagpart | imagpart |
+| [import](http://www.lispworks.com/reference/HyperSpec/Body/f_import.htm) | import | import |
+| [in-package](http://www.lispworks.com/reference/HyperSpec/Body/m_in_pkg.htm) | in-package | in-package |
+| [incf](http://www.lispworks.com/reference/HyperSpec/Body/m_incf_.htm) | incf | incf |
+| [initialize-instance](http://www.lispworks.com/reference/HyperSpec/Body/f_init_i.htm) | initialize-instance |  |
+| [inline](http://www.lispworks.com/reference/HyperSpec/Body/d_inline.htm) | inline | inline |
+| [input-stream-p](http://www.lispworks.com/reference/HyperSpec/Body/f_in_stm.htm) | input-stream-p | input-stream-p |
+| [inspect](http://www.lispworks.com/reference/HyperSpec/Body/f_inspec.htm) | inspect | inspect |
+|  |  | int-char |
+| [integer](http://www.lispworks.com/reference/HyperSpec/Body/t_intege.htm) | integer | integer |
+| [integer-decode-float](http://www.lispworks.com/reference/HyperSpec/Body/f_dec_fl.htm) | integer-decode-float | integer-decode-float |
+| [integer-length](http://www.lispworks.com/reference/HyperSpec/Body/f_intege.htm) | integer-length | integer-length |
+| [integerp](http://www.lispworks.com/reference/HyperSpec/Body/f_inte_1.htm) | integerp | integerp |
+| [interactive-stream-p](http://www.lispworks.com/reference/HyperSpec/Body/f_intera.htm) | interactive-stream-p |  |
+| [intern](http://www.lispworks.com/reference/HyperSpec/Body/f_intern.htm) | intern | intern |
+| [internal-time-units-per-second](http://www.lispworks.com/reference/HyperSpec/Body/v_intern.htm) | internal-time-units-per-second | internal-time-units-per-second |
+| [intersection](http://www.lispworks.com/reference/HyperSpec/Body/f_isec_.htm) | intersection | intersection |
+| [invalid-method-error](http://www.lispworks.com/reference/HyperSpec/Body/f_invali.htm) | invalid-method-error |  |
+| [invoke-debugger](http://www.lispworks.com/reference/HyperSpec/Body/f_invoke.htm) | invoke-debugger |  |
+| [invoke-restart](http://www.lispworks.com/reference/HyperSpec/Body/f_invo_1.htm) | invoke-restart |  |
+| [invoke-restart-interactively](http://www.lispworks.com/reference/HyperSpec/Body/f_invo_2.htm) | invoke-restart-interactively |  |
+| [isqrt](http://www.lispworks.com/reference/HyperSpec/Body/f_sqrt_.htm) | isqrt | isqrt |
+| [keyword](http://www.lispworks.com/reference/HyperSpec/Body/t_kwd.htm) | keyword | keyword |
+| [keywordp](http://www.lispworks.com/reference/HyperSpec/Body/f_kwdp.htm) | keywordp | keywordp |
+| [labels](http://www.lispworks.com/reference/HyperSpec/Body/s_flet_.htm) | labels | labels |
+| [lambda](http://www.lispworks.com/reference/HyperSpec/Body/a_lambda.htm) | lambda | lambda |
+| [lambda-list-keywords](http://www.lispworks.com/reference/HyperSpec/Body/v_lambda.htm) | lambda-list-keywords | lambda-list-keywords |
+| [lambda-parameters-limit](http://www.lispworks.com/reference/HyperSpec/Body/v_lamb_1.htm) | lambda-parameters-limit | lambda-parameters-limit |
+| [last](http://www.lispworks.com/reference/HyperSpec/Body/f_last.htm) | last | last |
+| [lcm](http://www.lispworks.com/reference/HyperSpec/Body/f_lcm.htm) | lcm | lcm |
+| [ldb](http://www.lispworks.com/reference/HyperSpec/Body/f_ldb.htm) | ldb | ldb |
+| [ldb-test](http://www.lispworks.com/reference/HyperSpec/Body/f_ldb_te.htm) | ldb-test | ldb-test |
+| [ldiff](http://www.lispworks.com/reference/HyperSpec/Body/f_ldiffc.htm) | ldiff | ldiff |
+| [least-negative-double-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | least-negative-double-float | least-negative-double-float |
+| [least-negative-long-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | least-negative-long-float | least-negative-long-float |
+| [least-negative-normalized-double-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | least-negative-normalized-double-float |  |
+| [least-negative-normalized-long-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | least-negative-normalized-long-float |  |
+| [least-negative-normalized-short-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | least-negative-normalized-short-float |  |
+| [least-negative-normalized-single-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | least-negative-normalized-single-float |  |
+| [least-negative-short-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | least-negative-short-float | least-negative-short-float |
+| [least-negative-single-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | least-negative-single-float | least-negative-single-float |
+| [least-positive-double-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | least-positive-double-float | least-positive-double-float |
+| [least-positive-long-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | least-positive-long-float | least-positive-long-float |
+| [least-positive-normalized-double-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | least-positive-normalized-double-float |  |
+| [least-positive-normalized-long-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | least-positive-normalized-long-float |  |
+| [least-positive-normalized-short-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | least-positive-normalized-short-float |  |
+| [least-positive-normalized-single-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | least-positive-normalized-single-float |  |
+| [least-positive-short-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | least-positive-short-float | least-positive-short-float |
+| [least-positive-single-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | least-positive-single-float | least-positive-single-float |
+| [length](http://www.lispworks.com/reference/HyperSpec/Body/f_length.htm) | length | length |
+| [let](http://www.lispworks.com/reference/HyperSpec/Body/s_let_l.htm) | let | let |
+| [let*](http://www.lispworks.com/reference/HyperSpec/Body/s_let_l.htm) | let* | let* |
+| [lisp-implementation-type](http://www.lispworks.com/reference/HyperSpec/Body/f_lisp_i.htm) | lisp-implementation-type | lisp-implementation-type |
+| [lisp-implementation-version](http://www.lispworks.com/reference/HyperSpec/Body/f_lisp_i.htm) | lisp-implementation-version | lisp-implementation-version |
+| [list](http://www.lispworks.com/reference/HyperSpec/Body/a_list.htm) | list | list |
+| [list*](http://www.lispworks.com/reference/HyperSpec/Body/f_list_.htm) | list* | list* |
+| [list-all-packages](http://www.lispworks.com/reference/HyperSpec/Body/f_list_a.htm) | list-all-packages | list-all-packages |
+| [list-length](http://www.lispworks.com/reference/HyperSpec/Body/f_list_l.htm) | list-length | list-length |
+| [listen](http://www.lispworks.com/reference/HyperSpec/Body/f_listen.htm) | listen | listen |
+| [listp](http://www.lispworks.com/reference/HyperSpec/Body/f_listp.htm) | listp | listp |
+| [load](http://www.lispworks.com/reference/HyperSpec/Body/f_load.htm) | load | load |
+| [load-logical-pathname-translations](http://www.lispworks.com/reference/HyperSpec/Body/f_ld_log.htm) | load-logical-pathname-translations |  |
+| [load-time-value](http://www.lispworks.com/reference/HyperSpec/Body/s_ld_tim.htm) | load-time-value |  |
+| [locally](http://www.lispworks.com/reference/HyperSpec/Body/s_locall.htm) | locally | locally |
+| [log](http://www.lispworks.com/reference/HyperSpec/Body/f_log.htm) | log | log |
+| [logand](http://www.lispworks.com/reference/HyperSpec/Body/f_logand.htm) | logand | logand |
+| [logandc1](http://www.lispworks.com/reference/HyperSpec/Body/f_logand.htm) | logandc1 | logandc1 |
+| [logandc2](http://www.lispworks.com/reference/HyperSpec/Body/f_logand.htm) | logandc2 | logandc2 |
+| [logbitp](http://www.lispworks.com/reference/HyperSpec/Body/f_logbtp.htm) | logbitp | logbitp |
+| [logcount](http://www.lispworks.com/reference/HyperSpec/Body/f_logcou.htm) | logcount | logcount |
+| [logeqv](http://www.lispworks.com/reference/HyperSpec/Body/f_logand.htm) | logeqv | logeqv |
+| [logical-pathname](http://www.lispworks.com/reference/HyperSpec/Body/a_logica.htm) | logical-pathname |  |
+| [logical-pathname-translations](http://www.lispworks.com/reference/HyperSpec/Body/f_logica.htm) | logical-pathname-translations |  |
+| [logior](http://www.lispworks.com/reference/HyperSpec/Body/f_logand.htm) | logior | logior |
+| [lognand](http://www.lispworks.com/reference/HyperSpec/Body/f_logand.htm) | lognand | lognand |
+| [lognor](http://www.lispworks.com/reference/HyperSpec/Body/f_logand.htm) | lognor | lognor |
+| [lognot](http://www.lispworks.com/reference/HyperSpec/Body/f_logand.htm) | lognot | lognot |
+| [logorc1](http://www.lispworks.com/reference/HyperSpec/Body/f_logand.htm) | logorc1 | logorc1 |
+| [logorc2](http://www.lispworks.com/reference/HyperSpec/Body/f_logand.htm) | logorc2 | logorc2 |
+| [logtest](http://www.lispworks.com/reference/HyperSpec/Body/f_logtes.htm) | logtest | logtest |
+| [logxor](http://www.lispworks.com/reference/HyperSpec/Body/f_logand.htm) | logxor | logxor |
+| [long-float](http://www.lispworks.com/reference/HyperSpec/Body/t_short_.htm) | long-float | long-float |
+| [long-float-epsilon](http://www.lispworks.com/reference/HyperSpec/Body/v_short_.htm) | long-float-epsilon | long-float-epsilon |
+| [long-float-negative-epsilon](http://www.lispworks.com/reference/HyperSpec/Body/v_short_.htm) | long-float-negative-epsilon | long-float-negative-epsilon |
+| [long-site-name](http://www.lispworks.com/reference/HyperSpec/Body/f_short_.htm) | long-site-name | long-site-name |
+| [loop](http://www.lispworks.com/reference/HyperSpec/Body/m_loop.htm) | loop | loop |
+| [loop-finish](http://www.lispworks.com/reference/HyperSpec/Body/m_loop_f.htm) | loop-finish |  |
+| [lower-case-p](http://www.lispworks.com/reference/HyperSpec/Body/f_upper_.htm) | lower-case-p | lower-case-p |
+| [machine-instance](http://www.lispworks.com/reference/HyperSpec/Body/f_mach_i.htm) | machine-instance | machine-instance |
+| [machine-type](http://www.lispworks.com/reference/HyperSpec/Body/f_mach_t.htm) | machine-type | machine-type |
+| [machine-version](http://www.lispworks.com/reference/HyperSpec/Body/f_mach_v.htm) | machine-version | machine-version |
+| [macro-function](http://www.lispworks.com/reference/HyperSpec/Body/f_macro_.htm) | macro-function | macro-function |
+| [macroexpand](http://www.lispworks.com/reference/HyperSpec/Body/f_mexp_.htm) | macroexpand | macroexpand |
+| [macroexpand-1](http://www.lispworks.com/reference/HyperSpec/Body/f_mexp_.htm) | macroexpand-1 | macroexpand-1 |
+| [macrolet](http://www.lispworks.com/reference/HyperSpec/Body/s_flet_.htm) | macrolet | macrolet |
+| [make-array](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_ar.htm) | make-array | make-array |
+|  |  | make-bit-vector |
+| [make-broadcast-stream](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_bro.htm) | make-broadcast-stream | make-broadcast-stream |
+|  |  | make-char |
+| [make-concatenated-stream](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_con.htm) | make-concatenated-stream | make-concatenated-stream |
+| [make-condition](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_cnd.htm) | make-condition |  |
+| [make-dispatch-macro-character](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_dis.htm) | make-dispatch-macro-character | make-dispatch-macro-character |
+| [make-echo-stream](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_ech.htm) | make-echo-stream | make-echo-stream |
+| [make-hash-table](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_has.htm) | make-hash-table | make-hash-table |
+| [make-instance](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_ins.htm) | make-instance |  |
+| [make-instances-obsolete](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_i_1.htm) | make-instances-obsolete |  |
+| [make-list](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_lis.htm) | make-list | make-list |
+| [make-load-form](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_ld_.htm) | make-load-form |  |
+| [make-load-form-saving-slots](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_l_1.htm) | make-load-form-saving-slots |  |
+| [make-method](http://www.lispworks.com/reference/HyperSpec/Body/m_call_m.htm) | make-method |  |
+| [make-package](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_pkg.htm) | make-package | make-package |
+| [make-pathname](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_pn.htm) | make-pathname | make-pathname |
+| [make-random-state](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_rnd.htm) | make-random-state | make-random-state |
+| [make-sequence](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_seq.htm) | make-sequence | make-sequence |
+| [make-string](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_stg.htm) | make-string | make-string |
+| [make-string-input-stream](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_s_1.htm) | make-string-input-stream | make-string-input-stream |
+| [make-string-output-stream](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_s_2.htm) | make-string-output-stream | make-string-output-stream |
+| [make-symbol](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_sym.htm) | make-symbol | make-symbol |
+| [make-synonym-stream](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_syn.htm) | make-synonym-stream | make-synonym-stream |
+| [make-two-way-stream](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_two.htm) | make-two-way-stream | make-two-way-stream |
+| [makunbound](http://www.lispworks.com/reference/HyperSpec/Body/f_makunb.htm) | makunbound | makunbound |
+| [map](http://www.lispworks.com/reference/HyperSpec/Body/f_map.htm) | map | map |
+| [map-into](http://www.lispworks.com/reference/HyperSpec/Body/f_map_in.htm) | map-into |  |
+| [mapc](http://www.lispworks.com/reference/HyperSpec/Body/f_mapc_.htm) | mapc | mapc |
+| [mapcan](http://www.lispworks.com/reference/HyperSpec/Body/f_mapc_.htm) | mapcan | mapcan |
+| [mapcar](http://www.lispworks.com/reference/HyperSpec/Body/f_mapc_.htm) | mapcar | mapcar |
+| [mapcon](http://www.lispworks.com/reference/HyperSpec/Body/f_mapc_.htm) | mapcon | mapcon |
+| [maphash](http://www.lispworks.com/reference/HyperSpec/Body/f_maphas.htm) | maphash | maphash |
+| [mapl](http://www.lispworks.com/reference/HyperSpec/Body/f_mapc_.htm) | mapl | mapl |
+| [maplist](http://www.lispworks.com/reference/HyperSpec/Body/f_mapc_.htm) | maplist | maplist |
+| [mask-field](http://www.lispworks.com/reference/HyperSpec/Body/f_mask_f.htm) | mask-field | mask-field |
+| [max](http://www.lispworks.com/reference/HyperSpec/Body/f_max_m.htm) | max | max |
+| [member](http://www.lispworks.com/reference/HyperSpec/Body/a_member.htm) | member | member |
+| [member-if](http://www.lispworks.com/reference/HyperSpec/Body/f_mem_m.htm) | member-if | member-if |
+| [member-if-not](http://www.lispworks.com/reference/HyperSpec/Body/f_mem_m.htm) | member-if-not | member-if-not |
+| [merge](http://www.lispworks.com/reference/HyperSpec/Body/f_merge.htm) | merge | merge |
+| [merge-pathnames](http://www.lispworks.com/reference/HyperSpec/Body/f_merge_.htm) | merge-pathnames | merge-pathnames |
+| [method](http://www.lispworks.com/reference/HyperSpec/Body/t_method.htm) | method |  |
+| [method-combination](http://www.lispworks.com/reference/HyperSpec/Body/a_method.htm) | method-combination |  |
+| [method-combination-error](http://www.lispworks.com/reference/HyperSpec/Body/f_meth_1.htm) | method-combination-error |  |
+| [method-qualifiers](http://www.lispworks.com/reference/HyperSpec/Body/f_method.htm) | method-qualifiers |  |
+| [min](http://www.lispworks.com/reference/HyperSpec/Body/f_max_m.htm) | min | min |
+| [minusp](http://www.lispworks.com/reference/HyperSpec/Body/f_minusp.htm) | minusp | minusp |
+| [mismatch](http://www.lispworks.com/reference/HyperSpec/Body/f_mismat.htm) | mismatch | mismatch |
+| [mod](http://www.lispworks.com/reference/HyperSpec/Body/a_mod.htm) | mod | mod |
+| [most-negative-double-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | most-negative-double-float | most-negative-double-float |
+| [most-negative-fixnum](http://www.lispworks.com/reference/HyperSpec/Body/v_most_p.htm) | most-negative-fixnum | most-negative-fixnum |
+| [most-negative-long-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | most-negative-long-float | most-negative-long-float |
+| [most-negative-short-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | most-negative-short-float | most-negative-short-float |
+| [most-negative-single-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | most-negative-single-float | most-negative-single-float |
+| [most-positive-double-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | most-positive-double-float | most-positive-double-float |
+| [most-positive-fixnum](http://www.lispworks.com/reference/HyperSpec/Body/v_most_p.htm) | most-positive-fixnum | most-positive-fixnum |
+| [most-positive-long-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | most-positive-long-float | most-positive-long-float |
+| [most-positive-short-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | most-positive-short-float | most-positive-short-float |
+| [most-positive-single-float](http://www.lispworks.com/reference/HyperSpec/Body/v_most_1.htm) | most-positive-single-float | most-positive-single-float |
+| [muffle-warning](http://www.lispworks.com/reference/HyperSpec/Body/a_muffle.htm) | muffle-warning |  |
+| [multiple-value-bind](http://www.lispworks.com/reference/HyperSpec/Body/m_multip.htm) | multiple-value-bind | multiple-value-bind |
+| [multiple-value-call](http://www.lispworks.com/reference/HyperSpec/Body/s_multip.htm) | multiple-value-call | multiple-value-call |
+| [multiple-value-list](http://www.lispworks.com/reference/HyperSpec/Body/m_mult_1.htm) | multiple-value-list | multiple-value-list |
+| [multiple-value-prog1](http://www.lispworks.com/reference/HyperSpec/Body/s_mult_1.htm) | multiple-value-prog1 | multiple-value-prog1 |
+| [multiple-value-setq](http://www.lispworks.com/reference/HyperSpec/Body/m_mult_2.htm) | multiple-value-setq | multiple-value-setq |
+| [multiple-values-limit](http://www.lispworks.com/reference/HyperSpec/Body/v_multip.htm) | multiple-values-limit | multiple-values-limit |
+| [name-char](http://www.lispworks.com/reference/HyperSpec/Body/f_name_c.htm) | name-char | name-char |
+| [namestring](http://www.lispworks.com/reference/HyperSpec/Body/f_namest.htm) | namestring | namestring |
+| [nbutlast](http://www.lispworks.com/reference/HyperSpec/Body/f_butlas.htm) | nbutlast | nbutlast |
+| [nconc](http://www.lispworks.com/reference/HyperSpec/Body/f_nconc.htm) | nconc | nconc |
+| [next-method-p](http://www.lispworks.com/reference/HyperSpec/Body/f_next_m.htm) | next-method-p |  |
+| [nintersection](http://www.lispworks.com/reference/HyperSpec/Body/f_isec_.htm) | nintersection | nintersection |
+| [ninth](http://www.lispworks.com/reference/HyperSpec/Body/f_firstc.htm) | ninth | ninth |
+| [no-applicable-method](http://www.lispworks.com/reference/HyperSpec/Body/f_no_app.htm) | no-applicable-method |  |
+| [no-next-method](http://www.lispworks.com/reference/HyperSpec/Body/f_no_nex.htm) | no-next-method |  |
+| [not](http://www.lispworks.com/reference/HyperSpec/Body/a_not.htm) | not | not |
+| [notany](http://www.lispworks.com/reference/HyperSpec/Body/f_everyc.htm) | notany | notany |
+| [notevery](http://www.lispworks.com/reference/HyperSpec/Body/f_everyc.htm) | notevery | notevery |
+| [notinline](http://www.lispworks.com/reference/HyperSpec/Body/d_inline.htm) | notinline | notinline |
+| [nreconc](http://www.lispworks.com/reference/HyperSpec/Body/f_revapp.htm) | nreconc | nreconc |
+| [nreverse](http://www.lispworks.com/reference/HyperSpec/Body/f_revers.htm) | nreverse | nreverse |
+| [nset-difference](http://www.lispworks.com/reference/HyperSpec/Body/f_set_di.htm) | nset-difference | nset-difference |
+| [nset-exclusive-or](http://www.lispworks.com/reference/HyperSpec/Body/f_set_ex.htm) | nset-exclusive-or | nset-exclusive-or |
+| [nstring-capitalize](http://www.lispworks.com/reference/HyperSpec/Body/f_stg_up.htm) | nstring-capitalize | nstring-capitalize |
+| [nstring-downcase](http://www.lispworks.com/reference/HyperSpec/Body/f_stg_up.htm) | nstring-downcase | nstring-downcase |
+| [nstring-upcase](http://www.lispworks.com/reference/HyperSpec/Body/f_stg_up.htm) | nstring-upcase | nstring-upcase |
+| [nsublis](http://www.lispworks.com/reference/HyperSpec/Body/f_sublis.htm) | nsublis | nsublis |
+| [nsubst](http://www.lispworks.com/reference/HyperSpec/Body/f_substc.htm) | nsubst | nsubst |
+| [nsubst-if](http://www.lispworks.com/reference/HyperSpec/Body/f_substc.htm) | nsubst-if | nsubst-if |
+| [nsubst-if-not](http://www.lispworks.com/reference/HyperSpec/Body/f_substc.htm) | nsubst-if-not | nsubst-if-not |
+| [nsubstitute](http://www.lispworks.com/reference/HyperSpec/Body/f_sbs_s.htm) | nsubstitute | nsubstitute |
+| [nsubstitute-if](http://www.lispworks.com/reference/HyperSpec/Body/f_sbs_s.htm) | nsubstitute-if | nsubstitute-if |
+| [nsubstitute-if-not](http://www.lispworks.com/reference/HyperSpec/Body/f_sbs_s.htm) | nsubstitute-if-not | nsubstitute-if-not |
+| [nth](http://www.lispworks.com/reference/HyperSpec/Body/f_nth.htm) | nth | nth |
+| [nth-value](http://www.lispworks.com/reference/HyperSpec/Body/m_nth_va.htm) | nth-value |  |
+| [nthcdr](http://www.lispworks.com/reference/HyperSpec/Body/f_nthcdr.htm) | nthcdr | nthcdr |
+| [null](http://www.lispworks.com/reference/HyperSpec/Body/a_null.htm) | null | null |
+| [number](http://www.lispworks.com/reference/HyperSpec/Body/t_number.htm) | number | number |
+| [numberp](http://www.lispworks.com/reference/HyperSpec/Body/f_nump.htm) | numberp | numberp |
+| [numerator](http://www.lispworks.com/reference/HyperSpec/Body/f_numera.htm) | numerator | numerator |
+| [nunion](http://www.lispworks.com/reference/HyperSpec/Body/f_unionc.htm) | nunion | nunion |
+| [oddp](http://www.lispworks.com/reference/HyperSpec/Body/f_evenpc.htm) | oddp | oddp |
+| [open](http://www.lispworks.com/reference/HyperSpec/Body/f_open.htm) | open | open |
+| [open-stream-p](http://www.lispworks.com/reference/HyperSpec/Body/f_open_s.htm) | open-stream-p |  |
+| [optimize](http://www.lispworks.com/reference/HyperSpec/Body/d_optimi.htm) | optimize | optimize |
+| [or](http://www.lispworks.com/reference/HyperSpec/Body/a_or.htm) | or | or |
+| [otherwise](http://www.lispworks.com/reference/HyperSpec/Body/m_case_.htm) | otherwise | otherwise |
+| [output-stream-p](http://www.lispworks.com/reference/HyperSpec/Body/f_in_stm.htm) | output-stream-p | output-stream-p |
+| [package](http://www.lispworks.com/reference/HyperSpec/Body/t_pkg.htm) | package | package |
+| [package-error](http://www.lispworks.com/reference/HyperSpec/Body/e_pkg_er.htm) | package-error |  |
+| [package-error-package](http://www.lispworks.com/reference/HyperSpec/Body/f_pkg_er.htm) | package-error-package |  |
+| [package-name](http://www.lispworks.com/reference/HyperSpec/Body/f_pkg_na.htm) | package-name | package-name |
+| [package-nicknames](http://www.lispworks.com/reference/HyperSpec/Body/f_pkg_ni.htm) | package-nicknames | package-nicknames |
+| [package-shadowing-symbols](http://www.lispworks.com/reference/HyperSpec/Body/f_pkg_sh.htm) | package-shadowing-symbols | package-shadowing-symbols |
+| [package-use-list](http://www.lispworks.com/reference/HyperSpec/Body/f_pkg_us.htm) | package-use-list | package-use-list |
+| [package-used-by-list](http://www.lispworks.com/reference/HyperSpec/Body/f_pkg__1.htm) | package-used-by-list | package-used-by-list |
+| [packagep](http://www.lispworks.com/reference/HyperSpec/Body/f_pkgp.htm) | packagep | packagep |
+| [pairlis](http://www.lispworks.com/reference/HyperSpec/Body/f_pairli.htm) | pairlis | pairlis |
+| [parse-error](http://www.lispworks.com/reference/HyperSpec/Body/e_parse_.htm) | parse-error |  |
+| [parse-integer](http://www.lispworks.com/reference/HyperSpec/Body/f_parse_.htm) | parse-integer | parse-integer |
+| [parse-namestring](http://www.lispworks.com/reference/HyperSpec/Body/f_pars_1.htm) | parse-namestring | parse-namestring |
+| [pathname](http://www.lispworks.com/reference/HyperSpec/Body/a_pn.htm) | pathname | pathname |
+| [pathname-device](http://www.lispworks.com/reference/HyperSpec/Body/f_pn_hos.htm) | pathname-device | pathname-device |
+| [pathname-directory](http://www.lispworks.com/reference/HyperSpec/Body/f_pn_hos.htm) | pathname-directory | pathname-directory |
+| [pathname-host](http://www.lispworks.com/reference/HyperSpec/Body/f_pn_hos.htm) | pathname-host | pathname-host |
+| [pathname-match-p](http://www.lispworks.com/reference/HyperSpec/Body/f_pn_mat.htm) | pathname-match-p |  |
+| [pathname-name](http://www.lispworks.com/reference/HyperSpec/Body/f_pn_hos.htm) | pathname-name | pathname-name |
+| [pathname-type](http://www.lispworks.com/reference/HyperSpec/Body/f_pn_hos.htm) | pathname-type | pathname-type |
+| [pathname-version](http://www.lispworks.com/reference/HyperSpec/Body/f_pn_hos.htm) | pathname-version | pathname-version |
+| [pathnamep](http://www.lispworks.com/reference/HyperSpec/Body/f_pnp.htm) | pathnamep | pathnamep |
+| [peek-char](http://www.lispworks.com/reference/HyperSpec/Body/f_peek_c.htm) | peek-char | peek-char |
+| [phase](http://www.lispworks.com/reference/HyperSpec/Body/f_phase.htm) | phase | phase |
+| [pi](http://www.lispworks.com/reference/HyperSpec/Body/v_pi.htm) | pi | pi |
+| [plusp](http://www.lispworks.com/reference/HyperSpec/Body/f_minusp.htm) | plusp | plusp |
+| [pop](http://www.lispworks.com/reference/HyperSpec/Body/m_pop.htm) | pop | pop |
+| [position](http://www.lispworks.com/reference/HyperSpec/Body/f_pos_p.htm) | position | position |
+| [position-if](http://www.lispworks.com/reference/HyperSpec/Body/f_pos_p.htm) | position-if | position-if |
+| [position-if-not](http://www.lispworks.com/reference/HyperSpec/Body/f_pos_p.htm) | position-if-not | position-if-not |
+| [pprint](http://www.lispworks.com/reference/HyperSpec/Body/f_wr_pr.htm) | pprint | pprint |
+| [pprint-dispatch](http://www.lispworks.com/reference/HyperSpec/Body/f_ppr_di.htm) | pprint-dispatch |  |
+| [pprint-exit-if-list-exhausted](http://www.lispworks.com/reference/HyperSpec/Body/m_ppr_ex.htm) | pprint-exit-if-list-exhausted |  |
+| [pprint-fill](http://www.lispworks.com/reference/HyperSpec/Body/f_ppr_fi.htm) | pprint-fill |  |
+| [pprint-indent](http://www.lispworks.com/reference/HyperSpec/Body/f_ppr_in.htm) | pprint-indent |  |
+| [pprint-linear](http://www.lispworks.com/reference/HyperSpec/Body/f_ppr_fi.htm) | pprint-linear |  |
+| [pprint-logical-block](http://www.lispworks.com/reference/HyperSpec/Body/m_ppr_lo.htm) | pprint-logical-block |  |
+| [pprint-newline](http://www.lispworks.com/reference/HyperSpec/Body/f_ppr_nl.htm) | pprint-newline |  |
+| [pprint-pop](http://www.lispworks.com/reference/HyperSpec/Body/m_ppr_po.htm) | pprint-pop |  |
+| [pprint-tab](http://www.lispworks.com/reference/HyperSpec/Body/f_ppr_ta.htm) | pprint-tab |  |
+| [pprint-tabular](http://www.lispworks.com/reference/HyperSpec/Body/f_ppr_fi.htm) | pprint-tabular |  |
+| [prin1](http://www.lispworks.com/reference/HyperSpec/Body/f_wr_pr.htm) | prin1 | prin1 |
+| [prin1-to-string](http://www.lispworks.com/reference/HyperSpec/Body/f_wr_to_.htm) | prin1-to-string | prin1-to-string |
+| [princ](http://www.lispworks.com/reference/HyperSpec/Body/f_wr_pr.htm) | princ | princ |
+| [princ-to-string](http://www.lispworks.com/reference/HyperSpec/Body/f_wr_to_.htm) | princ-to-string | princ-to-string |
+| [print](http://www.lispworks.com/reference/HyperSpec/Body/f_wr_pr.htm) | print | print |
+| [print-not-readable](http://www.lispworks.com/reference/HyperSpec/Body/e_pr_not.htm) | print-not-readable |  |
+| [print-not-readable-object](http://www.lispworks.com/reference/HyperSpec/Body/f_pr_not.htm) | print-not-readable-object |  |
+| [print-object](http://www.lispworks.com/reference/HyperSpec/Body/f_pr_obj.htm) | print-object |  |
+| [print-unreadable-object](http://www.lispworks.com/reference/HyperSpec/Body/m_pr_unr.htm) | print-unreadable-object |  |
+| [probe-file](http://www.lispworks.com/reference/HyperSpec/Body/f_probe_.htm) | probe-file | probe-file |
+| [proclaim](http://www.lispworks.com/reference/HyperSpec/Body/f_procla.htm) | proclaim | proclaim |
+| [prog](http://www.lispworks.com/reference/HyperSpec/Body/m_prog_.htm) | prog | prog |
+| [prog*](http://www.lispworks.com/reference/HyperSpec/Body/m_prog_.htm) | prog* | prog* |
+| [prog1](http://www.lispworks.com/reference/HyperSpec/Body/m_prog1c.htm) | prog1 | prog1 |
+| [prog2](http://www.lispworks.com/reference/HyperSpec/Body/m_prog1c.htm) | prog2 | prog2 |
+| [progn](http://www.lispworks.com/reference/HyperSpec/Body/s_progn.htm) | progn | progn |
+| [program-error](http://www.lispworks.com/reference/HyperSpec/Body/e_progra.htm) | program-error |  |
+| [progv](http://www.lispworks.com/reference/HyperSpec/Body/s_progv.htm) | progv | progv |
+| [provide](http://www.lispworks.com/reference/HyperSpec/Body/f_provid.htm) | provide | provide |
+| [psetf](http://www.lispworks.com/reference/HyperSpec/Body/m_setf_.htm) | psetf | psetf |
+| [psetq](http://www.lispworks.com/reference/HyperSpec/Body/m_psetq.htm) | psetq | psetq |
+| [push](http://www.lispworks.com/reference/HyperSpec/Body/m_push.htm) | push | push |
+| [pushnew](http://www.lispworks.com/reference/HyperSpec/Body/m_pshnew.htm) | pushnew | pushnew |
+| [quote](http://www.lispworks.com/reference/HyperSpec/Body/s_quote.htm) | quote | quote |
+| [random](http://www.lispworks.com/reference/HyperSpec/Body/f_random.htm) | random | random |
+| [random-state](http://www.lispworks.com/reference/HyperSpec/Body/t_rnd_st.htm) | random-state | random-state |
+| [random-state-p](http://www.lispworks.com/reference/HyperSpec/Body/f_rnd_st.htm) | random-state-p | random-state-p |
+| [rassoc](http://www.lispworks.com/reference/HyperSpec/Body/f_rassoc.htm) | rassoc | rassoc |
+| [rassoc-if](http://www.lispworks.com/reference/HyperSpec/Body/f_rassoc.htm) | rassoc-if | rassoc-if |
+| [rassoc-if-not](http://www.lispworks.com/reference/HyperSpec/Body/f_rassoc.htm) | rassoc-if-not | rassoc-if-not |
+| [ratio](http://www.lispworks.com/reference/HyperSpec/Body/t_ratio.htm) | ratio | ratio |
+| [rational](http://www.lispworks.com/reference/HyperSpec/Body/a_ration.htm) | rational | rational |
+| [rationalize](http://www.lispworks.com/reference/HyperSpec/Body/f_ration.htm) | rationalize | rationalize |
+| [rationalp](http://www.lispworks.com/reference/HyperSpec/Body/f_rati_1.htm) | rationalp | rationalp |
+| [read](http://www.lispworks.com/reference/HyperSpec/Body/f_rd_rd.htm) | read | read |
+| [read-byte](http://www.lispworks.com/reference/HyperSpec/Body/f_rd_by.htm) | read-byte | read-byte |
+| [read-char](http://www.lispworks.com/reference/HyperSpec/Body/f_rd_cha.htm) | read-char | read-char |
+| [read-char-no-hang](http://www.lispworks.com/reference/HyperSpec/Body/f_rd_c_1.htm) | read-char-no-hang | read-char-no-hang |
+| [read-delimited-list](http://www.lispworks.com/reference/HyperSpec/Body/f_rd_del.htm) | read-delimited-list | read-delimited-list |
+| [read-from-string](http://www.lispworks.com/reference/HyperSpec/Body/f_rd_fro.htm) | read-from-string | read-from-string |
+| [read-line](http://www.lispworks.com/reference/HyperSpec/Body/f_rd_lin.htm) | read-line | read-line |
+| [read-preserving-whitespace](http://www.lispworks.com/reference/HyperSpec/Body/f_rd_rd.htm) | read-preserving-whitespace | read-preserving-whitespace |
+| [read-sequence](http://www.lispworks.com/reference/HyperSpec/Body/f_rd_seq.htm) | read-sequence |  |
+| [reader-error](http://www.lispworks.com/reference/HyperSpec/Body/e_rder_e.htm) | reader-error |  |
+| [readtable](http://www.lispworks.com/reference/HyperSpec/Body/t_rdtabl.htm) | readtable | readtable |
+| [readtable-case](http://www.lispworks.com/reference/HyperSpec/Body/f_rdtabl.htm) | readtable-case |  |
+| [readtablep](http://www.lispworks.com/reference/HyperSpec/Body/f_rdta_1.htm) | readtablep | readtablep |
+| [real](http://www.lispworks.com/reference/HyperSpec/Body/t_real.htm) | real |  |
+| [realp](http://www.lispworks.com/reference/HyperSpec/Body/f_realp.htm) | realp |  |
+| [realpart](http://www.lispworks.com/reference/HyperSpec/Body/f_realpa.htm) | realpart | realpart |
+| [reduce](http://www.lispworks.com/reference/HyperSpec/Body/f_reduce.htm) | reduce | reduce |
+| [reinitialize-instance](http://www.lispworks.com/reference/HyperSpec/Body/f_reinit.htm) | reinitialize-instance |  |
+| [rem](http://www.lispworks.com/reference/HyperSpec/Body/f_mod_r.htm) | rem | rem |
+| [remf](http://www.lispworks.com/reference/HyperSpec/Body/m_remf.htm) | remf | remf |
+| [remhash](http://www.lispworks.com/reference/HyperSpec/Body/f_remhas.htm) | remhash | remhash |
+| [remove](http://www.lispworks.com/reference/HyperSpec/Body/f_rm_rm.htm) | remove | remove |
+| [remove-duplicates](http://www.lispworks.com/reference/HyperSpec/Body/f_rm_dup.htm) | remove-duplicates | remove-duplicates |
+| [remove-if](http://www.lispworks.com/reference/HyperSpec/Body/f_rm_rm.htm) | remove-if | remove-if |
+| [remove-if-not](http://www.lispworks.com/reference/HyperSpec/Body/f_rm_rm.htm) | remove-if-not | remove-if-not |
+| [remove-method](http://www.lispworks.com/reference/HyperSpec/Body/f_rm_met.htm) | remove-method |  |
+| [remprop](http://www.lispworks.com/reference/HyperSpec/Body/f_rempro.htm) | remprop | remprop |
+| [rename-file](http://www.lispworks.com/reference/HyperSpec/Body/f_rn_fil.htm) | rename-file | rename-file |
+| [rename-package](http://www.lispworks.com/reference/HyperSpec/Body/f_rn_pkg.htm) | rename-package | rename-package |
+| [replace](http://www.lispworks.com/reference/HyperSpec/Body/f_replac.htm) | replace | replace |
+| [require](http://www.lispworks.com/reference/HyperSpec/Body/f_provid.htm) | require | require |
+| [rest](http://www.lispworks.com/reference/HyperSpec/Body/f_rest.htm) | rest | rest |
+| [restart](http://www.lispworks.com/reference/HyperSpec/Body/t_rst.htm) | restart |  |
+| [restart-bind](http://www.lispworks.com/reference/HyperSpec/Body/m_rst_bi.htm) | restart-bind |  |
+| [restart-case](http://www.lispworks.com/reference/HyperSpec/Body/m_rst_ca.htm) | restart-case |  |
+| [restart-name](http://www.lispworks.com/reference/HyperSpec/Body/f_rst_na.htm) | restart-name |  |
+| [return](http://www.lispworks.com/reference/HyperSpec/Body/m_return.htm) | return | return |
+| [return-from](http://www.lispworks.com/reference/HyperSpec/Body/s_ret_fr.htm) | return-from | return-from |
+| [revappend](http://www.lispworks.com/reference/HyperSpec/Body/f_revapp.htm) | revappend | revappend |
+| [reverse](http://www.lispworks.com/reference/HyperSpec/Body/f_revers.htm) | reverse | reverse |
+| [room](http://www.lispworks.com/reference/HyperSpec/Body/f_room.htm) | room | room |
+| [rotatef](http://www.lispworks.com/reference/HyperSpec/Body/m_rotate.htm) | rotatef | rotatef |
+| [round](http://www.lispworks.com/reference/HyperSpec/Body/f_floorc.htm) | round | round |
+| [row-major-aref](http://www.lispworks.com/reference/HyperSpec/Body/f_row_ma.htm) | row-major-aref |  |
+| [rplaca](http://www.lispworks.com/reference/HyperSpec/Body/f_rplaca.htm) | rplaca | rplaca |
+|  |  | rplacbit |
+| [rplacd](http://www.lispworks.com/reference/HyperSpec/Body/f_rplaca.htm) | rplacd | rplacd |
+| [safety](http://www.lispworks.com/reference/HyperSpec/Body/d_optimi.htm) | safety | safety |
+| [satisfies](http://www.lispworks.com/reference/HyperSpec/Body/t_satisf.htm) | satisfies | satisfies |
+| [sbit](http://www.lispworks.com/reference/HyperSpec/Body/f_bt_sb.htm) | sbit | sbit |
+| [scale-float](http://www.lispworks.com/reference/HyperSpec/Body/f_dec_fl.htm) | scale-float | scale-float |
+| [schar](http://www.lispworks.com/reference/HyperSpec/Body/f_char_.htm) | schar | schar |
+| [search](http://www.lispworks.com/reference/HyperSpec/Body/f_search.htm) | search | search |
+| [second](http://www.lispworks.com/reference/HyperSpec/Body/f_firstc.htm) | second | second |
+| [sequence](http://www.lispworks.com/reference/HyperSpec/Body/t_seq.htm) | sequence | sequence |
+| [serious-condition](http://www.lispworks.com/reference/HyperSpec/Body/e_seriou.htm) | serious-condition |  |
+| [set](http://www.lispworks.com/reference/HyperSpec/Body/f_set.htm) | set | set |
+|  |  | set-char-bit |
+| [set-difference](http://www.lispworks.com/reference/HyperSpec/Body/f_set_di.htm) | set-difference | set-difference |
+| [set-dispatch-macro-character](http://www.lispworks.com/reference/HyperSpec/Body/f_set__1.htm) | set-dispatch-macro-character | set-dispatch-macro-character |
+| [set-exclusive-or](http://www.lispworks.com/reference/HyperSpec/Body/f_set_ex.htm) | set-exclusive-or | set-exclusive-or |
+| [set-macro-character](http://www.lispworks.com/reference/HyperSpec/Body/f_set_ma.htm) | set-macro-character | set-macro-character |
+| [set-pprint-dispatch](http://www.lispworks.com/reference/HyperSpec/Body/f_set_pp.htm) | set-pprint-dispatch |  |
+| [set-syntax-from-char](http://www.lispworks.com/reference/HyperSpec/Body/f_set_sy.htm) | set-syntax-from-char | set-syntax-from-char |
+| [setf](http://www.lispworks.com/reference/HyperSpec/Body/a_setf.htm) | setf | setf |
+| [setq](http://www.lispworks.com/reference/HyperSpec/Body/s_setq.htm) | setq | setq |
+| [seventh](http://www.lispworks.com/reference/HyperSpec/Body/f_firstc.htm) | seventh | seventh |
+| [shadow](http://www.lispworks.com/reference/HyperSpec/Body/f_shadow.htm) | shadow | shadow |
+| [shadowing-import](http://www.lispworks.com/reference/HyperSpec/Body/f_shdw_i.htm) | shadowing-import | shadowing-import |
+| [shared-initialize](http://www.lispworks.com/reference/HyperSpec/Body/f_shared.htm) | shared-initialize |  |
+| [shiftf](http://www.lispworks.com/reference/HyperSpec/Body/m_shiftf.htm) | shiftf | shiftf |
+| [short-float](http://www.lispworks.com/reference/HyperSpec/Body/t_short_.htm) | short-float | short-float |
+| [short-float-epsilon](http://www.lispworks.com/reference/HyperSpec/Body/v_short_.htm) | short-float-epsilon | short-float-epsilon |
+| [short-float-negative-epsilon](http://www.lispworks.com/reference/HyperSpec/Body/v_short_.htm) | short-float-negative-epsilon | short-float-negative-epsilon |
+| [short-site-name](http://www.lispworks.com/reference/HyperSpec/Body/f_short_.htm) | short-site-name | short-site-name |
+| [signal](http://www.lispworks.com/reference/HyperSpec/Body/f_signal.htm) | signal |  |
+| [signed-byte](http://www.lispworks.com/reference/HyperSpec/Body/t_sgn_by.htm) | signed-byte | signed-byte |
+| [signum](http://www.lispworks.com/reference/HyperSpec/Body/f_signum.htm) | signum | signum |
+| [simple-array](http://www.lispworks.com/reference/HyperSpec/Body/t_smp_ar.htm) | simple-array | simple-array |
+| [simple-base-string](http://www.lispworks.com/reference/HyperSpec/Body/t_smp_ba.htm) | simple-base-string |  |
+| [simple-bit-vector](http://www.lispworks.com/reference/HyperSpec/Body/t_smp_bt.htm) | simple-bit-vector | simple-bit-vector |
+| [simple-bit-vector-p](http://www.lispworks.com/reference/HyperSpec/Body/f_smp_bt.htm) | simple-bit-vector-p | simple-bit-vector-p |
+| [simple-condition](http://www.lispworks.com/reference/HyperSpec/Body/e_smp_cn.htm) | simple-condition |  |
+| [simple-condition-format-arguments](http://www.lispworks.com/reference/HyperSpec/Body/f_smp_cn.htm) | simple-condition-format-arguments |  |
+| [simple-condition-format-control](http://www.lispworks.com/reference/HyperSpec/Body/f_smp_cn.htm) | simple-condition-format-control |  |
+| [simple-error](http://www.lispworks.com/reference/HyperSpec/Body/e_smp_er.htm) | simple-error |  |
+| [simple-string](http://www.lispworks.com/reference/HyperSpec/Body/t_smp_st.htm) | simple-string |  |
+| [simple-string-p](http://www.lispworks.com/reference/HyperSpec/Body/f_smp_st.htm) | simple-string-p | simple-string-p |
+| [simple-type-error](http://www.lispworks.com/reference/HyperSpec/Body/e_smp_tp.htm) | simple-type-error |  |
+| [simple-vector](http://www.lispworks.com/reference/HyperSpec/Body/t_smp_ve.htm) | simple-vector | simple-vector |
+| [simple-vector-p](http://www.lispworks.com/reference/HyperSpec/Body/f_smp_ve.htm) | simple-vector-p | simple-vector-p |
+| [simple-warning](http://www.lispworks.com/reference/HyperSpec/Body/e_smp_wa.htm) | simple-warning |  |
+| [sin](http://www.lispworks.com/reference/HyperSpec/Body/f_sin_c.htm) | sin | sin |
+| [single-float](http://www.lispworks.com/reference/HyperSpec/Body/t_short_.htm) | single-float | single-float |
+| [single-float-epsilon](http://www.lispworks.com/reference/HyperSpec/Body/v_short_.htm) | single-float-epsilon | single-float-epsilon |
+| [single-float-negative-epsilon](http://www.lispworks.com/reference/HyperSpec/Body/v_short_.htm) | single-float-negative-epsilon | single-float-negative-epsilon |
+| [sinh](http://www.lispworks.com/reference/HyperSpec/Body/f_sinh_.htm) | sinh | sinh |
+| [sixth](http://www.lispworks.com/reference/HyperSpec/Body/f_firstc.htm) | sixth | sixth |
+| [sleep](http://www.lispworks.com/reference/HyperSpec/Body/f_sleep.htm) | sleep | sleep |
+| [slot-boundp](http://www.lispworks.com/reference/HyperSpec/Body/f_slt_bo.htm) | slot-boundp |  |
+| [slot-exists-p](http://www.lispworks.com/reference/HyperSpec/Body/f_slt_ex.htm) | slot-exists-p |  |
+| [slot-makunbound](http://www.lispworks.com/reference/HyperSpec/Body/f_slt_ma.htm) | slot-makunbound |  |
+| [slot-missing](http://www.lispworks.com/reference/HyperSpec/Body/f_slt_mi.htm) | slot-missing |  |
+| [slot-unbound](http://www.lispworks.com/reference/HyperSpec/Body/f_slt_un.htm) | slot-unbound |  |
+| [slot-value](http://www.lispworks.com/reference/HyperSpec/Body/f_slt_va.htm) | slot-value |  |
+| [software-type](http://www.lispworks.com/reference/HyperSpec/Body/f_sw_tpc.htm) | software-type | software-type |
+| [software-version](http://www.lispworks.com/reference/HyperSpec/Body/f_sw_tpc.htm) | software-version | software-version |
+| [some](http://www.lispworks.com/reference/HyperSpec/Body/f_everyc.htm) | some | some |
+| [sort](http://www.lispworks.com/reference/HyperSpec/Body/f_sort_.htm) | sort | sort |
+| [space](http://www.lispworks.com/reference/HyperSpec/Body/d_optimi.htm) | space | space |
+| [special](http://www.lispworks.com/reference/HyperSpec/Body/d_specia.htm) | special | special |
+|  |  | special-form-p |
+| [special-operator-p](http://www.lispworks.com/reference/HyperSpec/Body/f_specia.htm) | special-operator-p |  |
+| [speed](http://www.lispworks.com/reference/HyperSpec/Body/d_optimi.htm) | speed | speed |
+| [sqrt](http://www.lispworks.com/reference/HyperSpec/Body/f_sqrt_.htm) | sqrt | sqrt |
+| [stable-sort](http://www.lispworks.com/reference/HyperSpec/Body/f_sort_.htm) | stable-sort | stable-sort |
+| [standard](http://www.lispworks.com/reference/HyperSpec/Body/07_ffb.htm) | standard |  |
+| [standard-char](http://www.lispworks.com/reference/HyperSpec/Body/t_std_ch.htm) | standard-char | standard-char |
+| [standard-char-p](http://www.lispworks.com/reference/HyperSpec/Body/f_std_ch.htm) | standard-char-p | standard-char-p |
+| [standard-class](http://www.lispworks.com/reference/HyperSpec/Body/t_std_cl.htm) | standard-class |  |
+| [standard-generic-function](http://www.lispworks.com/reference/HyperSpec/Body/t_std_ge.htm) | standard-generic-function |  |
+| [standard-method](http://www.lispworks.com/reference/HyperSpec/Body/t_std_me.htm) | standard-method |  |
+| [standard-object](http://www.lispworks.com/reference/HyperSpec/Body/t_std_ob.htm) | standard-object |  |
+| [step](http://www.lispworks.com/reference/HyperSpec/Body/m_step.htm) | step | step |
+| [storage-condition](http://www.lispworks.com/reference/HyperSpec/Body/e_storag.htm) | storage-condition |  |
+| [store-value](http://www.lispworks.com/reference/HyperSpec/Body/a_store_.htm) | store-value |  |
+| [stream](http://www.lispworks.com/reference/HyperSpec/Body/t_stream.htm) | stream | stream |
+| [stream-element-type](http://www.lispworks.com/reference/HyperSpec/Body/f_stm_el.htm) | stream-element-type | stream-element-type |
+| [stream-error](http://www.lispworks.com/reference/HyperSpec/Body/e_stm_er.htm) | stream-error |  |
+| [stream-error-stream](http://www.lispworks.com/reference/HyperSpec/Body/f_stm_er.htm) | stream-error-stream |  |
+| [stream-external-format](http://www.lispworks.com/reference/HyperSpec/Body/f_stm_ex.htm) | stream-external-format |  |
+| [streamp](http://www.lispworks.com/reference/HyperSpec/Body/f_stmp.htm) | streamp | streamp |
+| [string](http://www.lispworks.com/reference/HyperSpec/Body/a_string.htm) | string | string |
+| [string-capitalize](http://www.lispworks.com/reference/HyperSpec/Body/f_stg_up.htm) | string-capitalize | string-capitalize |
+|  |  | string-char-p |
+| [string-downcase](http://www.lispworks.com/reference/HyperSpec/Body/f_stg_up.htm) | string-downcase | string-downcase |
+| [string-equal](http://www.lispworks.com/reference/HyperSpec/Body/f_stgeq_.htm) | string-equal | string-equal |
+| [string-greaterp](http://www.lispworks.com/reference/HyperSpec/Body/f_stgeq_.htm) | string-greaterp | string-greaterp |
+| [string-left-trim](http://www.lispworks.com/reference/HyperSpec/Body/f_stg_tr.htm) | string-left-trim | string-left-trim |
+| [string-lessp](http://www.lispworks.com/reference/HyperSpec/Body/f_stgeq_.htm) | string-lessp | string-lessp |
+| [string-not-equal](http://www.lispworks.com/reference/HyperSpec/Body/f_stgeq_.htm) | string-not-equal | string-not-equal |
+| [string-not-greaterp](http://www.lispworks.com/reference/HyperSpec/Body/f_stgeq_.htm) | string-not-greaterp | string-not-greaterp |
+| [string-not-lessp](http://www.lispworks.com/reference/HyperSpec/Body/f_stgeq_.htm) | string-not-lessp | string-not-lessp |
+| [string-right-trim](http://www.lispworks.com/reference/HyperSpec/Body/f_stg_tr.htm) | string-right-trim | string-right-trim |
+| [string-stream](http://www.lispworks.com/reference/HyperSpec/Body/t_stg_st.htm) | string-stream |  |
+| [string-trim](http://www.lispworks.com/reference/HyperSpec/Body/f_stg_tr.htm) | string-trim | string-trim |
+| [string-upcase](http://www.lispworks.com/reference/HyperSpec/Body/f_stg_up.htm) | string-upcase | string-upcase |
+| [string/=](http://www.lispworks.com/reference/HyperSpec/Body/f_stgeq_.htm) | string/= | string/= |
+| [string<](http://www.lispworks.com/reference/HyperSpec/Body/f_stgeq_.htm) | string< | string< |
+| [string<=](http://www.lispworks.com/reference/HyperSpec/Body/f_stgeq_.htm) | string<= | string<= |
+| [string=](http://www.lispworks.com/reference/HyperSpec/Body/f_stgeq_.htm) | string= | string= |
+| [string>](http://www.lispworks.com/reference/HyperSpec/Body/f_stgeq_.htm) | string> | string> |
+| [string>=](http://www.lispworks.com/reference/HyperSpec/Body/f_stgeq_.htm) | string>= | string>= |
+| [stringp](http://www.lispworks.com/reference/HyperSpec/Body/f_stgp.htm) | stringp | stringp |
+| [structure](http://www.lispworks.com/reference/HyperSpec/Body/f_docume.htm) | structure | structure |
+| [structure-class](http://www.lispworks.com/reference/HyperSpec/Body/t_stu_cl.htm) | structure-class |  |
+| [structure-object](http://www.lispworks.com/reference/HyperSpec/Body/t_stu_ob.htm) | structure-object |  |
+| [style-warning](http://www.lispworks.com/reference/HyperSpec/Body/e_style_.htm) | style-warning |  |
+| [sublis](http://www.lispworks.com/reference/HyperSpec/Body/f_sublis.htm) | sublis | sublis |
+| [subseq](http://www.lispworks.com/reference/HyperSpec/Body/f_subseq.htm) | subseq | subseq |
+| [subsetp](http://www.lispworks.com/reference/HyperSpec/Body/f_subset.htm) | subsetp | subsetp |
+| [subst](http://www.lispworks.com/reference/HyperSpec/Body/f_substc.htm) | subst | subst |
+| [subst-if](http://www.lispworks.com/reference/HyperSpec/Body/f_substc.htm) | subst-if | subst-if |
+| [subst-if-not](http://www.lispworks.com/reference/HyperSpec/Body/f_substc.htm) | subst-if-not | subst-if-not |
+| [substitute](http://www.lispworks.com/reference/HyperSpec/Body/f_sbs_s.htm) | substitute | substitute |
+| [substitute-if](http://www.lispworks.com/reference/HyperSpec/Body/f_sbs_s.htm) | substitute-if | substitute-if |
+| [substitute-if-not](http://www.lispworks.com/reference/HyperSpec/Body/f_sbs_s.htm) | substitute-if-not | substitute-if-not |
+| [subtypep](http://www.lispworks.com/reference/HyperSpec/Body/f_subtpp.htm) | subtypep | subtypep |
+| [svref](http://www.lispworks.com/reference/HyperSpec/Body/f_svref.htm) | svref | svref |
+| [sxhash](http://www.lispworks.com/reference/HyperSpec/Body/f_sxhash.htm) | sxhash | sxhash |
+| [symbol](http://www.lispworks.com/reference/HyperSpec/Body/t_symbol.htm) | symbol | symbol |
+| [symbol-function](http://www.lispworks.com/reference/HyperSpec/Body/f_symb_1.htm) | symbol-function | symbol-function |
+| [symbol-macrolet](http://www.lispworks.com/reference/HyperSpec/Body/s_symbol.htm) | symbol-macrolet |  |
+| [symbol-name](http://www.lispworks.com/reference/HyperSpec/Body/f_symb_2.htm) | symbol-name | symbol-name |
+| [symbol-package](http://www.lispworks.com/reference/HyperSpec/Body/f_symb_3.htm) | symbol-package | symbol-package |
+| [symbol-plist](http://www.lispworks.com/reference/HyperSpec/Body/f_symb_4.htm) | symbol-plist | symbol-plist |
+| [symbol-value](http://www.lispworks.com/reference/HyperSpec/Body/f_symb_5.htm) | symbol-value | symbol-value |
+| [symbolp](http://www.lispworks.com/reference/HyperSpec/Body/f_symbol.htm) | symbolp | symbolp |
+| [synonym-stream](http://www.lispworks.com/reference/HyperSpec/Body/t_syn_st.htm) | synonym-stream |  |
+| [synonym-stream-symbol](http://www.lispworks.com/reference/HyperSpec/Body/f_syn_st.htm) | synonym-stream-symbol |  |
+| [t](http://www.lispworks.com/reference/HyperSpec/Body/a_t.htm) | t | t |
+| [tagbody](http://www.lispworks.com/reference/HyperSpec/Body/s_tagbod.htm) | tagbody | tagbody |
+| [tailp](http://www.lispworks.com/reference/HyperSpec/Body/f_ldiffc.htm) | tailp | tailp |
+| [tan](http://www.lispworks.com/reference/HyperSpec/Body/f_sin_c.htm) | tan | tan |
+| [tanh](http://www.lispworks.com/reference/HyperSpec/Body/f_sinh_.htm) | tanh | tanh |
+| [tenth](http://www.lispworks.com/reference/HyperSpec/Body/f_firstc.htm) | tenth | tenth |
+| [terpri](http://www.lispworks.com/reference/HyperSpec/Body/f_terpri.htm) | terpri | terpri |
+| [the](http://www.lispworks.com/reference/HyperSpec/Body/s_the.htm) | the | the |
+| [third](http://www.lispworks.com/reference/HyperSpec/Body/f_firstc.htm) | third | third |
+| [throw](http://www.lispworks.com/reference/HyperSpec/Body/s_throw.htm) | throw | throw |
+| [time](http://www.lispworks.com/reference/HyperSpec/Body/m_time.htm) | time | time |
+| [trace](http://www.lispworks.com/reference/HyperSpec/Body/m_tracec.htm) | trace | trace |
+| [translate-logical-pathname](http://www.lispworks.com/reference/HyperSpec/Body/f_tr_log.htm) | translate-logical-pathname |  |
+| [translate-pathname](http://www.lispworks.com/reference/HyperSpec/Body/f_tr_pn.htm) | translate-pathname |  |
+| [tree-equal](http://www.lispworks.com/reference/HyperSpec/Body/f_tree_e.htm) | tree-equal | tree-equal |
+| [truename](http://www.lispworks.com/reference/HyperSpec/Body/f_tn.htm) | truename | truename |
+| [truncate](http://www.lispworks.com/reference/HyperSpec/Body/f_floorc.htm) | truncate | truncate |
+| [two-way-stream](http://www.lispworks.com/reference/HyperSpec/Body/t_two_wa.htm) | two-way-stream |  |
+| [two-way-stream-input-stream](http://www.lispworks.com/reference/HyperSpec/Body/f_two_wa.htm) | two-way-stream-input-stream |  |
+| [two-way-stream-output-stream](http://www.lispworks.com/reference/HyperSpec/Body/f_two_wa.htm) | two-way-stream-output-stream |  |
+| [type](http://www.lispworks.com/reference/HyperSpec/Body/a_type.htm) | type | type |
+| [type-error](http://www.lispworks.com/reference/HyperSpec/Body/e_tp_err.htm) | type-error |  |
+| [type-error-datum](http://www.lispworks.com/reference/HyperSpec/Body/f_tp_err.htm) | type-error-datum |  |
+| [type-error-expected-type](http://www.lispworks.com/reference/HyperSpec/Body/f_tp_err.htm) | type-error-expected-type |  |
+| [type-of](http://www.lispworks.com/reference/HyperSpec/Body/f_tp_of.htm) | type-of | type-of |
+| [typecase](http://www.lispworks.com/reference/HyperSpec/Body/m_tpcase.htm) | typecase | typecase |
+| [typep](http://www.lispworks.com/reference/HyperSpec/Body/f_typep.htm) | typep | typep |
+| [unbound-slot](http://www.lispworks.com/reference/HyperSpec/Body/e_unboun.htm) | unbound-slot |  |
+| [unbound-slot-instance](http://www.lispworks.com/reference/HyperSpec/Body/f_unboun.htm) | unbound-slot-instance |  |
+| [unbound-variable](http://www.lispworks.com/reference/HyperSpec/Body/e_unbo_1.htm) | unbound-variable |  |
+| [undefined-function](http://www.lispworks.com/reference/HyperSpec/Body/e_undefi.htm) | undefined-function |  |
+| [unexport](http://www.lispworks.com/reference/HyperSpec/Body/f_unexpo.htm) | unexport | unexport |
+| [unintern](http://www.lispworks.com/reference/HyperSpec/Body/f_uninte.htm) | unintern | unintern |
+| [union](http://www.lispworks.com/reference/HyperSpec/Body/f_unionc.htm) | union | union |
+| [unless](http://www.lispworks.com/reference/HyperSpec/Body/m_when_.htm) | unless | unless |
+| [unread-char](http://www.lispworks.com/reference/HyperSpec/Body/f_unrd_c.htm) | unread-char | unread-char |
+| [unsigned-byte](http://www.lispworks.com/reference/HyperSpec/Body/t_unsgn_.htm) | unsigned-byte | unsigned-byte |
+| [untrace](http://www.lispworks.com/reference/HyperSpec/Body/m_tracec.htm) | untrace | untrace |
+| [unuse-package](http://www.lispworks.com/reference/HyperSpec/Body/f_unuse_.htm) | unuse-package | unuse-package |
+| [unwind-protect](http://www.lispworks.com/reference/HyperSpec/Body/s_unwind.htm) | unwind-protect | unwind-protect |
+| [update-instance-for-different-class](http://www.lispworks.com/reference/HyperSpec/Body/f_update.htm) | update-instance-for-different-class |  |
+| [update-instance-for-redefined-class](http://www.lispworks.com/reference/HyperSpec/Body/f_upda_1.htm) | update-instance-for-redefined-class |  |
+| [upgraded-array-element-type](http://www.lispworks.com/reference/HyperSpec/Body/f_upgr_1.htm) | upgraded-array-element-type |  |
+| [upgraded-complex-part-type](http://www.lispworks.com/reference/HyperSpec/Body/f_upgrad.htm) | upgraded-complex-part-type |  |
+| [upper-case-p](http://www.lispworks.com/reference/HyperSpec/Body/f_upper_.htm) | upper-case-p | upper-case-p |
+| [use-package](http://www.lispworks.com/reference/HyperSpec/Body/f_use_pk.htm) | use-package | use-package |
+| [use-value](http://www.lispworks.com/reference/HyperSpec/Body/a_use_va.htm) | use-value |  |
+| [user-homedir-pathname](http://www.lispworks.com/reference/HyperSpec/Body/f_user_h.htm) | user-homedir-pathname | user-homedir-pathname |
+| [values](http://www.lispworks.com/reference/HyperSpec/Body/a_values.htm) | values | values |
+| [values-list](http://www.lispworks.com/reference/HyperSpec/Body/f_vals_l.htm) | values-list | values-list |
+| [variable](http://www.lispworks.com/reference/HyperSpec/Body/f_docume.htm) | variable | variable |
+| [vector](http://www.lispworks.com/reference/HyperSpec/Body/a_vector.htm) | vector | vector |
+| [vector-pop](http://www.lispworks.com/reference/HyperSpec/Body/f_vec_po.htm) | vector-pop | vector-pop |
+| [vector-push](http://www.lispworks.com/reference/HyperSpec/Body/f_vec_ps.htm) | vector-push | vector-push |
+| [vector-push-extend](http://www.lispworks.com/reference/HyperSpec/Body/f_vec_ps.htm) | vector-push-extend | vector-push-extend |
+| [vectorp](http://www.lispworks.com/reference/HyperSpec/Body/f_vecp.htm) | vectorp | vectorp |
+| [warn](http://www.lispworks.com/reference/HyperSpec/Body/f_warn.htm) | warn | warn |
+| [warning](http://www.lispworks.com/reference/HyperSpec/Body/e_warnin.htm) | warning |  |
+| [when](http://www.lispworks.com/reference/HyperSpec/Body/m_when_.htm) | when | when |
+| [wild-pathname-p](http://www.lispworks.com/reference/HyperSpec/Body/f_wild_p.htm) | wild-pathname-p |  |
+| [with-accessors](http://www.lispworks.com/reference/HyperSpec/Body/m_w_acce.htm) | with-accessors |  |
+| [with-compilation-unit](http://www.lispworks.com/reference/HyperSpec/Body/m_w_comp.htm) | with-compilation-unit |  |
+| [with-condition-restarts](http://www.lispworks.com/reference/HyperSpec/Body/m_w_cnd_.htm) | with-condition-restarts |  |
+| [with-hash-table-iterator](http://www.lispworks.com/reference/HyperSpec/Body/m_w_hash.htm) | with-hash-table-iterator |  |
+| [with-input-from-string](http://www.lispworks.com/reference/HyperSpec/Body/m_w_in_f.htm) | with-input-from-string | with-input-from-string |
+| [with-open-file](http://www.lispworks.com/reference/HyperSpec/Body/m_w_open.htm) | with-open-file | with-open-file |
+| [with-open-stream](http://www.lispworks.com/reference/HyperSpec/Body/m_w_op_1.htm) | with-open-stream | with-open-stream |
+| [with-output-to-string](http://www.lispworks.com/reference/HyperSpec/Body/m_w_out_.htm) | with-output-to-string | with-output-to-string |
+| [with-package-iterator](http://www.lispworks.com/reference/HyperSpec/Body/m_w_pkg_.htm) | with-package-iterator |  |
+| [with-simple-restart](http://www.lispworks.com/reference/HyperSpec/Body/m_w_smp_.htm) | with-simple-restart |  |
+| [with-slots](http://www.lispworks.com/reference/HyperSpec/Body/m_w_slts.htm) | with-slots |  |
+| [with-standard-io-syntax](http://www.lispworks.com/reference/HyperSpec/Body/m_w_std_.htm) | with-standard-io-syntax |  |
+| [write](http://www.lispworks.com/reference/HyperSpec/Body/f_wr_pr.htm) | write | write |
+| [write-byte](http://www.lispworks.com/reference/HyperSpec/Body/f_wr_by.htm) | write-byte | write-byte |
+| [write-char](http://www.lispworks.com/reference/HyperSpec/Body/f_wr_cha.htm) | write-char | write-char |
+| [write-line](http://www.lispworks.com/reference/HyperSpec/Body/f_wr_stg.htm) | write-line | write-line |
+| [write-sequence](http://www.lispworks.com/reference/HyperSpec/Body/f_wr_seq.htm) | write-sequence |  |
+| [write-string](http://www.lispworks.com/reference/HyperSpec/Body/f_wr_stg.htm) | write-string | write-string |
+| [write-to-string](http://www.lispworks.com/reference/HyperSpec/Body/f_wr_to_.htm) | write-to-string | write-to-string |
+| [y-or-n-p](http://www.lispworks.com/reference/HyperSpec/Body/f_y_or_n.htm) | y-or-n-p | y-or-n-p |
+| [yes-or-no-p](http://www.lispworks.com/reference/HyperSpec/Body/f_y_or_n.htm) | yes-or-no-p | yes-or-no-p |
+| [zerop](http://www.lispworks.com/reference/HyperSpec/Body/f_zerop.htm) | zerop | zerop |
+

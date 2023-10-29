@@ -1,57 +1,57 @@
 <!-- (ctime 1619742040 cuser nil mtime 1619744698 muser nil) -->
-|*| |ラ|ジ|オ|ボ|タ|ン|
-|
-|
-|`|`|`|c|l|
-|;|;|;| |L|T|K|で|ラ|ジ|オ|ボ|タ|ン|を|表|示|す|る|
-|
-|(|q|l|:|q|u|i|c|k|l|o|a|d| |:|l|t|k|)|
-|
-|
-|;|;| |パ|ッ|ケ|ー|ジ|の|作|成|
-|(|d|e|f|p|a|c|k|a|g|e| |:|e|x|4|-|0|6|
-| | |(|:|u|s|e| |:|c|o|m|m|o|n|-|l|i|s|p|
-| | | | | | | | |:|l|t|k|)|
-| | |(|:|e|x|p|o|r|t| |:|m|a|i|n|)|)|
-|
-|(|i|n|-|p|a|c|k|a|g|e| |:|e|x|4|-|0|6|)|
-|
-|(|d|e|f|u|n| |m|a|i|n| |(|)|
-| | |(|w|i|t|h|-|l|t|k| |(|)|
-| | | | |(|l|e|t|*| |(|
-| | | | | | | | | | | |(|f|r|a|d|i|o| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|f|r|a|m|e|)|)|
-| | | | | | | | | | | |(|r|1| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|r|a|d|i|o|-|b|u|t|t|o|n| |:|m|a|s|t|e|r| |f|r|a|d|i|o| |:|t|e|x|t| |"|f|r|i|e|d|"| |:|v|a|l|u|e| |1| |:|v|a|r|i|a|b|l|e| |"|g|r|o|u|p|1|"|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d| |(|l|a|m|b|d|a| |(|v|a|l|u|e|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|f|o|r|m|a|t| |t| |"|r|a|d|i|o|-|b|u|t|t|o|n|1|_|c|l|i|c|k|!|:|~|A|~|%|"| |v|a|l|u|e|)|)|)|)|
-| | | | | | | | | | | |(|r|2| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|r|a|d|i|o|-|b|u|t|t|o|n| |:|m|a|s|t|e|r| |f|r|a|d|i|o| |:|t|e|x|t| |"|s|t|i|r|r|e|d|"| |:|v|a|l|u|e| |2| |:|v|a|r|i|a|b|l|e| |"|g|r|o|u|p|1|"|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d| |(|l|a|m|b|d|a| |(|v|a|l|u|e|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|f|o|r|m|a|t| |t| |"|r|a|d|i|o|-|b|u|t|t|o|n|2|_|c|l|i|c|k|!|:|~|A|~|%|"| |v|a|l|u|e|)|)|)|)|
-|
-| | | | | | | | | | | |(|r|3| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|r|a|d|i|o|-|b|u|t|t|o|n| |:|m|a|s|t|e|r| |f|r|a|d|i|o| |:|t|e|x|t| |"|c|o|o|k|e|d|"| |:|v|a|l|u|e| |3| |:|v|a|r|i|a|b|l|e| |"|g|r|o|u|p|1|"|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d| |(|l|a|m|b|d|a| |(|v|a|l|u|e|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|f|o|r|m|a|t| |t| |"|r|a|d|i|o|-|b|u|t|t|o|n|3|_|c|l|i|c|k|!|:|~|A|~|%|"| |v|a|l|u|e|)|)|)|)|
-| | | | | | | | | | | |(|b|t|n| |(|m|a|k|e|-|i|n|s|t|a|n|c|e|
-| | | | | | | | | | | | | | | | | |'|b|u|t|t|o|n|
-| | | | | | | | | | | | | | | | | |:|t|e|x|t| |"|r|a|d|i|o| |w|a|t|c|h|"|
-| | | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d| |(|l|a|m|b|d|a| |(|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | |;|;| |r|1|〜|r|3|の|す|べ|て|が|同|じ|値|を|表|示|す|る|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | |;|;| |つ|ま|り|、|同|じ|グ|ル|ー|プ|で|値|が|共|通|に|な|る|の|で|、|グ|ル|ー|プ|の|ど|れ|か|の|v|a|l|u|e|を|調|べ|れ|ば|何|が|選|択|さ|れ|て|い|る|か|わ|か|る|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|p|r|i|n|t| |(|v|a|l|u|e| |r|1|)|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|p|r|i|n|t| |(|v|a|l|u|e| |r|2|)|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|p|r|i|n|t| |(|v|a|l|u|e| |r|3|)|)|)|)|)|
-|
-|
-| | | | | | |)|
-| | | | | | |(|p|a|c|k| |f|r|a|d|i|o| |:|s|i|d|e| |:|t|o|p| |:|f|i|l|l| |:|x|)|
-| | | | | | |(|p|a|c|k| |(|l|i|s|t| |r|1| |r|2| |r|3|)| |:|s|i|d|e| |:|l|e|f|t|)|
-| | | | | | |(|p|a|c|k| |b|t|n|)|
-|
-| | | | | | |;|;| |初|期|状|態|を|決|め|る|（|r|1|を|選|択|状|態|に|す|る|）|
-| | | | | | |;|;| |:|v|a|l|u|e|で|決|め|た|値|を|セ|ッ|ト|し|な|け|れ|ば|、|選|択|状|態|に|な|ら|な|い|
-| | | | | | |(|s|e|t|f| |(|v|a|l|u|e| |r|1|)| |1|)|
-|
-| | | | | | |)|)|)|
-|
-|(|m|a|i|n|)|
-|`|`|`|
-|
+* ラジオボタン
+
+
+```cl
+;;; LTKでラジオボタンを表示する
+
+(ql:quickload :ltk)
+
+
+;; パッケージの作成
+(defpackage :ex4-06
+  (:use :common-lisp
+        :ltk)
+  (:export :main))
+
+(in-package :ex4-06)
+
+(defun main ()
+  (with-ltk ()
+    (let* (
+           (fradio (make-instance 'frame))
+           (r1 (make-instance 'radio-button :master fradio :text "fried" :value 1 :variable "group1"
+                              :command (lambda (value)
+                                         (format t "radio-button1_click!:~A~%" value))))
+           (r2 (make-instance 'radio-button :master fradio :text "stirred" :value 2 :variable "group1"
+                              :command (lambda (value)
+                                         (format t "radio-button2_click!:~A~%" value))))
+
+           (r3 (make-instance 'radio-button :master fradio :text "cooked" :value 3 :variable "group1"
+                              :command (lambda (value)
+                                         (format t "radio-button3_click!:~A~%" value))))
+           (btn (make-instance
+                 'button
+                 :text "radio watch"
+                 :command (lambda ()
+                            ;; r1〜r3のすべてが同じ値を表示する
+                            ;; つまり、同じグループで値が共通になるので、グループのどれかのvalueを調べれば何が選択されているかわかる
+                             (print (value r1))
+                             (print (value r2))
+                             (print (value r3)))))
+
+
+      )
+      (pack fradio :side :top :fill :x)
+      (pack (list r1 r2 r3) :side :left)
+      (pack btn)
+
+      ;; 初期状態を決める（r1を選択状態にする）
+      ;; :valueで決めた値をセットしなければ、選択状態にならない
+      (setf (value r1) 1)
+
+      )))
+
+(main)
+```
+

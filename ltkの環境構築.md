@@ -1,37 +1,37 @@
 <!-- (ctime 1454336086 cuser nil mtime 1454336086 muser nil) -->
-|*| |環|境|構|築|手|順|
-|#| |T|c|l|/|T|k| |の|環|境|を|イ|ン|ス|ト|ー|ル|す|る|
-| | | |-| |参|考| |:| |[|h|t|t|p|s|:|/|/|w|w|w|.|t|c|l|.|t|k|/|s|o|f|t|w|a|r|e|/|t|c|l|t|k|/| |T|c|l|/|T|k| |S|o|f|t|w|a|r|e|]| |(|T|c|l| |D|e|v|e|l|o|p|e|r| |S|i|t|e|)|
-| | | |-| |2|0|1|6| |年|現|在|：|A|c|t|i|v|e|T|c|l| |が|有|力|
-|#| |L|T|K| |を| |L|i|s|p|環|境|で|使|用|で|き|る|よ|う|に|す|る|
-|
-|`|`|`|c|l|
-|(|q|l|:|q|u|i|c|k|l|o|a|d| |:|l|t|k|)|
-|`|`|`|
-|
-|#| |H|e|l|l|o| |W|o|r|l|d| |!|
-|
-|`|`|`|c|l|
-|(|l|t|k|:|w|i|t|h|-|l|t|k| |(|)|
-| | | | |(|l|e|t| |(|(|b| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|l|t|k|:|b|u|t|t|o|n|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|m|a|s|t|e|r| |n|i|l|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|t|e|x|t| |"|P|r|e|s|s| |M|e|"|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d| |(|l|a|m|b|d|a| |(|)| |(|f|o|r|m|a|t| |t| |"|H|e|l|l|o| |W|o|r|l|d|!|~|%|"|)|)|)|)|)|
-| | | | | | |(|l|t|k|:|p|a|c|k| |b|)|)|)|
-|`|`|`|
-|
-|
-|`|`|`|c|l|
-|(|l|t|k|:|w|i|t|h|-|l|t|k| |(|)|
-| | |(|l|e|t| |(|(|b| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|l|t|k|:|b|u|t|t|o|n|
-| | | | | | | | | | | | | | | | | | | | | | | | | | |:|t|e|x|t| |"|P|r|e|s|s| |M|e|!|"|
-| | | | | | | | | | | | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|l|a|m|b|d|a| |(|)| |
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|l|t|k|:|d|o|-|m|s|g| |"|H|e|l|l|o|,| |W|o|r|l|d| |!|"|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|t|i|t|l|e| |"|W|e|l|c|o|m|e| |!|"|)|)|)|)|)|
-| | | | |(|l|t|k|:|p|a|c|k| |b|)|)|)|
-|`|`|`|
-|
-|#| |そ|の|他|情|報|
-|W|i|n|d|o|w|s| |環|境|で|は|、|コ|マ|ン|ド|ラ|イ|ン|の|T|k| |シ|ェ|ル|で|あ|る| |w|i|s|h| |を|コ|マ|ン|ド|ラ|イ|ン|経|由|で|呼|び|出|し|て|い|ま|す|。|で|す|の|で|、|P|A|T|H|環|境|変|数|の|設|定|が|必|須|で|す|。|
-|
+* 環境構築手順
+# Tcl/Tk の環境をインストールする
+   - 参考 : [https://www.tcl.tk/software/tcltk/ Tcl/Tk Software] (Tcl Developer Site)
+   - 2016 年現在：ActiveTcl が有力
+# LTK を Lisp環境で使用できるようにする
+
+```cl
+(ql:quickload :ltk)
+```
+
+# Hello World !
+
+```cl
+(ltk:with-ltk ()
+    (let ((b (make-instance 'ltk:button
+                            :master nil
+                            :text "Press Me"
+                            :command (lambda () (format t "Hello World!~%")))))
+      (ltk:pack b)))
+```
+
+
+```cl
+(ltk:with-ltk ()
+  (let ((b (make-instance 'ltk:button
+                          :text "Press Me!"
+                          :command
+                            (lambda () 
+                               (ltk:do-msg "Hello, World !"
+                                           :title "Welcome !")))))
+    (ltk:pack b)))
+```
+
+# その他情報
+Windows 環境では、コマンドラインのTk シェルである wish をコマンドライン経由で呼び出しています。ですので、PATH環境変数の設定が必須です。
+

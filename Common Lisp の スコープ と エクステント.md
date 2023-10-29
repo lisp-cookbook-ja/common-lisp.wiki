@@ -1,7 +1,7 @@
 <!-- (ctime 1228170031 cuser nil mtime 1228170119 muser nil) -->
-|[|[|参|考|文|献|]|]|
-|
-|#| |C|o|m|m|o|n| |L|i|s|p| |の| |ス|コ|ー|プ| |と| |エ|ク|ス|テ|ン|ト|
-|株|式|会|社|数|理|シ|ス|テ|ム| |黒|田| |寿|男|氏|に|よ|る|、|A|N|S|I| |C|o|m|m|o|n| |L|i|s|p|の|変|数|の|ス|コ|ー|プ|、|エ|ク|ス|テ|ン|ト|仕|様|を|正|し|く|理|解|で|き|る|よ|う|に|な|る|た|め|の|手|引|書|
-|-| |[|h|t|t|p|:|/|/|c|l|-|w|w|w|.|m|s|i|.|c|o|.|j|p|/|s|o|l|u|t|i|o|n|s|/|k|n|o|w|l|e|d|g|e|/|l|i|s|p|-|w|o|r|l|d|/|t|u|t|o|r|i|a|l|/|s|c|o|p|e|-|a|n|d|-|e|x|t|e|n|t|.|p|d|f| |C|o|m|m|o|n| |L|i|s|p| |の| |ス|コ|ー|プ| |と| |エ|ク|ス|テ|ン|ト|(|P|D|F|)|]|
-|
+[[参考文献]]
+
+# Common Lisp の スコープ と エクステント
+株式会社数理システム 黒田 寿男氏による、ANSI Common Lispの変数のスコープ、エクステント仕様を正しく理解できるようになるための手引書
+- [http://cl-www.msi.co.jp/solutions/knowledge/lisp-world/tutorial/scope-and-extent.pdf Common Lisp の スコープ と エクステント(PDF)]
+

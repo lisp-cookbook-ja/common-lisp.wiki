@@ -1,32 +1,32 @@
 <!-- (ctime 1507662958 cuser nil mtime 1507662958 muser nil) -->
-|[|[|リ|ス|ト|]|]|
-|
-|[|a|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|a|n|d|.|h|t|m|)| |マ|ク|ロ|や| |[|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|o|r|.|h|t|m|)| |マ|ク|ロ|は|引|数|の|一|部|を|評|価|し|た|段|階|で|値|が|確|定|す|る|場|合|、|そ|れ|以|降|の|引|数|の|評|価|を|打|ち|切|り|ま|す|。|例|え|ば| |[|a|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|a|n|d|.|h|t|m|)| |マ|ク|ロ|で|最|初|の|引|数|が|偽|だ|っ|た|場|合|、|そ|れ|以|降|の|引|数|の|値|に|関|わ|ら|ず|結|果|は|偽|と|な|る|の|で|、|そ|こ|で|評|価|が|打|ち|切|ら|れ|ま|す|。|
-|
-|
-|`|`|`|c|l|
-|;|;| |第|二|引|数|以|降|は|評|価|さ|れ|な|い|。|
-|(|a|n|d| |n|i|l| |n|i|l| |t|)|
-|`|`|`|
-|
-|[|a|n|d|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|a|n|d|.|h|t|m|)| |/| |[|o|r|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|o|r|.|h|t|m|)| |は|マ|ク|ロ|で|あ|る|の|で|、| |[|a|p|p|l|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|a|p|p|l|y|.|h|t|m|)| |を|使|っ|て|リ|ス|ト|に|対|し|て|適|用|す|る|こ|と|は|で|き|ま|せ|ん|。|
-|
-|
-|`|`|`|c|l|
-|;|;| |エ|ラ|ー|
-|(|a|p|p|l|y| |#|'|a|n|d| |'|(|n|i|l| |n|i|l| |t|)|)|
-|`|`|`|
-|
-|リ|ス|ト|な|ど|の|シ|ー|ケ|ン|ス|に|対|す|る| |a|n|d| |/| |o|r| |を|取|る|に|は|、| |[|e|v|e|r|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|v|e|r|y|c|.|h|t|m|)|、|[|s|o|m|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|v|e|r|y|c|.|h|t|m|)|、|[|n|o|t|e|v|e|r|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|v|e|r|y|c|.|h|t|m|)|、|[|n|o|t|a|n|y|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|e|v|e|r|y|c|.|h|t|m|)| |な|ど|を|使|う|方|法|が|あ|り|ま|す|。|
-|
-|`|`|`|c|l|
-|;| |(|o|r| |n|i|l| |n|i|l| |t|)| |に|相|当|
-|(|s|o|m|e| |#|'|i|d|e|n|t|i|t|y| |'|(|n|i|l| |n|i|l| |t|)|)| | |
-|(|n|o|t|e|v|e|r|y| |#|'|n|u|l|l| |'|(|n|i|l| |n|i|l| |t|)|)|
-|
-|;| |(|a|n|d| |n|i|l| |n|i|l| |t|)| |に|相|当|
-|(|e|v|e|r|y| |#|'|i|d|e|n|t|i|t|y| |'|(|n|i|l| |n|i|l| |t|)|)|
-|(|n|o|t|a|n|y| |#|'|n|u|l|l| |'|(|n|i|l| |n|i|l| |t|)|)|
-|`|`|`|
-|た|だ|し|、|マ|ク|ロ|版|と|違|い|、|す|べ|て|の|引|数|が|評|価|さ|れ|て|し|ま|う|こ|と|に|注|意|が|必|要|で|す|。|
-|
+[[リスト]]
+
+[and](http://www.lispworks.com/reference/HyperSpec/Body/a_and.htm) マクロや [or](http://www.lispworks.com/reference/HyperSpec/Body/a_or.htm) マクロは引数の一部を評価した段階で値が確定する場合、それ以降の引数の評価を打ち切ります。例えば [and](http://www.lispworks.com/reference/HyperSpec/Body/a_and.htm) マクロで最初の引数が偽だった場合、それ以降の引数の値に関わらず結果は偽となるので、そこで評価が打ち切られます。
+
+
+```cl
+;; 第二引数以降は評価されない。
+(and nil nil t)
+```
+
+[and](http://www.lispworks.com/reference/HyperSpec/Body/a_and.htm) / [or](http://www.lispworks.com/reference/HyperSpec/Body/a_or.htm) はマクロであるので、 [apply](http://www.lispworks.com/reference/HyperSpec/Body/f_apply.htm) を使ってリストに対して適用することはできません。
+
+
+```cl
+;; エラー
+(apply #'and '(nil nil t))
+```
+
+リストなどのシーケンスに対する and / or を取るには、 [every](http://www.lispworks.com/reference/HyperSpec/Body/f_everyc.htm)、[some](http://www.lispworks.com/reference/HyperSpec/Body/f_everyc.htm)、[notevery](http://www.lispworks.com/reference/HyperSpec/Body/f_everyc.htm)、[notany](http://www.lispworks.com/reference/HyperSpec/Body/f_everyc.htm) などを使う方法があります。
+
+```cl
+; (or nil nil t) に相当
+(some #'identity '(nil nil t))  
+(notevery #'null '(nil nil t))
+
+; (and nil nil t) に相当
+(every #'identity '(nil nil t))
+(notany #'null '(nil nil t))
+```
+ただし、マクロ版と違い、すべての引数が評価されてしまうことに注意が必要です。
+

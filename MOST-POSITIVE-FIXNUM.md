@@ -1,9 +1,9 @@
 <!-- (ctime 1529822476 cuser nil mtime 1529822476 muser nil) -->
-|[|[|定|数|]|]| |[|[|制|限|]|]|
-|
-|[|m|o|s|t|-|p|o|s|i|t|i|v|e|-|f|i|x|n|u|m|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|m|o|s|t|_|p|.|h|t|m|)|は|[|g|:|f|i|x|n|u|m|]|(|n|i|l|)|の|中|で|一|番|大|き|な|値|で|す|。|2|^|1|5| |-| |1|と|[|a|r|r|a|y|-|d|i|m|e|n|s|i|o|n|-|l|i|m|i|t|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|v|_|a|r|_|d|i|m|.|h|t|m|)|以|上|で|な|け|れ|ば|な|ら|ず|、|定|数|な|の|で|変|更|す|る|こ|と|も|で|き|ま|せ|ん|。|
-|
-|||||プ|ラ|ッ|ト|フ|ォ|ー|ム|||||リ|ミ|ッ|ト|||||
-|||||[|[|L|i|s|p|W|o|r|k|s|]|]| |6|.|0|.|1| |3|2|-|b|i|t|||||2|^|2|9| |-| |1| |=| |5|3|6|8|7|0|9|1|1|||||
-|||||[|[|C|l|o|z|u|r|e| |C|L|]|]| |1|.|7| |6|4|-|b|i|t|||||2|^|6|0| |-| |1| |=| |1|1|5|2|9|2|1|5|0|4|6|0|6|8|4|6|9|7|5|||||
-|
+[[定数]] [[制限]]
+
+[most-positive-fixnum](http://www.lispworks.com/reference/HyperSpec/Body/v_most_p.htm)は[g:fixnum](nil)の中で一番大きな値です。2^15 - 1と[array-dimension-limit](http://www.lispworks.com/reference/HyperSpec/Body/v_ar_dim.htm)以上でなければならず、定数なので変更することもできません。
+
+|プラットフォーム|リミット|
+|[[LispWorks]] 6.0.1 32-bit|2^29 - 1 = 536870911|
+|[[Clozure CL]] 1.7 64-bit|2^60 - 1 = 1152921504606846975|
+

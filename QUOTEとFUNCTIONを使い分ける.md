@@ -1,28 +1,28 @@
 <!-- (ctime 1230117851 cuser nil mtime 1230190336 muser nil) -->
-|[|関|数|]|(|n|i|l|)|
-|
-|#| |Q|U|O|T|E|と|F|U|N|C|T|I|O|N|を|使|い|分|け|る|
-|
-|関|数|を|引|数|と|し|て|渡|す|書|法|で|は|、|[|f|u|n|c|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|f|n|.|h|t|m|)|(|#|'|)|や|[|q|u|o|t|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|q|u|o|t|e|.|h|t|m|)|(|'|)|が|使|わ|れ|ま|す|が|、|使|わ|れ|る|状|況|に|よ|っ|て|意|味|合|い|が|変|っ|て|く|る|こ|と|が|あ|り|ま|す|。|
-|
-|#|#|#| |局|所|関|数|と|大|域|関|数|
-|[|q|u|o|t|e|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|s|_|q|u|o|t|e|.|h|t|m|)|で|は|、|大|域|の|関|数|を|参|照|(|[|s|y|m|b|o|l|-|f|u|n|c|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|f|_|s|y|m|b|_|1|.|h|t|m|)|の|値|と|同|じ|)|し|ま|す|が|、|[|f|u|n|c|t|i|o|n|]|(|h|t|t|p|:|/|/|w|w|w|.|l|i|s|p|w|o|r|k|s|.|c|o|m|/|r|e|f|e|r|e|n|c|e|/|H|y|p|e|r|S|p|e|c|/|B|o|d|y|/|a|_|f|n|.|h|t|m|)|で|は|も|っ|と|も|内|側|の|ス|コ|ー|プ|の|関|数|を|参|照|し|ま|す|。|
-|
-|`|`|`|c|l|
-|(|d|e|f|u|n| |f|o|o| |(|&|r|e|s|t| |a|r|g|s|)|
-| | |(|f|o|r|m|a|t| |n|i|l| |"|g|l|o|b|a|l| |f|o|o|!|!|!| |=|>| |~|{|~|A|~|^| |~|}|"| |a|r|g|s|)|)|
-|
-|(|d|e|f|u|n| |b|a|r| |(|)|
-| | |(|f|l|e|t| |(|(|f|o|o| |(|&|r|e|s|t| |a|r|g|s|)|
-| | | | | | | | | | | |(|f|o|r|m|a|t| |n|i|l| |"|l|o|c|a|l| |f|o|o|!|!|!| |=|>| |~|{|~|A|~|^| |~|}|"| |a|r|g|s|)|)|)|
-| | | | |(|l|i|s|t| |
-| | | | | |(|a|p|p|l|y| |#|'|f|o|o| |'|(|1| |2| |3|)|)|
-| | | | | |(|a|p|p|l|y| |'|f|o|o| |'|(|1| |2| |3|)|)|)|)|)|
-|
-|(|b|a|r|)|
-|;|=|>| |(|"|l|o|c|a|l| |f|o|o|!|!|!| |=|>| |1| |2| |3|"| |"|g|l|o|b|a|l| |f|o|o|!|!|!| |=|>| |1| |2| |3|"|)|
-|`|`|`|
-|
-|#|#|#| |も|う|少|し|詳|し|い|説|明|
-|-| |[|[|Q|U|O|T|E|と|F|U|N|C|T|I|O|N|を|使|い|分|け|る|:|も|う|少|し|詳|し|い|説|明|]|]|
-|
+[関数](nil)
+
+# QUOTEとFUNCTIONを使い分ける
+
+関数を引数として渡す書法では、[function](http://www.lispworks.com/reference/HyperSpec/Body/a_fn.htm)(#')や[quote](http://www.lispworks.com/reference/HyperSpec/Body/s_quote.htm)(')が使われますが、使われる状況によって意味合いが変ってくることがあります。
+
+### 局所関数と大域関数
+[quote](http://www.lispworks.com/reference/HyperSpec/Body/s_quote.htm)では、大域の関数を参照([symbol-function](http://www.lispworks.com/reference/HyperSpec/Body/f_symb_1.htm)の値と同じ)しますが、[function](http://www.lispworks.com/reference/HyperSpec/Body/a_fn.htm)ではもっとも内側のスコープの関数を参照します。
+
+```cl
+(defun foo (&rest args)
+  (format nil "global foo!!! => ~{~A~^ ~}" args))
+
+(defun bar ()
+  (flet ((foo (&rest args)
+           (format nil "local foo!!! => ~{~A~^ ~}" args)))
+    (list 
+     (apply #'foo '(1 2 3))
+     (apply 'foo '(1 2 3)))))
+
+(bar)
+;=> ("local foo!!! => 1 2 3" "global foo!!! => 1 2 3")
+```
+
+### もう少し詳しい説明
+- [[QUOTEとFUNCTIONを使い分ける:もう少し詳しい説明]]
+

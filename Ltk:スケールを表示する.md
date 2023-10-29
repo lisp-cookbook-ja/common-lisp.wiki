@@ -1,52 +1,52 @@
 <!-- (ctime 1619742073 cuser nil mtime 1619744709 muser nil) -->
-|*| |ス|ケ|ー|ル|
-|
-|
-|`|`|`|c|l|
-|;|;|;| |L|T|K|で|ス|ケ|ー|ル|
-|
-|(|q|l|:|q|u|i|c|k|l|o|a|d| |:|l|t|k|)|
-|
-|
-|;|;| |パ|ッ|ケ|ー|ジ|の|作|成|
-|(|d|e|f|p|a|c|k|a|g|e| |:|e|x|4|-|0|7|
-| | |(|:|u|s|e| |:|c|o|m|m|o|n|-|l|i|s|p|
-| | | | | | | | |:|l|t|k|)|
-| | |(|:|e|x|p|o|r|t| |:|m|a|i|n|)|)|
-|
-|(|i|n|-|p|a|c|k|a|g|e| |:|e|x|4|-|0|7|)|
-|
-|(|d|e|f|u|n| |m|a|i|n| |(|)|
-| | |(|w|i|t|h|-|l|t|k| |(|)|
-| | | | |(|w|m|-|t|i|t|l|e| |*|t|k|*| |"|S|c|a|l|e| |T|E|S|T|"|)|
-| | | | |(|l|e|t|*| |(|
-| | | | | | | | | | | |(|v|a|l|u|e|-|l|a|b|e|l| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|l|a|b|e|l|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|t|e|x|t| |"|S|t|a|r|t|!|"|)|)|
-|
-| | | | | | | | | | | |(|s|c|a|l|e| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|s|c|a|l|e|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|f|r|o|m| |0|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|t|o| |1|0|0|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|l|e|n|g|t|h| |3|0|0|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d| |(|l|a|m|b|d|a| |(|v|a|l|u|e|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|s|e|t|f| |(|t|e|x|t| |v|a|l|u|e|-|l|a|b|e|l|)| |v|a|l|u|e|)|)|)|)|
-|
-| | | | | | | | | | | |(|b|t|n|-|g|e|t|-|l|a|b|e|l| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|b|u|t|t|o|n|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|t|e|x|t| |"|G|e|t|S|c|a|l|e|V|a|l|u|e|"|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d| |(|l|a|m|b|d|a| |(|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|f|o|r|m|a|t| |t| |"|S|c|a|l|e|V|a|l|u|e| |i|s| |~|a|~|%|"| |(|t|e|x|t| |v|a|l|u|e|-|l|a|b|e|l|)|)|)|)|)|
-| | | | | | | | | | | |
-| | | | | | | | | | | |(|b|t|n|-|c|l|o|s|e| |(|m|a|k|e|-|i|n|s|t|a|n|c|e| |'|b|u|t|t|o|n|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|t|e|x|t| |"|C|l|o|s|e|"|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |:|c|o|m|m|a|n|d| |(|l|a|m|b|d|a| |(|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|f|o|r|m|a|t| |t| |"|ボ|タ|ン|を|押|し|ま|し|た|"|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|s|e|t|f| |*|e|x|i|t|-|m|a|i|n|l|o|o|p|*| |t|)|)|)|)|
-| | | | | | | | | | | |)|
-| | | | | | |(|p|a|c|k| |v|a|l|u|e|-|l|a|b|e|l|)|
-| | | | | | |(|p|a|c|k| |s|c|a|l|e|)|
-| | | | | | |(|p|a|c|k| |b|t|n|-|g|e|t|-|l|a|b|e|l|)|
-| | | | | | |(|p|a|c|k| |b|t|n|-|c|l|o|s|e|)|
-| | | | | | |)|)|)|
-|
-|(|m|a|i|n|)|
-|`|`|`|
-|
+* スケール
+
+
+```cl
+;;; LTKでスケール
+
+(ql:quickload :ltk)
+
+
+;; パッケージの作成
+(defpackage :ex4-07
+  (:use :common-lisp
+        :ltk)
+  (:export :main))
+
+(in-package :ex4-07)
+
+(defun main ()
+  (with-ltk ()
+    (wm-title *tk* "Scale TEST")
+    (let* (
+           (value-label (make-instance 'label
+                                       :text "Start!"))
+
+           (scale (make-instance 'scale
+                                 :from 0
+                                 :to 100
+                                 :length 300
+                                 :command (lambda (value)
+                                            (setf (text value-label) value))))
+
+           (btn-get-label (make-instance 'button
+                                         :text "GetScaleValue"
+                                         :command (lambda ()
+                                                    (format t "ScaleValue is ~a~%" (text value-label)))))
+           
+           (btn-close (make-instance 'button
+                                     :text "Close"
+                                     :command (lambda ()
+                                                (format t "ボタンを押しました")
+                                                (setf *exit-mainloop* t))))
+           )
+      (pack value-label)
+      (pack scale)
+      (pack btn-get-label)
+      (pack btn-close)
+      )))
+
+(main)
+```
+

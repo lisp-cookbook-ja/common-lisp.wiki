@@ -1,84 +1,84 @@
 <!-- (ctime 1620087092 cuser nil mtime 1620087217 muser nil) -->
-|[|[|L|t|k|:|電|卓|ア|プ|リ|(|ボ|タ|ン|応|用|)|]|]|と|同|様|の|も|の|を|C|A|P|I|で|作|成|し|た|例|で|す|。|
-|
-|
-|`|`|`|c|l|
-|;|;| |h|t|t|p|:|/|/|k|a|o|l|i|n|.|u|n|i|c|e|.|f|r|/|S|T|k|/|S|T|k|.|h|t|m|l|
-|;|;| |S|T|k|-|4|.|0|.|1|/|D|e|m|o|s|/|c|a|l|c|.|s|t|k|l|o|s| |を|参|考|に|L|i|s|p|W|o|r|k|s| |C|A|P|I|へ|移|植|
-|
-|(|d|e|f|p|a|c|k|a|g|e| |c|a|l|c|
-| | |(|:|u|s|e| |c|l| |c|a|p|i|)|)|
-|
-|(|i|n|-|p|a|c|k|a|g|e| |c|a|l|c|)|
-|
-|(|d|e|f|u|n| |d|i|g|i|t|?| |(|s|)|
-| | |(|o|r| |(|p|a|r|s|e|-|i|n|t|e|g|e|r| |s| |:|j|u|n|k|-|a|l|l|o|w|e|d| |T|)|
-| | | | | | |(|s|t|r|i|n|g|=| |s| |"|.|"|)|)|)|
-|
-|(|d|e|f|c|l|a|s|s| |c|a|l|c|-|s|c|r|e|e|n| |(|t|i|t|l|e|-|p|a|n|e|)|
-| | |(|(|r|e|s|u|l|t| |:|i|n|i|t|f|o|r|m| |0| |:|a|c|c|e|s|s|o|r| |r|e|s|u|l|t|)|
-| | | |(|p|r|e|v|i|o|u|s|-|a|c|t|i|o|n| |:|i|n|i|t|f|o|r|m| |"|"| |:|a|c|c|e|s|s|o|r| |p|r|e|v|i|o|u|s|-|a|c|t|i|o|n|)|
-| | | |(|a|c|c| |:|i|n|i|t|f|o|r|m| |0| |:|a|c|c|e|s|s|o|r| |a|c|c|)|
-| | | |(|o|p|e|r|a|t|o|r| |:|i|n|i|t|f|o|r|m| |#|'|+| |:|a|c|c|e|s|s|o|r| |o|p|e|r|a|t|o|r|)|)|)|
-|
-|(|d|e|f|m|e|t|h|o|d| |v|a|l|u|e| |(|(|o|b|j| |c|a|l|c|-|s|c|r|e|e|n|)|)|
-| | |(|r|e|a|d|-|f|r|o|m|-|s|t|r|i|n|g| |(|t|i|t|l|e|-|p|a|n|e|-|t|e|x|t| |o|b|j|)| |n|i|l| |0|)|)|
-|
-|(|d|e|f|m|e|t|h|o|d| |(|s|e|t|f| |r|e|s|u|l|t|)| |:|a|f|t|e|r| |(|v|a|l| |(|o|b|j| |c|a|l|c|-|s|c|r|e|e|n|)|)|
-| | |(|s|e|t|f| |(|t|i|t|l|e|-|p|a|n|e|-|t|e|x|t| |o|b|j|)| |
-| | | | | | | | |(|p|r|i|n|c|-|t|o|-|s|t|r|i|n|g| |(|s|l|o|t|-|v|a|l|u|e| |o|b|j| |'|r|e|s|u|l|t|)|)|)|)|
-|
-|(|d|e|f|i|n|e|-|i|n|t|e|r|f|a|c|e| |c|a|l|c| |(|)|
-| | |(|)|
-| | |(|:|p|a|n|e|s|
-| | | |(|s|c|r|e|e|n| |c|a|l|c|-|s|c|r|e|e|n| |:|t|e|x|t| |"|0|"|)|
-| | | |(|b|u|t|t|o|n|s| |p|u|s|h|-|b|u|t|t|o|n|-|p|a|n|e|l| |
-| | | | | | | | | | | | |:|i|t|e|m|s| |'|(|"|O|f|f|"| | |"|S|q|r|t|"| | |"|C|"| | |"|/|"|
-| | | | | | | | | | | | | | | | | | | | | |"|7|"| | | | |"|8|"| | | | |"|9|"| | |"|*|"|
-| | | | | | | | | | | | | | | | | | | | | |"|4|"| | | | |"|5|"| | | | |"|6|"| | |"|-|"|
-| | | | | | | | | | | | | | | | | | | | | |"|1|"| | | | |"|2|"| | | | |"|3|"| | |"|+|"|
-| | | | | | | | | | | | | | | | | | | | | |"|0|"| | | | |"|.|"| | | |"|+|/|-|"| |"|=|"|)|
-| | | | | | | | | | | | |:|l|a|y|o|u|t|-|c|l|a|s|s| |'|g|r|i|d|-|l|a|y|o|u|t|
-| | | | | | | | | | | | |:|l|a|y|o|u|t|-|a|r|g|s| |'|(|:|c|o|l|u|m|n|s| |4|)|
-| | | | | | | | | | | | |:|s|e|l|e|c|t|i|o|n|-|c|a|l|l|b|a|c|k| |#|'|e|x|e|c|u|t|e|-|a|c|t|i|o|n|
-| | | | | | | | | | | | |:|c|a|l|l|b|a|c|k|-|t|y|p|e| |'|(|:|i|n|t|e|r|f|a|c|e| |:|d|a|t|a|)|)|)|
-| | |(|:|l|a|y|o|u|t|s| |(|m|a|i|n| |c|o|l|u|m|n|-|l|a|y|o|u|t| |'|(|s|c|r|e|e|n| |b|u|t|t|o|n|s|)|)|)|)|
-|
-|(|d|e|f|m|e|t|h|o|d| |e|x|e|c|u|t|e|-|a|c|t|i|o|n| |(|(|i|t|f| |c|a|l|c|)| |s|t|r|)|
-| | |(|w|i|t|h|-|a|c|c|e|s|s|o|r|s| |(|(|o|p|e|r|a|t|o|r| |o|p|e|r|a|t|o|r|)|
-| | | | | | | | | | | | | | | | | | | |(|r|e|s|u|l|t| |r|e|s|u|l|t|)|
-| | | | | | | | | | | | | | | | | | | |(|a|c|c| |a|c|c|)|
-| | | | | | | | | | | | | | | | | | | |(|p|r|e|v|i|o|u|s|-|a|c|t|i|o|n| |p|r|e|v|i|o|u|s|-|a|c|t|i|o|n|)|
-| | | | | | | | | | | | | | | | | | | |(|v|a|l|u|e| |v|a|l|u|e|)|
-| | | | | | | | | | | | | | | | | | | |(|t|e|x|t| |t|i|t|l|e|-|p|a|n|e|-|t|e|x|t|)|)|
-| | | | | | | | | | | | | | | | | | |(|s|l|o|t|-|v|a|l|u|e| |i|t|f| |'|s|c|r|e|e|n|)|
-| | | | |(|c|o|n|d| |(|(|s|t|r|i|n|g|=| |s|t|r| |"|O|f|f|"|)| | |(|d|e|s|t|r|o|y| |i|t|f|)|)|
-| | | | | | | | | | |(|(|s|t|r|i|n|g|=| |s|t|r| |"|S|q|r|t|"|)| |(|s|e|t|q| |r|e|s|u|l|t| |(|s|q|r|t| |v|a|l|u|e|)|)|)|
-| | | | | | | | | | |(|(|s|t|r|i|n|g|=| |s|t|r| |"|C|"|)| | | | |(|s|e|t|q| |r|e|s|u|l|t| |0|)|)|
-| | | | | | | | | | |(|(|s|t|r|i|n|g|=| |s|t|r| |"|/|"|)| | | | |(|s|e|t|q| |o|p|e|r|a|t|o|r| |#|'|/|)|)|
-| | | | | | | | | | |(|(|s|t|r|i|n|g|=| |s|t|r| |"|*|"|)| | | | |(|s|e|t|q| |o|p|e|r|a|t|o|r| |#|'|*|)|)|
-| | | | | | | | | | |(|(|s|t|r|i|n|g|=| |s|t|r| |"|-|"|)| | | | |(|s|e|t|q| |o|p|e|r|a|t|o|r| |#|'|-|)|)|
-| | | | | | | | | | |(|(|s|t|r|i|n|g|=| |s|t|r| |"|+|"|)| | | | |(|s|e|t|q| |o|p|e|r|a|t|o|r| |#|'|+|)|)|
-| | | | | | | | | | |(|(|s|t|r|i|n|g|=| |s|t|r| |"|+|/|-|"|)| | |(|s|e|t|q| |r|e|s|u|l|t| |(|-| |v|a|l|u|e|)|)|)|
-| | | | | | | | | | |(|(|s|t|r|i|n|g|=| |s|t|r| |"|=|"|)|
-| | | | | | | | | | | |(|s|e|t|f| |r|e|s|u|l|t| |(|f|u|n|c|a|l|l| |o|p|e|r|a|t|o|r| |a|c|c| |v|a|l|u|e|)|)|)|
-| | | | | | | | | | |(|'|E|L|S|E|
-| | | | | | | | | | | |(|s|e|t|q| |r|e|s|u|l|t| |(|i|f| |(|d|i|g|i|t|?| |p|r|e|v|i|o|u|s|-|a|c|t|i|o|n|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|c|o|n|c|a|t|e|n|a|t|e| |'|s|t|r|i|n|g| |t|e|x|t| |s|t|r|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|p|r|o|g|n|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |(|s|e|t|q| |a|c|c| |v|a|l|u|e|)|
-| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |s|t|r|)|)|)|)|)|
-| | | | |(|s|e|t|q| |p|r|e|v|i|o|u|s|-|a|c|t|i|o|n| |s|t|r|)|)|)|
-|
-|(|d|e|f|u|n| |c|a|l|c| |(|)|
-| | |(|f|i|n|d|-|i|n|t|e|r|f|a|c|e| |'|c|a|l|c|)|)|
-|
-|;|;| |実|行|
-|(|c|a|l|c|)|
-|`|`|`|
-|
-|#| |参|考|
-|
-|-| |[|[|L|t|k|:|電|卓|ア|プ|リ|(|ボ|タ|ン|応|用|)|]|]|
-|
-|
+[[Ltk:電卓アプリ(ボタン応用)]]と同様のものをCAPIで作成した例です。
+
+
+```cl
+;; http://kaolin.unice.fr/STk/STk.html
+;; STk-4.0.1/Demos/calc.stklos を参考にLispWorks CAPIへ移植
+
+(defpackage calc
+  (:use cl capi))
+
+(in-package calc)
+
+(defun digit? (s)
+  (or (parse-integer s :junk-allowed T)
+      (string= s ".")))
+
+(defclass calc-screen (title-pane)
+  ((result :initform 0 :accessor result)
+   (previous-action :initform "" :accessor previous-action)
+   (acc :initform 0 :accessor acc)
+   (operator :initform #'+ :accessor operator)))
+
+(defmethod value ((obj calc-screen))
+  (read-from-string (title-pane-text obj) nil 0))
+
+(defmethod (setf result) :after (val (obj calc-screen))
+  (setf (title-pane-text obj) 
+        (princ-to-string (slot-value obj 'result))))
+
+(define-interface calc ()
+  ()
+  (:panes
+   (screen calc-screen :text "0")
+   (buttons push-button-panel 
+            :items '("Off"  "Sqrt"  "C"  "/"
+                     "7"    "8"    "9"  "*"
+                     "4"    "5"    "6"  "-"
+                     "1"    "2"    "3"  "+"
+                     "0"    "."   "+/-" "=")
+            :layout-class 'grid-layout
+            :layout-args '(:columns 4)
+            :selection-callback #'execute-action
+            :callback-type '(:interface :data)))
+  (:layouts (main column-layout '(screen buttons))))
+
+(defmethod execute-action ((itf calc) str)
+  (with-accessors ((operator operator)
+                   (result result)
+                   (acc acc)
+                   (previous-action previous-action)
+                   (value value)
+                   (text title-pane-text))
+                  (slot-value itf 'screen)
+    (cond ((string= str "Off")  (destroy itf))
+          ((string= str "Sqrt") (setq result (sqrt value)))
+          ((string= str "C")    (setq result 0))
+          ((string= str "/")    (setq operator #'/))
+          ((string= str "*")    (setq operator #'*))
+          ((string= str "-")    (setq operator #'-))
+          ((string= str "+")    (setq operator #'+))
+          ((string= str "+/-")  (setq result (- value)))
+          ((string= str "=")
+           (setf result (funcall operator acc value)))
+          ('ELSE
+           (setq result (if (digit? previous-action)
+                            (concatenate 'string text str)
+                            (progn
+                              (setq acc value)
+                              str)))))
+    (setq previous-action str)))
+
+(defun calc ()
+  (find-interface 'calc))
+
+;; 実行
+(calc)
+```
+
+# 参考
+
+- [[Ltk:電卓アプリ(ボタン応用)]]
+
+

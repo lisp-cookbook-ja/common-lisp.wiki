@@ -1,31 +1,31 @@
 <!-- (ctime 1229489628 cuser nil mtime 1229489727 muser nil) -->
-|[|[|S|L|I|M|E|]|]|
-|
-|#| |S|L|I|M|E|:|日|本|語|関|係|の|設|定|:|L|i|s|p|W|o|r|k|s|
-|
-|最|新|の|C|V|S|版|S|L|I|M|E|で|は|、|U|T|F|-|8|に|設|定|す|る|こ|と|に|よ|り|S|L|I|M|E|で|も|日|本|語|を|扱|う|こ|と|が|可|能|で|す|。|
-|-| |[|[|C|L|i|k|i|:|f|l|e|x|i|-|s|t|r|e|a|m|s|]|]|
-|が|必|要|で|す|。|
-|
-|#|#|#| |処|理|系|側|(|S|W|A|N|K|側|)|の|設|定|
-|
-|
-|`|`|`|c|l|
-|(|l|w|:|s|e|t|-|d|e|f|a|u|l|t|-|c|h|a|r|a|c|t|e|r|-|e|l|e|m|e|n|t|-|t|y|p|e| |'|l|w|:|s|i|m|p|l|e|-|c|h|a|r|)|
-|(|s|e|t|q| |S|T|R|E|A|M|:|:|*|D|E|F|A|U|L|T|-|E|X|T|E|R|N|A|L|-|F|O|R|M|A|T|*| |'|(|:|u|t|f|-|8| |:|e|o|l|-|s|t|y|l|e| |:|l|f|)|)|
-|`|`|`|
-|
-|#|#|#| |S|L|I|M|E|側|の|設|定|
-|
-|`|`|`|c|l|
-|(|s|e|t|q| |s|l|i|m|e|-|n|e|t|-|c|o|d|i|n|g|-|s|y|s|t|e|m| |'|u|t|f|-|8|-|u|n|i|x|)|
-|`|`|`|
-|
-|#|#|#| |注|意|点|
-|L|i|s|p|W|o|r|k|s|の|試|用|版|で|は|、|E|m|a|c|s|内|か|ら|起|動|で|き|な|い|の|で|、|S|W|A|N|K|を|別|起|動|し|て|、|s|l|i|m|e|-|c|o|n|n|e|c|t|で|接|続|す|る|利|用|形|態|に|な|り|ま|す|。|
-|
-|#|#| |参|考|
-|-| |[|h|t|t|p|:|/|/|c|o|m|m|o|n|-|l|i|s|p|.|n|e|t|/|p|i|p|e|r|m|a|i|l|/|s|l|i|m|e|-|d|e|v|e|l|/|2|0|0|8|-|S|e|p|t|e|m|b|e|r|/|0|1|5|5|8|0|.|h|t|m|l| |s|l|i|m|e|-|d|e|v|e|l|:|U|T|F|-|8| |s|u|p|p|o|r|t| |f|o|r| |s|l|i|m|e| |i|n| |L|i|s|p|w|o|r|k|s| |b|a|c|k| |e|n|d|]|
-|
-|
-|
+[[SLIME]]
+
+# SLIME:日本語関係の設定:LispWorks
+
+最新のCVS版SLIMEでは、UTF-8に設定することによりSLIMEでも日本語を扱うことが可能です。
+- [[CLiki:flexi-streams]]
+が必要です。
+
+### 処理系側(SWANK側)の設定
+
+
+```cl
+(lw:set-default-character-element-type 'lw:simple-char)
+(setq STREAM::*DEFAULT-EXTERNAL-FORMAT* '(:utf-8 :eol-style :lf))
+```
+
+### SLIME側の設定
+
+```cl
+(setq slime-net-coding-system 'utf-8-unix)
+```
+
+### 注意点
+LispWorksの試用版では、Emacs内から起動できないので、SWANKを別起動して、slime-connectで接続する利用形態になります。
+
+## 参考
+- [http://common-lisp.net/pipermail/slime-devel/2008-September/015580.html slime-devel:UTF-8 support for slime in Lispworks back end]
+
+
+

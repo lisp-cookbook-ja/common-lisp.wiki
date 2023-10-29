@@ -1,13 +1,14 @@
 <!-- (ctime 1229134338 cuser nil mtime 1335997943 muser nil) -->
-|[|[|m|u|d|b|a|l|l|s|]|]|
-|#| |m|u|d|b|a|l|l|s|を|使|う|
-|m|u|d|b|a|l|l|s|は|プ|ロ|ジ|ェ|ク|ト|が|無|く|な|っ|て|し|ま|い|ま|し|た|。|~|%|
-|2|0|1|2|年|現|在|は|、|q|u|i|c|k|l|i|s|p|が|メ|ジ|ャ|ー|に|な|っ|て|い|ま|す|。|
-|
-|h|t|t|p|:|/|/|m|u|d|b|a|l|l|s|.|c|o|m|/|
-|
-|-| |(|m|b|:|s|e|a|r|c|h| |"|p|p|c|r|e|"|)|
-|-| |(|m|b|:|i|n|s|t|a|l|l| |:|c|l|-|p|p|c|r|e|)|
-|-| |(|m|b|:|l|o|a|d| |:|c|l|-|p|p|c|r|e|)|
-|
-|
+[[mudballs]]
+# mudballsを使う
+mudballsはプロジェクトが無くなってしまいました。
+
+2012年現在は、quicklispがメジャーになっています。
+
+http://mudballs.com/
+
+- (mb:search "ppcre")
+- (mb:install :cl-ppcre)
+- (mb:load :cl-ppcre)
+
+

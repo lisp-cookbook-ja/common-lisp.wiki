@@ -1,30 +1,31 @@
 <!-- (ctime 1336734222 cuser nil mtime 1336734222 muser nil) -->
-|こ|の|ペ|ー|ジ|で|は|、|[|[|C|L|i|k|i|:|p|l|e|x|i|p|p|u|s|-|x|p|a|t|h|]|]|を|組|み|合|せ|る|例|を|紹|介|し|て|い|ま|す|~|%|
-|#|#| |ラ|イ|ブ|ラ|リ|の|導|入|方|法|
-|
-|`|`|`|c|l|
-|(|q|l|:|q|u|i|c|k|l|o|a|d| |:|x|p|a|t|h|)|
-|`|`|`|
-|X|M|L|文|章|構|築|
-|
-|`|`|`|c|l|
-|(|d|e|f|p|a|r|a|m|e|t|e|r| |*|d|o|c|*|
-| | |(|c|x|m|l|:|p|a|r|s|e|
-| | | |"|<|a|>|<|b|>|<|c|>|1|<|/|c|>|<|/|b|>|<|/|a|>|"|
-| | | |(|s|t|p|:|m|a|k|e|-|b|u|i|l|d|e|r|)|)|)|
-|`|`|`|
-|x|p|a|t|h|で|/|a|/|b|/|c|を|探|す|
-|
-|`|`|`|c|l|
-|(|s|t|p|:|s|t|r|i|n|g|-|v|a|l|u|e| |(|x|p|a|t|h|:|f|i|r|s|t|-|n|o|d|e| |(|x|p|a|t|h|:|e|v|a|l|u|a|t|e| |"|/|a|/|b|/|c|"| |*|d|o|c|*|)|)|)|
-|;|=|>| | |"|1|"|
-|`|`|`|
-|x|p|a|t|h|は|使|わ|ず|、|c|x|m|l|-|s|t|p|パ|ッ|ケ|ー|ジ|の|関|数|の|み|で|の|実|現|
-|
-|`|`|`|c|l|
-|(|f|l|e|t| |(|(|f|c| |(|n|a|m|e| |p|a|r|e|n|t|)|
-| | | | | | | | | |(|s|t|p|:|f|i|n|d|-|c|h|i|l|d| |n|a|m|e| |p|a|r|e|n|t| |:|k|e|y| |#|'|s|t|p|:|l|o|c|a|l|-|n|a|m|e| |:|t|e|s|t| |#|'|s|t|r|i|n|g|=|)|)|)|
-| | |(|s|t|p|:|s|t|r|i|n|g|-|v|a|l|u|e| |(|f|c| |"|c|"| |(|f|c| |"|b|"| |(|f|c| |"|a|"| |*|d|o|c|*|)|)|)|)|)|
-|;|=|>| | |"|1|"|
-|`|`|`|
-|
+このページでは、[[CLiki:plexippus-xpath]]を組み合せる例を紹介しています
+
+## ライブラリの導入方法
+
+```cl
+(ql:quickload :xpath)
+```
+XML文章構築
+
+```cl
+(defparameter *doc*
+  (cxml:parse
+   "<a><b><c>1</c></b></a>"
+   (stp:make-builder)))
+```
+xpathで/a/b/cを探す
+
+```cl
+(stp:string-value (xpath:first-node (xpath:evaluate "/a/b/c" *doc*)))
+;=>  "1"
+```
+xpathは使わず、cxml-stpパッケージの関数のみでの実現
+
+```cl
+(flet ((fc (name parent)
+         (stp:find-child name parent :key #'stp:local-name :test #'string=)))
+  (stp:string-value (fc "c" (fc "b" (fc "a" *doc*)))))
+;=>  "1"
+```
+
