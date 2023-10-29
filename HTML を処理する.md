@@ -3,7 +3,7 @@
 
 # HTML を処理する
 
-HTML から必要な情報を抜き出すためのライブラリは様々ありますが、下記では、[CLiki:closure-html](www.cliki.net/closure-html)を使用しています。
+HTML から必要な情報を抜き出すためのライブラリは様々ありますが、下記では、[CLiki:closure-html](//www.cliki.net/closure-html)を使用しています。
 
 # drakma:http-requestでWilikiのページ一覧を取得し
 # <li>の項目の数を数える

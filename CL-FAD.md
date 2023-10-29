@@ -1,7 +1,7 @@
 <!-- (ctime 1432468963 cuser nil mtime 1432468963 muser nil) -->
 [[入出力]] [[ファイル処理]] [[CL-FAD]] [[ライブラリ]]
 
-[CLiki:CL-FAD](www.cliki.net/CL-FAD) は ディレクトリやパス関連の判定の処理系ごとの違いを吸収して可搬性を向上させるライブラリ
+[CLiki:CL-FAD](//www.cliki.net/CL-FAD) は ディレクトリやパス関連の判定の処理系ごとの違いを吸収して可搬性を向上させるライブラリ
 
 
 

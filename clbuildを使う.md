@@ -1,7 +1,7 @@
 <!-- (ctime 1238075435 cuser nil mtime 1257333862 muser nil) -->
 [[ライブラリ管理]]
 
-[CLiki:clbuild](www.cliki.net/clbuild)はオープンソースで公開されているCommon Lispパッケージのソースの最新版を取得してasdfから利用可能な形にセットアップしてくれるUNIXのコマンドラインツールです。bashのスクリプトとして書かれています。
+[CLiki:clbuild](//www.cliki.net/clbuild)はオープンソースで公開されているCommon Lispパッケージのソースの最新版を取得してasdfから利用可能な形にセットアップしてくれるUNIXのコマンドラインツールです。bashのスクリプトとして書かれています。
 
 一度インストールしたCommon Lispパッケージをとても簡単に最新版に更新できるので、常に開発中のコードの最前線を追いかけるような利用スタイルに向いています。
 

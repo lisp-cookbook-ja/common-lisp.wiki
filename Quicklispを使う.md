@@ -1,7 +1,7 @@
 <!-- (ctime 1292893400 cuser nil mtime 1299547197 muser nil) -->
 [[ライブラリ管理]]
 
-[CLiki:Quicklisp](www.cliki.net/Quicklisp)はZach Beaneが開発しているライブラリ管理ツールです。まだBetaリリースですが、多くのライブラリが登録されておりLinux,Mac,Windowsにも対応しています。
+[CLiki:Quicklisp](//www.cliki.net/Quicklisp)はZach Beaneが開発しているライブラリ管理ツールです。まだBetaリリースですが、多くのライブラリが登録されておりLinux,Mac,Windowsにも対応しています。
 
 # インストール
 

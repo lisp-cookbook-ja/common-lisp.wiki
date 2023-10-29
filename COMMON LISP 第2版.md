@@ -4,5 +4,5 @@
 # COMMON LISP 第2版
 
 Guy L. Steele Jr.著 井田昌之翻訳監修
-[isbn:4320025881](www.amazon.co.jp/exec/obidos/ASIN/4320025881)
+[isbn:4320025881](//www.amazon.co.jp/exec/obidos/ASIN/4320025881)
 

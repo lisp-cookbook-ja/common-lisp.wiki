@@ -7,5 +7,5 @@
 - [[teepeedee2]]
 
 :その他:
-[CLiki:HTTP server](www.cliki.net/HTTP server)
+[CLiki:HTTP server](//www.cliki.net/HTTP server)
 

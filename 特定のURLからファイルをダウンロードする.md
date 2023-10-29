@@ -1,7 +1,7 @@
 <!-- (ctime 1431153805 cuser nil mtime 1431269795 muser nil) -->
 [[インターネットサービス]] [[trivial-http]] [[ライブラリ]]
 # 特定のURLからファイルをダウンロードする	
-[CLiki:trivial-http](www.cliki.net/trivial-http)を利用
+[CLiki:trivial-http](//www.cliki.net/trivial-http)を利用
 
 ```cl
 (ql:quickload :trivial-http)
@@ -17,7 +17,7 @@
 ;    "http://www.lisperati.com/lisplogo_alien.svg" ;ダウンロードしたURL
 ```
 
-[CLiki:drakma](www.cliki.net/drakma)を利用してダウンロードクライアントを作成
+[CLiki:drakma](//www.cliki.net/drakma)を利用してダウンロードクライアントを作成
 
 ```cl
 (defun download-file (filename uri)

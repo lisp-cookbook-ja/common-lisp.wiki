@@ -3,14 +3,14 @@
 # 文字列の日付をUniversal Timeに変換する
 パーズするライブラリが様々存在するので利用できます。
 
-[CLiki:Metatilities](www.cliki.net/Metatilities)
+[CLiki:Metatilities](//www.cliki.net/Metatilities)
 
 ```cl
 (metatilities:parse-date-and-time "Saturday, November 22, 2008")
 ;=> 3436268400
 ```
 
-[CLiki:net-telent-date](www.cliki.net/net-telent-date)
+[CLiki:net-telent-date](//www.cliki.net/net-telent-date)
 
 ```cl
 (date:parse-time "Mon, 04 Jun 2001 17:16:05")
@@ -23,7 +23,7 @@
 ;=> 3155554800
 ```
 
-[CLiki:local-time](www.cliki.net/local-time)
+[CLiki:local-time](//www.cliki.net/local-time)
 
 ```cl
 ;; ISO 8601形式
