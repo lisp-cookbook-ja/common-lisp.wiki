@@ -21,5 +21,5 @@ LispWorksの開発環境自体がCAPIで構成されています。
 ;;- [[Ltk:ウィジェットスタイルを変更する]]
 
 # 参考リンク 
-- [http://www.lispworks.com/documentation/lw71/CAPI-U/html/capi-u.htm LispWorks 7.1: CAPI User Guide and Reference Manual]
+- [LispWorks 7.1: CAPI User Guide and Reference Manual](http://www.lispworks.com/documentation/lw71/CAPI-U/html/capi-u.htm)
 

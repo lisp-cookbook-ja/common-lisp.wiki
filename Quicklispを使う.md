@@ -5,7 +5,7 @@
 
 # インストール
 
-インストールは非常に簡単で、[http://beta.quicklisp.org/quicklisp.lisp quicklisp.lisp]をダウンロードしてきて、
+インストールは非常に簡単で、[quicklisp.lisp](http://beta.quicklisp.org/quicklisp.lisp)をダウンロードしてきて、
 処理系からloadしたら、以下のように自動セットアップを実行するだけです。
 
 ```cl
@@ -98,7 +98,7 @@ Quicklispのリポジトリに登録されているライブラリは毎月更�
 
 # 自分のライブラリを登録してもらうには
 
-[https://github.com/quicklisp/quicklisp-projects/issues GitHub]にアクセスし、左のCreate Issueをクリックします。タイトルに自分のライブラリ名、本文にライブラリの内容などを入力して登録します。
+[GitHub](https://github.com/quicklisp/quicklisp-projects/issues)にアクセスし、左のCreate Issueをクリックします。タイトルに自分のライブラリ名、本文にライブラリの内容などを入力して登録します。
 
 ビルドできることが確認され、次のアップデートサイクルのときに登録されます。
 

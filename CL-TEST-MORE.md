@@ -88,7 +88,7 @@ Quicklisp([[Quicklispを使う]])でインストールできます。
 
 # スクリプトとしての実行
 
-[http://tips.lisp-users.org/common-lisp/index.cgi?%e3%82%b9%e3%82%af%e3%83%aa%e3%83%97%e3%83%88%e3%81%ae%e5%ae%9f%e8%a1%8c スクリプトとして実行]する場合、通常の実行と以下の点で異なります。
+[スクリプトとして実行](http://tips.lisp-users.org/common-lisp/index.cgi?%e3%82%b9%e3%82%af%e3%83%aa%e3%83%97%e3%83%88%e3%81%ae%e5%ae%9f%e8%a1%8c)する場合、通常の実行と以下の点で異なります。
 
 - 終了時に自動で結果を集計、表示
 - 途中でエラーが出たときにデバッガを表示せず終了

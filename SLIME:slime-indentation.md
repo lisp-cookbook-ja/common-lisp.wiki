@@ -131,6 +131,6 @@ Specify Common Lisp indentation style:
 
 # 参考資料
 
-- [https://github.com/slime/slime/blob/master/contrib/slime-cl-indent.el slime-cl-indent.el]
-- "[http://common-lisp.net/project/slime/doc/html/Loading-Contribs.html#Loading-Contribs 8.1 Loading Contrib Packages]" - [http://common-lisp.net/project/slime/doc/html/ SLIME User Manual]
+- [slime-cl-indent.el](https://github.com/slime/slime/blob/master/contrib/slime-cl-indent.el)
+- "[8.1 Loading Contrib Packages](http://common-lisp.net/project/slime/doc/html/Loading-Contribs.html#Loading-Contribs)" - [SLIME User Manual](http://common-lisp.net/project/slime/doc/html/)
 

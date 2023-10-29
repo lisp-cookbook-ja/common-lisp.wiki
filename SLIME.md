@@ -7,7 +7,7 @@
 
 # 概説
 
-[http://common-lisp.net/project/slime/ SLIME]（The Superior Lisp Interaction Mode for Emacs）は、[http://ja.wikipedia.org/wiki/Emacs Emacs]のCommon Lisp開発環境です。
+[SLIME](http://common-lisp.net/project/slime/)（The Superior Lisp Interaction Mode for Emacs）は、[Emacs](http://ja.wikipedia.org/wiki/Emacs)のCommon Lisp開発環境です。
 
 - lisp-modeを強化するマイナーモードのslime-mode
 - Emacsのユーザインターフェースを利用したデバッガのSLDB
@@ -32,8 +32,8 @@
 
 紹介動画があります。百聞は一見にしかず、ですから、SLIMEが実際にどういったものか知りたいなら、見てみると良いでしょう。
 
-- [http://common-lisp.net/project/movies/movies/slime.mov slime.mov]（英語）
-- [http://www.unixuser.org/~euske/vnc2swf/slime.html SLIME on Linux]（英語）
+- [slime.mov](http://common-lisp.net/project/movies/movies/slime.mov)（英語）
+- [SLIME on Linux](http://www.unixuser.org/~euske/vnc2swf/slime.html)（英語）
 
 ----
 
@@ -41,7 +41,7 @@
 
 ## UNIX系OS
 
-SLIMEをダウンロードします。[http://common-lisp.net/project/slime/ ウェブサイト]から、[http://common-lisp.net/project/slime/snapshots/slime-current.tgz CVSスナップショット]をダウンロードするのが簡単です。
+SLIMEをダウンロードします。[ウェブサイト](http://common-lisp.net/project/slime/)から、[CVSスナップショット](http://common-lisp.net/project/slime/snapshots/slime-current.tgz)をダウンロードするのが簡単です。
 
 
 ```cl

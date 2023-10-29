@@ -155,8 +155,8 @@
 
 # 参考文献
 
-- [https://github.com/vii/cl-irregsexp/blob/master/src/bind.lisp src/bind.lisp]
-- [https://github.com/vii/cl-irregsexp/blob/master/t/bind.lisp t/bind.lisp]
-- [https://github.com/vii/cl-irregsexp/blob/master/t/find.lisp t/find.lisp]
-- [http://ja.wikipedia.org/wiki/%E6%AD%A3%E8%A6%8F%E8%A1%A8%E7%8F%BE 正規表現 - Wikipedia]
+- [src/bind.lisp](https://github.com/vii/cl-irregsexp/blob/master/src/bind.lisp)
+- [t/bind.lisp](https://github.com/vii/cl-irregsexp/blob/master/t/bind.lisp)
+- [t/find.lisp](https://github.com/vii/cl-irregsexp/blob/master/t/find.lisp)
+- [正規表現 - Wikipedia](http://ja.wikipedia.org/wiki/%E6%AD%A3%E8%A6%8F%E8%A1%A8%E7%8F%BE)
 

@@ -1,7 +1,7 @@
 <!-- (ctime 1346850276 cuser nil mtime 1346932427 muser nil) -->
 [[JSON]] [[cl-json]] [[yason]]
 
-[http://ja.wikipedia.org/wiki/JavaScript_Object_Notation JSON]を扱う場合、専用のライブラリを使うと簡単です。
+[JSON](http://ja.wikipedia.org/wiki/JavaScript_Object_Notation)を扱う場合、専用のライブラリを使うと簡単です。
 
 # CL-JSON
 
@@ -30,9 +30,9 @@ JSONデータとCommon Lispのオブジェクトを変換するためのライ�
 
 # YASON
 
-CL-JSONと目的やできることが似ていますが、単純な仕組みになっています。JSONデータから[http://ja.wikipedia.org/wiki/Common_Lisp_Object_System CLOS]オブジェクトへの直接的な変換はサポートしていません。
+CL-JSONと目的やできることが似ていますが、単純な仕組みになっています。JSONデータから[CLOS](http://ja.wikipedia.org/wiki/Common_Lisp_Object_System)オブジェクトへの直接的な変換はサポートしていません。
 
-JSONデータをパースするには[http://common-lisp.net/project/yason/#parse yason:parse]を使います。
+JSONデータをパースするには[yason:parse](http://common-lisp.net/project/yason/#parse)を使います。
 
 
 ```cl
@@ -43,7 +43,7 @@ JSONデータをパースするには[http://common-lisp.net/project/yason/#pars
 ;   (("y" . 1) ("x" . 0))
 ```
 
-yason:parseに入力として指定できるのは[http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_s.htm#string 文字列]と[http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_s.htm#stream ストリーム]のどちらかです。
+yason:parseに入力として指定できるのは[文字列](http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_s.htm#string)と[ストリーム](http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_s.htm#stream)のどちらかです。
 
 
 ```cl
@@ -61,11 +61,11 @@ yason:parseに入力として指定できるのは[http://www.lispworks.com/docu
 
 JSONオブジェクトは
 
-- [http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_a.htm#association_list 連想リスト]
-- [http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_p.htm#property_list プロパティリスト]
-- [http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_h.htm#hash_table ハッシュテーブル]
+- [連想リスト](http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_a.htm#association_list)
+- [プロパティリスト](http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_p.htm#property_list)
+- [ハッシュテーブル](http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_h.htm#hash_table)
 
-に変換できます。JSONデータとCommon Lispオブジェクトの対応の詳細は[http://common-lisp.net/project/yason/#mapping Mapping between JSON and CL datatypes]を見てください。
+に変換できます。JSONデータとCommon Lispオブジェクトの対応の詳細は[Mapping between JSON and CL datatypes](http://common-lisp.net/project/yason/#mapping)を見てください。
 
 
 ```cl
@@ -85,9 +85,9 @@ JSONオブジェクトは
 
 JSONデータへのエンコードには
 
-- [http://common-lisp.net/project/yason/#encode yason:encode]
-- [http://common-lisp.net/project/yason/#encode-alist yason:encode-alist]
-- [http://common-lisp.net/project/yason/#encode-plist yason:encode-plist]
+- [yason:encode](http://common-lisp.net/project/yason/#encode)
+- [yason:encode-alist](http://common-lisp.net/project/yason/#encode-alist)
+- [yason:encode-plist](http://common-lisp.net/project/yason/#encode-plist)
 
 を使います。エンコードされた結果はストリームに書き出されます。
 
@@ -121,7 +121,7 @@ JSONデータへのエンコードには
 ;-> {"X":0,"Y":1}
 ```
 
-yason:encodeは[http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_g.htm#generic_function 総称関数]なので、[http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_m.htm#method メソッド]を定義することでユーザ定義のCLOSオブジェクトを直接エンコードできるようになります。
+yason:encodeは[総称関数](http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_g.htm#generic_function)なので、[メソッド](http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_m.htm#method)を定義することでユーザ定義のCLOSオブジェクトを直接エンコードできるようになります。
 
 
 ```cl

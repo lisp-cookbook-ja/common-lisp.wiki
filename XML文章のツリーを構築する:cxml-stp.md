@@ -1,7 +1,7 @@
 <!-- (ctime 1336639706 cuser nil mtime 1363448072 muser nil) -->
 * XMLデータからSTPツリーを作る
 
-Closure XMLの[http://common-lisp.net/project/cxml/sax.html#parser cxml:parse]を使います。
+Closure XMLの[cxml:parse](http://common-lisp.net/project/cxml/sax.html#parser)を使います。
 
 
 ```cl

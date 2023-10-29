@@ -21,12 +21,12 @@ LtkはPeter Herth氏が作成したTkグラフィックツールキットのComm
 - [[Ltk:ウィジェットスタイルを変更する]]
 
 # 参考リンク
-- [http://www.peter-herth.de/ltk/ LTK - The Lisp Toolkit]
-- [http://lagendra.s.kanazawa-u.ac.jp/ogurisu/manuals/commonlisp/ltk/HTML/index.html LTkのサンプル集]
-- [https://en.wikibooks.org/wiki/Common_Lisp/External_libraries/Ltk Common Lisp/External libraries/Ltk(Wikibooks)]
+- [LTK - The Lisp Toolkit](http://www.peter-herth.de/ltk/)
+- [LTkのサンプル集](http://lagendra.s.kanazawa-u.ac.jp/ogurisu/manuals/commonlisp/ltk/HTML/index.html)
+- [Common Lisp/External libraries/Ltk(Wikibooks)](https://en.wikibooks.org/wiki/Common_Lisp/External_libraries/Ltk)
 
-- [http://homepage3.nifty.com/kaku-chan/tcl_tk/ Tcl/TkでWindowsプログラミング](日本語、Tcl/Tkの解説、どのように動くかのイメージをつかみやすい)
+- [Tcl/TkでWindowsプログラミング](http://homepage3.nifty.com/kaku-chan/tcl_tk/)(日本語、Tcl/Tkの解説、どのように動くかのイメージをつかみやすい)
 
-;; [http://phaendal.hatenablog.com/entry/2015/03/21/204723 SBCL / Linux Mint でGUI (Ltk, cells-gtk)]
-;; [http://d.hatena.ne.jp/masatoi/20110818/1313737503 LtkでGUIの練習―オセロ盤]
+;; [SBCL / Linux Mint でGUI (Ltk, cells-gtk)](http://phaendal.hatenablog.com/entry/2015/03/21/204723)
+;; [LtkでGUIの練習―オセロ盤](http://d.hatena.ne.jp/masatoi/20110818/1313737503)
 

@@ -13,7 +13,7 @@
 - git
 - cvs
 
-例えば[http://www.ubuntulinux.jp/ Ubuntu]をお使いでしたら次のコマンドでインストールできます。
+例えば[Ubuntu](http://www.ubuntulinux.jp/)をお使いでしたら次のコマンドでインストールできます。
 
 ```cl
 sudo aptitude install darcs subversion mercurial git-core cvs

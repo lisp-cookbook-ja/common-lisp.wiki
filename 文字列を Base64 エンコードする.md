@@ -17,5 +17,5 @@
  :utf-8)
 ;=> "逆引き Common Lisp"
 ```
-jpパッケージの詳細については[http://lispuser.net/commonlisp/japanese.html Common Lisp と 日本語 と 文字コード]を参照して下さい
+jpパッケージの詳細については[Common Lisp と 日本語 と 文字コード](http://lispuser.net/commonlisp/japanese.html)を参照して下さい
 

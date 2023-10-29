@@ -1,5 +1,5 @@
 <!-- (ctime 1333793406 cuser nil mtime 1626990240 muser nil) -->
-[http://www.lispworks.com/documentation/HyperSpec/Body/22_cda.htm ~A]もしくは[http://www.lispworks.com/documentation/HyperSpec/Body/22_cdb.htm ~S]の引数にコロン修飾子を付けることによりNILを () として印字可能です。
+[~A](http://www.lispworks.com/documentation/HyperSpec/Body/22_cda.htm)もしくは[~S](http://www.lispworks.com/documentation/HyperSpec/Body/22_cdb.htm)の引数にコロン修飾子を付けることによりNILを () として印字可能です。
 
 ```cl
 (format t "~:A" '())

@@ -25,7 +25,7 @@
 LispWorksの試用版では、Emacs内から起動できないので、SWANKを別起動して、slime-connectで接続する利用形態になります。
 
 ## 参考
-- [http://common-lisp.net/pipermail/slime-devel/2008-September/015580.html slime-devel:UTF-8 support for slime in Lispworks back end]
+- [slime-devel:UTF-8 support for slime in Lispworks back end](http://common-lisp.net/pipermail/slime-devel/2008-September/015580.html)
 
 
 

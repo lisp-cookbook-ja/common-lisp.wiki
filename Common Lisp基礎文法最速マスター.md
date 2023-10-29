@@ -1,7 +1,7 @@
 <!-- (ctime 1529823923 cuser nil mtime 1529823923 muser nil) -->
 かきかけ
 
-- [http://d.hatena.ne.jp/perlcodesample/20091226/1264257759 Perl基礎文法最速マスター]
+- [Perl基礎文法最速マスター](http://d.hatena.ne.jp/perlcodesample/20091226/1264257759)
 
 #  基礎
 ## 文法チェック

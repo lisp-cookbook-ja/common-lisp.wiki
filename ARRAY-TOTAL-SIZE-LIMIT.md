@@ -26,7 +26,7 @@
 
 64ビットの環境で2^56（72057594037927936）、32ビットの環境で2^24（16777216）に設定されています。
 
-[http://ccl.clozure.com/manual/chapter17.2.html#Register-usage-and-tagging 17.2. Register usage and tagging]の"17.2.4. Tagging scheme"で詳しく説明されていますが、即値（環境ごとに何が即値かは異なります）とコンスセル以外のLispオブジェクトは、Clozure CLではuvectorというデータ構造で表現されています。
+[17.2. Register usage and tagging](http://ccl.clozure.com/manual/chapter17.2.html#Register-usage-and-tagging)の"17.2.4. Tagging scheme"で詳しく説明されていますが、即値（環境ごとに何が即値かは異なります）とコンスセル以外のLispオブジェクトは、Clozure CLではuvectorというデータ構造で表現されています。
 
 uvectorでは、データ構造の最初の1[[$$wp ワード]]に内容の型を表す情報（8ビット）と要素の数（1ワード - 8ビット）が入るように決まっています。そして、配列は即値でもコンスセルでもありませんから、uvectorとして扱われます。そのため、配列の要素の数も1ワード - 8ビットの領域に記録されることになり、64ビットの環境では56ビット（0～2^56 - 1）、32ビットの環境では24ビット（0～2^24 - 1）の範囲に要素の数も制限されます。
 
@@ -44,8 +44,8 @@ uvectorでは、データ構造の最初の1[[$$wp ワード]]に内容の型を
 
 # 参考文献
 
-- [http://www.lispworks.com/documentation/HyperSpec/Front/index.htm Common Lisp HyperSpec]
-- [http://www.clisp.org/impnotes/ Implementation Notes for GNU CLISP]
-- [http://ccl.clozure.com/manual/index.html Clozure CL Documentation]
-- [http://www.lispworks.com/documentation/lw60/LW/html/lw.htm LispWorks User Guide and Reference Manual]
+- [Common Lisp HyperSpec](http://www.lispworks.com/documentation/HyperSpec/Front/index.htm)
+- [Implementation Notes for GNU CLISP](http://www.clisp.org/impnotes/)
+- [Clozure CL Documentation](http://ccl.clozure.com/manual/index.html)
+- [LispWorks User Guide and Reference Manual](http://www.lispworks.com/documentation/lw60/LW/html/lw.htm)
 

@@ -1,7 +1,7 @@
 <!-- (ctime 1529824426 cuser nil mtime 1529824426 muser nil) -->
 [[開発環境]] [[SLIME]]
 
-処理系によって、サポートされている機能や、[http://en.wikipedia.org/wiki/Stack_trace バックトレース]のフォーマットなどに違いがあります。
+処理系によって、サポートされている機能や、[バックトレース](http://en.wikipedia.org/wiki/Stack_trace)のフォーマットなどに違いがあります。
 
 
 ```cl
@@ -35,7 +35,7 @@ Backtrace:
 
 # ブレークポイント
 
-ANSIで定義されている[http://www.lispworks.com/documentation/HyperSpec/Body/f_break.htm#break break]を、停止したい位置で呼び出します。
+ANSIで定義されている[break](http://www.lispworks.com/documentation/HyperSpec/Body/f_break.htm#break)を、停止したい位置で呼び出します。
 
 
 ```cl
@@ -155,6 +155,6 @@ Backtrace:
 
 # 参考文献
 
-- [http://lispuser.net/emacs/lisphacking.html Emacs による Lisp Hacking]
-- [http://common-lisp.net/project/slime/doc/html/ SLIME User Manual]
+- [Emacs による Lisp Hacking](http://lispuser.net/emacs/lisphacking.html)
+- [SLIME User Manual](http://common-lisp.net/project/slime/doc/html/)
 

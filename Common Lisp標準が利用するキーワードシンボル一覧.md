@@ -1,7 +1,7 @@
 <!-- (ctime 1546471233 cuser nil mtime 1546512712 muser nil) -->
 ANSI Common Lisp標準で利用されるキーワードシンボル一覧です
 
-参考: [http://www.lispworks.com/documentation/HyperSpec/Front/X_Mast_9.htm Common Lisp HyperSpec]
+参考: [Common Lisp HyperSpec](http://www.lispworks.com/documentation/HyperSpec/Front/X_Mast_9.htm)
 ----
 
 - キーワードシンボル

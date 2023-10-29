@@ -1,5 +1,5 @@
 <!-- (ctime 1336345762 cuser nil mtime 1336345782 muser nil) -->
-C#でいう[http://msdn.microsoft.com/ja-jp/library/ms173224.aspx null合体演算子]のようなものは、lisp系言語では古くから[or](http://www.lispworks.com/reference/HyperSpec/Body/a_or.htm)として良く使われていました。
+C#でいう[null合体演算子](http://msdn.microsoft.com/ja-jp/library/ms173224.aspx)のようなものは、lisp系言語では古くから[or](http://www.lispworks.com/reference/HyperSpec/Body/a_or.htm)として良く使われていました。
 
 ```cl
 (or a b)

@@ -5,7 +5,7 @@
 
 ABCLは [disassemble](http://www.lispworks.com/reference/HyperSpec/Body/f_disass.htm) に外部コマンドのjadを利用しますのでjadを導入すれば結果が表示されます。
 
-- [http://en.wikipedia.org/wiki/JAD_%28JAva_Decompiler%29 jad]
+- [jad](http://en.wikipedia.org/wiki/JAD_%28JAva_Decompiler%29)
 
 
 ```cl

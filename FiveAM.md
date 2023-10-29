@@ -1,12 +1,12 @@
 <!-- (ctime 1460645375 cuser nil mtime 1660192441 muser nil) -->
 [[ライブラリ]] [[テスト]] [[FiveAM]]
 
-[https://fiveam.common-lisp.dev/ FiveAM]はシンプルな[http://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%83%86%E3%82%B9%E3%83%88#.E5.8D.98.E4.BD.93.E3.83.86.E3.82.B9.E3.83.88.E3.81.A8.E7.B5.90.E5.90.88.E3.83.86.E3.82.B9.E3.83.88 ユニットテスト]フレームワークです。
+[FiveAM](https://fiveam.common-lisp.dev/)はシンプルな[ユニットテスト](http://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%83%86%E3%82%B9%E3%83%88#.E5.8D.98.E4.BD.93.E3.83.86.E3.82.B9.E3.83.88.E3.81.A8.E7.B5.90.E5.90.88.E3.83.86.E3.82.B9.E3.83.88)フレームワークです。
 
 - テストスイートによるテストの階層化
 - テスト同士の依存関係を定義できる
 - 対話的なインターフェイスのサポート
-- [http://www.cse.chalmers.se/~rjmh/QuickCheck/ QuickCheck]式のSpecification-based testingへの対応
+- [QuickCheck](http://www.cse.chalmers.se/~rjmh/QuickCheck/)式のSpecification-based testingへの対応
 
 といった特徴があります。
 
@@ -51,7 +51,7 @@ NIL
 
 # テストの定義
 
-[http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003ATEST.html 5am:test]マクロによってテストを定義できます。
+[5am:test](http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003ATEST.html)マクロによってテストを定義できます。
 
 
 ```cl
@@ -93,21 +93,21 @@ NIL
 
 以下のようなアサーションが定義されています。
 
-:[http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003AIS.html 5am:is]:
+:[5am:is](http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003AIS.html):
 渡された式が真になるときに成功する
-:[http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003ASKIP.html 5am:skip]:
+:[5am:skip](http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003ASKIP.html):
 スキップする
-:[http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003AIS-TRUE.html 5am:is-true]:
+:[5am:is-true](http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003AIS-TRUE.html):
 渡された式が真になるときに成功する。失敗した場合のメッセージに5am:isと差がある
-:[http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003AIS-FALSE.html 5am:is-false]:
+:[5am:is-false](http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003AIS-FALSE.html):
 渡された式が偽になるときに成功する
-:[http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003ASIGNALS.html 5am:signals]:
+:[5am:signals](http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003ASIGNALS.html):
 指定されたコンディションが発生すると成功する
-:[http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003AFINISHES.html 5am:finishes]:
+:[5am:finishes](http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003AFINISHES.html):
 渡された式が最後まで実行できた場合に成功する
-:[http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003APASS.html 5am:pass]:
+:[5am:pass](http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003APASS.html):
 常に成功する
-:[http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003AFAIL.html 5am:fail]:
+:[5am:fail](http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003AFAIL.html):
 常に失敗する
 
 具体的な使用例です。
@@ -146,7 +146,7 @@ NIL
 
 # テストの階層化
 
-テストスイートを定義することでテストを階層化できます。スイートの仕組みはパッケージに良く似ていて、[http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003ADEF-SUITE.html 5am:def-suite]マクロでスイートを定義して、[http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003AIN-SUITE.html 5am:in-suite]マクロで現在のスイートを切り替えるようになっています。
+テストスイートを定義することでテストを階層化できます。スイートの仕組みはパッケージに良く似ていて、[5am:def-suite](http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003ADEF-SUITE.html)マクロでスイートを定義して、[5am:in-suite](http://common-lisp.net/project/bese/docs/fiveam/api/macro_005FIT.BESE.FIVEAM_003A_003AIN-SUITE.html)マクロで現在のスイートを切り替えるようになっています。
 
 
 ```cl
@@ -185,7 +185,7 @@ NIL
 
 # テストの実行
 
-定義したテストやスイートを実行する場合、基本的に[http://common-lisp.net/project/bese/docs/fiveam/api/function_005FIT.BESE.FIVEAM_003A_003ARUN_0021.html 5am:run!]という関数を利用します。これは、指定に従ってテストを実行し、テストの結果をわかりやすく表示するという、ユニットテストで幾度となく繰り返される処理を組み合わせたものです。
+定義したテストやスイートを実行する場合、基本的に[5am:run!](http://common-lisp.net/project/bese/docs/fiveam/api/function_005FIT.BESE.FIVEAM_003A_003ARUN_0021.html)という関数を利用します。これは、指定に従ってテストを実行し、テストの結果をわかりやすく表示するという、ユニットテストで幾度となく繰り返される処理を組み合わせたものです。
 
 
 ```cl
@@ -219,7 +219,7 @@ NIL
 
 ### デバッガとの連携
 
-テストを実行するとき、標準ではテストが失敗したりテストコードでエラーが発生した場合でも、デバッガに入ることはありません。この動作を変えたい場合、[http://common-lisp.net/project/bese/docs/fiveam/api/variable_005FIT.BESE.FIVEAM_003A_003A_002ADEBUG-ON-FAILURE_002A.html 5am:*debug-on-failure*]と[http://common-lisp.net/project/bese/docs/fiveam/api/variable_005FIT.BESE.FIVEAM_003A_003A_002ADEBUG-ON-ERROR_002A.html 5am:*debug-on-error*]というスペシャル変数の値を変更します。
+テストを実行するとき、標準ではテストが失敗したりテストコードでエラーが発生した場合でも、デバッガに入ることはありません。この動作を変えたい場合、[5am:*debug-on-failure*](http://common-lisp.net/project/bese/docs/fiveam/api/variable_005FIT.BESE.FIVEAM_003A_003A_002ADEBUG-ON-FAILURE_002A.html)と[5am:*debug-on-error*](http://common-lisp.net/project/bese/docs/fiveam/api/variable_005FIT.BESE.FIVEAM_003A_003A_002ADEBUG-ON-ERROR_002A.html)というスペシャル変数の値を変更します。
 
 
 ```cl
@@ -256,7 +256,7 @@ Restarts:
 
 ### 再実行
 
-直前三回分のテストの実行を、[http://common-lisp.net/project/bese/docs/fiveam/api/function_005FIT.BESE.FIVEAM_003A_003A_0021.html 5am:!]、[http://common-lisp.net/project/bese/docs/fiveam/api/function_005FIT.BESE.FIVEAM_003A_003A_0021_0021.html 5am:!!]、[http://common-lisp.net/project/bese/docs/fiveam/api/function_005FIT.BESE.FIVEAM_003A_003A_0021_0021_0021.html 5am:!!!]という関数で繰り返すことができます。5am:!が一番新しく、5am:!!!が一番古いものです。
+直前三回分のテストの実行を、[5am:!](http://common-lisp.net/project/bese/docs/fiveam/api/function_005FIT.BESE.FIVEAM_003A_003A_0021.html)、[5am:!!](http://common-lisp.net/project/bese/docs/fiveam/api/function_005FIT.BESE.FIVEAM_003A_003A_0021_0021.html)、[5am:!!!](http://common-lisp.net/project/bese/docs/fiveam/api/function_005FIT.BESE.FIVEAM_003A_003A_0021_0021_0021.html)という関数で繰り返すことができます。5am:!が一番新しく、5am:!!!が一番古いものです。
 
 ----
 
@@ -300,7 +300,7 @@ NIL
 # 参考資料
 
 # 参考リンク
-- [https://common-lisp.net/project/fiveam/ FiveAM] : 公式
-- [http://qiita.com/g000001/items/c02a549eb80b7d9c30a7 fiveam] : ASDFとの連携
-- [http://www.cliki.net/fiveam CLiki:FiveAM]
+- [FiveAM](https://common-lisp.net/project/fiveam/) : 公式
+- [fiveam](http://qiita.com/g000001/items/c02a549eb80b7d9c30a7) : ASDFとの連携
+- [CLiki:FiveAM](http://www.cliki.net/fiveam)
 
