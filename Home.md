@@ -1,5 +1,5 @@
 <!-- (ctime 1228398922 cuser nil mtime 1586446118 muser nil) -->
-* 逆引きCommon Lisp
+# 逆引きCommon Lisp
 - [[逆引きCommon Lisp書式]]
 - [[ライセンスについて]]
 - [[編集に関する基本方針]]
